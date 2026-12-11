@@ -214,7 +214,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         password,
         options: { data: { name: cleanName } },
       });
-      if (error) return { ok: false, error: error.message };
+      if (error) {
+        if (/rate limit/i.test(error.message)) {
+          return { ok: false, error: "Batas kirim email Supabase tercapai (terlalu banyak email konfirmasi terkirim jam ini). Tunggu sekitar 1 jam, lalu daftar lagi." };
+        }
+        if (/already registered/i.test(error.message)) {
+          return { ok: false, error: "Email sudah terdaftar. Silakan masuk, atau gunakan Lupa Kata Sandi." };
+        }
+        return { ok: false, error: error.message };
+      }
       const u = data.user;
       if (u) {
         setUser(await fetchSupabaseProfile(u.id, u.email || cleanEmail, cleanName));
