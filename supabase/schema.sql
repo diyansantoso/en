@@ -17,9 +17,12 @@ end;
 $$;
 
 -- Cek apakah pengguna yang login adalah admin (dipakai policy RLS).
+-- PL/pgSQL agar aman didefinisikan sebelum tabel profiles dibuat.
 create or replace function public.is_admin()
-returns boolean language sql stable security definer as $$
-  select exists (select 1 from public.profiles where id = auth.uid() and is_admin = true);
+returns boolean language plpgsql stable security definer as $$
+begin
+  return exists (select 1 from public.profiles where id = auth.uid() and is_admin = true);
+end;
 $$;
 
 -- ── Tabel: profiles ────────────────────────────────────────────────────────
