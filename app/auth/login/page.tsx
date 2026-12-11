@@ -66,6 +66,11 @@ export default function LoginPage() {
               placeholder="Minimal 6 karakter"
               className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-brand"
             />
+            <p className="mt-1.5 text-right">
+              <Link href="/auth/forgot-password" className="text-sm font-semibold text-brand hover:underline">
+                Lupa kata sandi?
+              </Link>
+            </p>
           </div>
           {error && (
             <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>

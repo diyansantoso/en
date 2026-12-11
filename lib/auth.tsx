@@ -69,6 +69,10 @@ interface AuthContextValue {
   isDemo: boolean;
   login: (email: string, password: string) => Promise<{ ok: boolean; error?: string }>;
   register: (name: string, email: string, password: string) => Promise<{ ok: boolean; error?: string }>;
+  /** Kirim tautan reset kata sandi ke email (mode Supabase saja). */
+  requestPasswordReset: (email: string) => Promise<{ ok: boolean; error?: string }>;
+  /** Atur kata sandi baru untuk sesi pemulihan (dari tautan email). */
+  updatePassword: (password: string) => Promise<{ ok: boolean; error?: string }>;
   logout: () => Promise<void>;
   updateProfile: (patch: Partial<UserProfile>) => Promise<void>;
 }
@@ -233,6 +237,36 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return { ok: true };
   }
 
+  async function requestPasswordReset(email: string): Promise<{ ok: boolean; error?: string }> {
+    const cleanEmail = email.trim().toLowerCase();
+    if (!cleanEmail) return { ok: false, error: "Isi email kamu dulu." };
+    if (isSupabaseConfigured) {
+      const supabase = getSupabase();
+      if (!supabase) return { ok: false, error: "Supabase belum dikonfigurasi." };
+      const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail, {
+        redirectTo: `${window.location.origin}/auth/reset-password`,
+      });
+      if (error) return { ok: false, error: "Gagal mengirim tautan reset. Coba lagi sebentar lagi." };
+      return { ok: true };
+    }
+    return {
+      ok: false,
+      error: "Reset kata sandi lewat email hanya tersedia di mode Supabase. Di mode demo, akun contoh: siswa@demo.id / demo123 dan admin@englishmastery.id / admin123.",
+    };
+  }
+
+  async function updatePassword(password: string): Promise<{ ok: boolean; error?: string }> {
+    if (password.length < 6) return { ok: false, error: "Kata sandi minimal 6 karakter." };
+    if (isSupabaseConfigured) {
+      const supabase = getSupabase();
+      if (!supabase) return { ok: false, error: "Supabase belum dikonfigurasi." };
+      const { error } = await supabase.auth.updateUser({ password });
+      if (error) return { ok: false, error: "Gagal memperbarui kata sandi. Tautan mungkin sudah kedaluwarsa — minta tautan baru." };
+      return { ok: true };
+    }
+    return { ok: false, error: "Atur kata sandi baru hanya tersedia di mode Supabase." };
+  }
+
   async function logout(): Promise<void> {
     if (isSupabaseConfigured) {
       const supabase = getSupabase();
@@ -267,7 +301,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }
 
   return (
-    <AuthContext.Provider value={{ user, loading, isDemo, login, register, logout, updateProfile }}>
+    <AuthContext.Provider value={{ user, loading, isDemo, login, register, requestPasswordReset, updatePassword, logout, updateProfile }}>
       {children}
     </AuthContext.Provider>
   );
