@@ -1,0 +1,311 @@
+import type { Chapter } from "../../lib/types";
+
+/** B1-01 · Present Perfect Tense — bab pembuka level B1 (Intermediate). */
+export const chapter: Chapter = {
+  id: "b1-01",
+  level: "B1",
+  number: 1,
+  title: "Present Perfect Tense",
+  titleId: "Present Perfect Tense",
+  objectives: [
+    "Membentuk present perfect dengan benar (have/has + past participle).",
+    "Membedakan penggunaan present perfect dan past simple dalam konteks nyata.",
+    "Menggunakan present perfect untuk pengalaman hidup, perubahan, dan kejadian yang masih berpengaruh sampai sekarang.",
+    "Memakai kata keterangan ever, never, just, already, yet, since, dan for dengan tepat.",
+  ],
+  competencies: [
+    "Mampu bercerita tentang pengalaman hidup (pernah/tidak pernah) dengan present perfect.",
+    "Mampu menjelaskan kabar terbaru dan perubahan dengan just dan already.",
+    "Mampu memilih present perfect atau past simple berdasarkan ada/tidaknya keterangan waktu lampau yang selesai.",
+  ],
+  estimatedMinutes: 40,
+  introductionId:
+    "Bagaimana kamu mengatakan “Saya sudah pernah ke Bali” atau “Dia baru saja tiba” dalam Bahasa Inggris? Jawabannya adalah present perfect — tense yang menghubungkan masa lalu dengan masa kini. Tense ini dipakai untuk pengalaman, kabar terbaru, dan perubahan yang hasilnya masih terasa sekarang. Dalam bab ini kamu akan menguasai bentuknya, kata keterangan khasnya, dan — yang paling penting — kapan memakai present perfect dan kapan memakai past simple.",
+  introductionEn:
+    "How do you say “I have been to Bali” or “She has just arrived” in English? The answer is the present perfect — the tense that connects the past with the present. It is used for life experiences, recent news, and changes whose results are still felt now. In this lesson, you will master its form, its typical time words, and — most importantly — when to use the present perfect and when to use the past simple.",
+  whenToUse:
+    "Kamu memakai present perfect setiap kali bercerita tentang pengalaman (“Have you ever tried durian?”), memberi kabar terbaru (“I have just finished the report”), membicarakan perubahan (“The price has gone up”), atau menjelaskan sesuatu yang terjadi dalam periode waktu yang belum selesai (“I have read three books this week”). Ini adalah salah satu tense yang paling sering dipakai dalam percakapan dan tulisan tingkat menengah.",
+  theory: [
+    {
+      heading: "Form: have/has + Past Participle",
+      content:
+        "Present perfect dibentuk dengan have/has + past participle (bentuk ketiga kata kerja). Untuk I, you, we, they gunakan have; untuk he, she, it gunakan has. Past participle kata kerja beraturan berakhiran -ed (worked, visited), sedangkan kata kerja tidak beraturan harus dihafal (been, gone, seen, eaten, written).",
+      formula: "Subject + have / has + past participle · Negatif: haven't / hasn't + past participle · Tanya: Have / Has + subject + past participle?",
+      bullets: [
+        "I have lived in Bali for five years.",
+        "She has just finished her homework.",
+        "They haven't seen the new film yet.",
+        "Have you ever eaten sushi?",
+      ],
+    },
+    {
+      heading: "Three Main Uses",
+      content:
+        "Present perfect punya tiga kegunaan utama. Pertama, pengalaman hidup — sesuatu yang pernah (atau tidak pernah) terjadi, tanpa menyebut kapan: “I have visited Japan twice.” Kedua, perubahan dan kabar terbaru — sesuatu yang baru saja terjadi dan hasilnya masih terasa: “The company has hired ten new staff.” Ketiga, keadaan yang dimulai di masa lalu dan masih berlanjut sampai sekarang: “We have known each other since 2015.”",
+      bullets: [
+        "Experience: Have you ever ridden a horse?",
+        "Recent news / change: Prices have increased a lot this year.",
+        "Unfinished time: I have worked here since 2020. / She has lived here for ten years.",
+        "Periode yang belum selesai: today, this week, this month, this year.",
+      ],
+    },
+    {
+      heading: "Present Perfect vs Past Simple",
+      content:
+        "Inilah perbedaan yang paling penting. Pakai past simple bila waktunya sudah selesai dan disebutkan atau jelas (yesterday, last week, in 2019): “I visited Tokyo in 2019.” Pakai present perfect bila waktunya tidak disebutkan, atau periodenya masih berjalan: “I have visited Tokyo twice.” (kapan? tidak disebutkan). Tanda mudahnya: bila ada kata yesterday, last …, ago, atau in + tahun lampau → past simple.",
+      formula: "Past simple = finished time (yesterday, last year, in 2019, ago) · Present perfect = unfinished time or no time given (ever, this week, since, for)",
+      bullets: [
+        "I lost my keys yesterday. (past simple — yesterday)",
+        "I have lost my keys! (present perfect — hasilnya: sekarang saya tidak punya kunci)",
+        "She worked in Jakarta in 2018. (past simple)",
+        "She has worked in Jakarta since 2018. (present perfect — masih bekerja di sana)",
+      ],
+    },
+    {
+      heading: "Time Words: ever, never, just, already, yet, since, for",
+      content:
+        "Kata keterangan khas present perfect punya posisi tetap. Ever dan never dipakai dalam pertanyaan dan kalimat negatif tentang pengalaman: “Have you ever been abroad?” Just, already, dan yet dipakai untuk kabar terbaru: just = baru saja, already = sudah (lebih cepat dari perkiraan), yet = belum (di akhir kalimat tanya/negatif). Since + titik awal (since 2015, since Monday), for + durasi (for five years, for two hours).",
+      bullets: [
+        "ever: Have you ever tried snorkelling?",
+        "never: I have never flown in a helicopter.",
+        "just: He has just arrived at the office.",
+        "already: We have already booked the tickets.",
+        "yet: She hasn't replied yet. / Have you finished yet?",
+        "since 2019 (titik awal) vs for seven years (durasi).",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "I have visited Bali last year.",
+      correct: "I visited Bali last year.",
+      note: "“Last year” adalah waktu yang sudah selesai → pakai past simple, bukan present perfect.",
+    },
+    {
+      wrong: "Did you ever eat sushi?",
+      correct: "Have you ever eaten sushi?",
+      note: "“Ever” dalam pertanyaan tentang pengalaman memakai present perfect, bukan past simple.",
+    },
+    {
+      wrong: "She has went to Singapore.",
+      correct: "She has gone to Singapore.",
+      note: "Setelah have/has, gunakan past participle: go → went (past simple) → gone (past participle).",
+    },
+    {
+      wrong: "I have lived here since five years.",
+      correct: "I have lived here for five years.",
+      note: "“Since” + titik awal (since 2020); “for” + durasi (for five years).",
+    },
+  ],
+  vocabulary: [
+    { word: "experience", translation: "pengalaman", phonetic: "/ɪkˈspɪəriəns/", example: "Travelling abroad is a great experience.", exampleTranslation: "Bepergian ke luar negeri adalah pengalaman yang luar biasa." },
+    { word: "ever", translation: "pernah", phonetic: "/ˈevər/", example: "Have you ever seen snow?", exampleTranslation: "Apakah kamu pernah melihat salju?" },
+    { word: "never", translation: "tidak pernah", phonetic: "/ˈnevər/", example: "I have never tried surfing.", exampleTranslation: "Aku tidak pernah mencoba berselancar." },
+    { word: "just", translation: "baru saja", phonetic: "/dʒʌst/", example: "She has just sent me a message.", exampleTranslation: "Dia baru saja mengirimi aku pesan." },
+    { word: "already", translation: "sudah", phonetic: "/ɔːlˈredi/", example: "We have already finished the project.", exampleTranslation: "Kami sudah menyelesaikan proyek itu." },
+    { word: "yet", translation: "belum / sudah (di akhir kalimat)", phonetic: "/jet/", example: "He hasn't called me yet.", exampleTranslation: "Dia belum meneleponku." },
+    { word: "since", translation: "sejak", phonetic: "/sɪns/", example: "They have lived here since 2018.", exampleTranslation: "Mereka sudah tinggal di sini sejak 2018." },
+    { word: "abroad", translation: "ke/di luar negeri", phonetic: "/əˈbrɔːd/", example: "She has studied abroad for two years.", exampleTranslation: "Dia sudah belajar di luar negeri selama dua tahun." },
+    { word: "recently", translation: "baru-baru ini", phonetic: "/ˈriːsntli/", example: "I have recently started learning French.", exampleTranslation: "Aku baru-baru ini mulai belajar Bahasa Prancis." },
+    { word: "twice", translation: "dua kali", phonetic: "/twaɪs/", example: "I have visited Jakarta twice.", exampleTranslation: "Aku sudah mengunjungi Jakarta dua kali." },
+    { word: "achievement", translation: "pencapaian", phonetic: "/əˈtʃiːvmənt/", example: "Passing the exam was a big achievement for him.", exampleTranslation: "Lulus ujian adalah pencapaian besar baginya." },
+    { word: "hire", translation: "mempekerjakan", phonetic: "/ˈhaɪər/", example: "The company has hired five new engineers.", exampleTranslation: "Perusahaan itu telah mempekerjakan lima insinyur baru." },
+    { word: "increase", translation: "meningkat", phonetic: "/ɪnˈkriːs/", example: "Sales have increased this year.", exampleTranslation: "Penjualan telah meningkat tahun ini." },
+    { word: "arrive", translation: "tiba", phonetic: "/əˈraɪv/", example: "The train has just arrived.", exampleTranslation: "Kereta baru saja tiba." },
+    { word: "reply", translation: "membalas (pesan/email)", phonetic: "/rɪˈplaɪ/", example: "Have you replied to her email yet?", exampleTranslation: "Apakah kamu sudah membalas emailnya?" },
+  ],
+  examples: [
+    { en: "I have lived in Denpasar for ten years.", id: "Aku sudah tinggal di Denpasar selama sepuluh tahun." },
+    { en: "She has worked at this company since 2019.", id: "Dia sudah bekerja di perusahaan ini sejak 2019." },
+    { en: "Have you ever been to Singapore?", id: "Apakah kamu pernah pergi ke Singapura?" },
+    { en: "No, I have never been abroad.", id: "Tidak, aku tidak pernah pergi ke luar negeri." },
+    { en: "He has just finished his presentation.", id: "Dia baru saja menyelesaikan presentasinya." },
+    { en: "We have already booked our flights.", id: "Kami sudah memesan penerbangan kami." },
+    { en: "They haven't replied to my email yet.", id: "Mereka belum membalas emailku." },
+    { en: "The price of coffee has gone up this year.", id: "Harga kopi telah naik tahun ini." },
+    { en: "I have read three books this month.", id: "Aku sudah membaca tiga buku bulan ini." },
+    { en: "Have you seen the new film? It has won several awards.", id: "Apakah kamu sudah menonton film baru itu? Film itu telah memenangkan beberapa penghargaan." },
+  ],
+  dialogueTitle: "Catching Up with an Old Friend",
+  dialogue: [
+    { speaker: "Dewi", text: "Hi, Andi! Long time no see. How have you been?", translation: "Hai, Andi! Lama tidak bertemu. Bagaimana kabarmu?" },
+    { speaker: "Andi", text: "I've been great! I have just started a new job in Jakarta.", translation: "Aku baik-baik saja! Aku baru saja memulai pekerjaan baru di Jakarta." },
+    { speaker: "Dewi", text: "Really? Have you moved to Jakarta then?", translation: "Benarkah? Jadi kamu sudah pindah ke Jakarta?" },
+    { speaker: "Andi", text: "Yes, I moved last month. I have lived there for three weeks now.", translation: "Ya, aku pindah bulan lalu. Aku sudah tinggal di sana selama tiga minggu." },
+    { speaker: "Dewi", text: "Have you ever lived in a big city before?", translation: "Apakah kamu pernah tinggal di kota besar sebelumnya?" },
+    { speaker: "Andi", text: "No, I haven't. Everything is new to me, but I have already made some good friends.", translation: "Belum pernah. Semuanya baru bagiku, tapi aku sudah mendapat beberapa teman baik." },
+    { speaker: "Dewi", text: "That's wonderful! Have you visited any interesting places yet?", translation: "Luar biasa! Apakah kamu sudah mengunjungi tempat menarik?" },
+    { speaker: "Andi", text: "Not yet, but I have planned a trip to the old town this weekend.", translation: "Belum, tapi aku sudah merencanakan perjalanan ke kota tua akhir pekan ini." },
+  ],
+  practice: [
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan bentuk present perfect yang benar.",
+      question: "She ___ (just / finish) her report.",
+      answer: "has just finished",
+      explanation: "“She” memakai “has”; “just” diletakkan sebelum past participle “finished”.",
+    },
+    {
+      type: "mcq",
+      instruction: "Pilih kalimat yang benar.",
+      question: "Which sentence is correct?",
+      options: ["I have seen that film yesterday.", "I saw that film yesterday.", "I have saw that film yesterday.", "I seen that film yesterday."],
+      answer: "I saw that film yesterday.",
+      explanation: "“Yesterday” adalah waktu yang sudah selesai → past simple: saw.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi pertanyaan yang benar.",
+      question: "you / ever / have / abroad / travelled",
+      answer: "Have you ever travelled abroad",
+      explanation: "Urutan pertanyaan present perfect: Have + subject + ever + past participle.",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "We have lived in this house since ten years.",
+      answer: "We have lived in this house for ten years.",
+      explanation: "Durasi sepuluh tahun memakai “for”; “since” dipakai untuk titik awal (since 2015).",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Apakah kamu sudah membalas emailnya?",
+      answer: "Have you replied to her email yet?",
+      explanation: "Present perfect question: Have + you + replied; “yet” diletakkan di akhir kalimat tanya.",
+    },
+  ],
+  summary: [
+    "Present perfect = have/has + past participle (been, gone, seen, eaten, written).",
+    "Tiga kegunaan utama: pengalaman hidup, kabar terbaru/perubahan, dan keadaan yang masih berlanjut.",
+    "Past simple untuk waktu yang sudah selesai (yesterday, last year, in 2019); present perfect bila waktunya tidak disebutkan atau periodenya masih berjalan.",
+    "Ever/never untuk pengalaman; just/already/yet untuk kabar terbaru; since + titik awal, for + durasi.",
+    "Perhatikan past participle kata kerja tidak beraturan: go → gone, see → seen, eat → eaten.",
+  ],
+  keyVocabulary: ["ever", "never", "just", "already", "yet", "since", "experience"],
+  grammarPoints: [
+    "Present perfect: have/has + past participle; negatif haven't/hasn't; tanya Have/Has + subject + past participle.",
+    "Bedakan present perfect dan past simple berdasarkan keterangan waktu: selesai (past simple) vs belum selesai/tidak disebut (present perfect).",
+  ],
+  writingTask:
+    "Tulis sebuah paragraf (80–100 kata) berjudul “My Life So Far” (Hidupku Sejauh Ini). Ceritakan tiga pengalaman yang pernah kamu alami (have ever …), satu hal yang baru saja kamu lakukan (have just …), dan satu hal yang sudah kamu lakukan sejak lama (have … since/for …). Pakai minimal satu kalimat negatif dengan never atau yet. Contoh: “I have lived in Bali since 2015. I have never travelled abroad, but I have visited many beautiful places in Indonesia.”",
+  readingPassage:
+    "Lena has lived in three different countries. She was born in Indonesia, but she has lived in Singapore since 2016. She has worked as a graphic designer for six years. She has just finished a big project for an international client, and her manager has already praised her work. Lena has travelled to Japan twice, and she has visited Thailand many times. However, she has never been to Europe. She has planned a trip to Italy next year, but she hasn't booked her tickets yet. “I have always wanted to see Rome,” she says. “This year, I have saved enough money, so finally I can go.”",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "How long has Lena worked as a graphic designer?",
+      options: ["For three years", "For six years", "Since 2016", "For two years"],
+      answer: "For six years",
+      explanation: "Teks mengatakan: “She has worked as a graphic designer for six years.”",
+    },
+    {
+      type: "mcq",
+      question: "Which country has Lena never visited?",
+      options: ["Japan", "Thailand", "Singapore", "Italy"],
+      answer: "Italy",
+      explanation: "Teks mengatakan dia belum pernah ke Eropa, dan dia berencana pergi ke Italia tahun depan.",
+    },
+    {
+      type: "truefalse",
+      question: "Lena has already booked her tickets to Italy.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Teks mengatakan: “she hasn't booked her tickets yet.”",
+    },
+  ],
+  listeningText:
+    "Good morning, everyone. I have some exciting news. Our team has just won the national design award! We have worked on this project for eight months, and the judges have praised our creativity. I have already sent an email to the whole company, and I have invited everyone to a small celebration this Friday. Thank you all — we have achieved something truly special together.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What has the team just won?",
+      options: ["A new client", "The national design award", "A bigger office", "A holiday trip"],
+      answer: "The national design award",
+      explanation: "Audio mengatakan: “Our team has just won the national design award!”",
+    },
+    {
+      type: "mcq",
+      question: "How long has the team worked on the project?",
+      options: ["For six months", "For eight months", "For one year", "For three months"],
+      answer: "For eight months",
+      explanation: "Audio mengatakan: “We have worked on this project for eight months.”",
+    },
+    {
+      type: "truefalse",
+      question: "The speaker has already sent an email to the whole company.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “I have already sent an email to the whole company.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct present perfect sentence.",
+      options: ["She have finished her work.", "She has finish her work.", "She has finished her work.", "She having finished her work."],
+      answer: "She has finished her work.",
+      explanation: "“She” memakai “has” + past participle “finished”.",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence needs the past simple, NOT the present perfect?",
+      options: ["I have lived here for five years.", "I visited London in 2019.", "Have you ever eaten sushi?", "She has just arrived."],
+      answer: "I visited London in 2019.",
+      explanation: "“In 2019” adalah waktu yang sudah selesai → past simple.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: They ___ (never / be) to Australia.",
+      answer: "have never been",
+      explanation: "“They” memakai “have”; “never” sebelum past participle “been”.",
+    },
+    {
+      type: "truefalse",
+      question: "“I have seen him yesterday.” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“Yesterday” → past simple: “I saw him yesterday.”",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: yet / finished / you / have / your homework",
+      answer: "Have you finished your homework yet",
+      explanation: "Pertanyaan present perfect: Have + subject + past participle + yet di akhir.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct word: “I have lived in this city ___ 2015.”",
+      options: ["for", "since", "from", "in"],
+      answer: "since",
+      explanation: "“Since” dipakai untuk titik awal (2015). “For” dipakai untuk durasi.",
+    },
+    {
+      type: "mcq",
+      question: "What is the past participle of “write”?",
+      options: ["wrote", "written", "writing", "writed"],
+      answer: "written",
+      explanation: "write → wrote (past simple) → written (past participle).",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: He ___ (already / book) the tickets.",
+      answer: "has already booked",
+      explanation: "“He” memakai “has”; “already” sebelum past participle “booked”.",
+    },
+    {
+      type: "truefalse",
+      question: "“I have read two books this week.” uses the present perfect because “this week” is unfinished time.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“This week” belum selesai, jadi present perfect benar.",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence talks about a life experience?",
+      options: ["I went to school yesterday.", "I have ridden a camel in the desert.", "I am riding a bike now.", "I will ride a bike tomorrow."],
+      answer: "I have ridden a camel in the desert.",
+      explanation: "Present perfect dipakai untuk pengalaman hidup tanpa menyebut kapan terjadinya.",
+    },
+  ],
+};

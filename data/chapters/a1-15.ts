@@ -1,0 +1,310 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-15 · Shopping: Prices and Money — belanja, harga, uang, “How much…?”. */
+export const chapter: Chapter = {
+  id: "a1-15",
+  level: "A1",
+  number: 15,
+  title: "Shopping: Prices and Money",
+  titleId: "Belanja: Harga dan Uang",
+  objectives: [
+    "Menyebutkan nama-nama barang belanjaan dan tempat belanja dalam Bahasa Inggris.",
+    "Bertanya dan menjawab tentang harga dengan “How much is it?” dan “How much are they?”.",
+    "Mengatakan harga dengan angka dan mata uang dalam Bahasa Inggris.",
+    "Berbelanja sederhana: meminta barang, membayar, dan meminta kembalian.",
+  ],
+  competencies: [
+    "Mampu bertanya harga barang dan memahami jawaban penjual.",
+    "Mampu membeli barang dengan kalimat sederhana dan sopan.",
+    "Mampu membandingkan harga dengan “cheap” dan “expensive”.",
+  ],
+  estimatedMinutes: 35,
+  introductionId:
+    "Belanja adalah kegiatan sehari-hari di pasar, toko, dan mal. Dalam bab ini kamu akan belajar nama barang, cara bertanya harga, cara mengatakan harga dengan angka, dan cara membeli barang dengan sopan. Kamu akan memakai angka dari Bab 3, pertanyaan dari Bab 9, dan “I would like…” dari Bab 11.",
+  introductionEn:
+    "Shopping is a daily activity at the market, in shops, and in malls. In this lesson, you will learn the names of things to buy, how to ask prices, how to say prices with numbers, and how to buy things politely. You will use the numbers from Chapter 3, questions from Chapter 9, and “I would like…” from Chapter 11.",
+  whenToUse:
+    "Kamu memakai kosakata ini setiap kali berbelanja: di pasar tradisional, di toko baju, di toko kelontong, atau saat membeli oleh-oleh. “How much is it?” adalah kalimat yang paling berguna bagi wisatawan dan pembeli di mana pun.",
+  theory: [
+    {
+      heading: "Asking Prices: How Much…?",
+      content:
+        "Untuk bertanya harga satu barang, gunakan “How much is it?” atau “How much is this shirt?” Untuk beberapa barang, gunakan “How much are they?” atau “How much are these shoes?” Penjual menjawab dengan “It is…” atau “They are…” diikuti harga. Untuk harga dalam rupiah, katakan angkanya lalu “rupiah”: “It is fifty thousand rupiah.”",
+      formula: "How much is it? — It is twenty thousand rupiah. · How much are they? — They are one hundred thousand rupiah.",
+      bullets: [
+        "How much is + singular: How much is this bag?",
+        "How much are + plural: How much are these shoes?",
+        "It is… / They are…: It is thirty thousand rupiah. They are fifty thousand rupiah.",
+        "What is the price? — The price is twenty-five thousand rupiah.",
+      ],
+    },
+    {
+      heading: "Numbers and Money",
+      content:
+        "Harga memakai angka yang sudah kamu pelajari: ten, twenty, fifty, one hundred, one thousand. Perhatikan: “twenty thousand” = 20.000, “one hundred thousand” = 100.000. Untuk uang, ada kata “money” (uang), “price” (harga), “change” (kembalian), dan “cheap” (murah) lawan “expensive” (mahal).",
+      formula: "20.000 = twenty thousand · 50.000 = fifty thousand · 100.000 = one hundred thousand · 1.000.000 = one million",
+      bullets: [
+        "money — uang; price — harga; change — kembalian",
+        "cheap — murah; expensive — mahal",
+        "I have fifty thousand rupiah. — Aku punya lima puluh ribu rupiah.",
+        "That is too expensive. — Itu terlalu mahal.",
+      ],
+    },
+    {
+      heading: "Buying Things in a Shop",
+      content:
+        "Saat berbelanja, kamu bisa berkata “I would like…” atau “Can I have…?” untuk meminta barang. Untuk mencoba pakaian, katakan “Can I try it on?” Penjual mungkin bertanya “What size?” (Ukuran berapa?) atau “What colour?” (Warna apa?). Di akhir, penjual berkata “That is fifty thousand rupiah, please.” dan kamu membayar (pay) lalu menerima kembalian (change).",
+      formula: "I'd like this shirt, please. · Can I have a red bag, please? · Can I try it on? · Here you are. (Ini uangnya.)",
+      bullets: [
+        "I'd like this shirt, please. — Saya mau baju ini.",
+        "Can I try it on? — Bolehkah saya mencobanya?",
+        "What size? — Size M, please. (Ukuran M.)",
+        "Here you are. — Ini (uangnya/barangnya). Thank you. — Terima kasih.",
+      ],
+    },
+    {
+      heading: "This, That, These, Those in a Shop",
+      content:
+        "Di toko, gunakan “this/these” untuk barang yang dekat denganmu dan “that/those” untuk barang yang jauh. “How much is this?” berarti harga barang di tanganmu; “How much is that?” berarti harga barang yang ditunjuk dari jauh. Ingat dari Bab 13: this/that untuk satu barang, these/those untuk banyak barang.",
+      formula: "How much is this shirt? · How much is that bag? · How much are these shoes? · How much are those trousers?",
+      bullets: [
+        "This shirt is cheap. That shirt is expensive.",
+        "I like these shoes. I don't like those shoes.",
+        "Can I see that bag, please? — Bolehkah saya melihat tas itu?",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "How much is they?",
+      correct: "How much are they?",
+      note: "“They” adalah jamak, jadi gunakan “are”, bukan “is”.",
+    },
+    {
+      wrong: "It is fifty thousands rupiah.",
+      correct: "It is fifty thousand rupiah.",
+      note: "Setelah angka, “thousand” tidak tambah “-s”: fifty thousand, one hundred thousand.",
+    },
+    {
+      wrong: "How many is it?",
+      correct: "How much is it?",
+      note: "Untuk menanyakan HARGA, gunakan “How much”, bukan “How many”. “How many” menanyakan jumlah benda.",
+    },
+    {
+      wrong: "This shirt is very expensive. I don't have money enough.",
+      correct: "This shirt is very expensive. I don't have enough money.",
+      note: "“Enough” diletakkan SEBELUM kata benda: “enough money”, bukan “money enough”.",
+    },
+  ],
+  vocabulary: [
+    { word: "shop", translation: "toko", phonetic: "/ʃɒp/", example: "I buy bread at the shop near my house.", exampleTranslation: "Aku membeli roti di toko dekat rumahku." },
+    { word: "market", translation: "pasar", phonetic: "/ˈmɑːrkɪt/", example: "My mother buys fruit at the market.", exampleTranslation: "Ibuku membeli buah di pasar." },
+    { word: "price", translation: "harga", phonetic: "/praɪs/", example: "What is the price of this bag?", exampleTranslation: "Berapa harga tas ini?" },
+    { word: "money", translation: "uang", phonetic: "/ˈmʌni/", example: "I don't have enough money.", exampleTranslation: "Aku tidak punya cukup uang." },
+    { word: "cheap", translation: "murah", phonetic: "/tʃiːp/", example: "This shirt is cheap. It is only twenty thousand rupiah.", exampleTranslation: "Baju ini murah. Harganya hanya dua puluh ribu rupiah." },
+    { word: "expensive", translation: "mahal", phonetic: "/ɪkˈspensɪv/", example: "That watch is very expensive.", exampleTranslation: "Jam tangan itu sangat mahal." },
+    { word: "shirt", translation: "kemeja / baju", phonetic: "/ʃɜːrt/", example: "I would like a white shirt, please.", exampleTranslation: "Aku mau kemeja putih, tolong." },
+    { word: "shoes", translation: "sepatu", phonetic: "/ʃuːz/", example: "These shoes are comfortable.", exampleTranslation: "Sepatu-sepatu ini nyaman." },
+    { word: "bag", translation: "tas", phonetic: "/bæɡ/", example: "How much is this bag?", exampleTranslation: "Berapa harga tas ini?" },
+    { word: "buy", translation: "membeli", phonetic: "/baɪ/", example: "I want to buy a new bag.", exampleTranslation: "Aku ingin membeli tas baru." },
+    { word: "sell", translation: "menjual", phonetic: "/sel/", example: "The shopkeeper sells clothes and shoes.", exampleTranslation: "Pedagang itu menjual pakaian dan sepatu." },
+    { word: "pay", translation: "membayar", phonetic: "/peɪ/", example: "I pay fifty thousand rupiah for the shirt.", exampleTranslation: "Aku membayar lima puluh ribu rupiah untuk baju itu." },
+    { word: "change", translation: "kembalian", phonetic: "/tʃeɪndʒ/", example: "Here is your change: ten thousand rupiah.", exampleTranslation: "Ini kembalianmu: sepuluh ribu rupiah." },
+    { word: "customer", translation: "pelanggan / pembeli", phonetic: "/ˈkʌstəmər/", example: "The shop has many customers every day.", exampleTranslation: "Toko itu memiliki banyak pelanggan setiap hari." },
+    { word: "size", translation: "ukuran", phonetic: "/saɪz/", example: "What size do you want? Size M, please.", exampleTranslation: "Ukuran berapa yang kamu mau? Ukuran M." },
+  ],
+  examples: [
+    { en: "How much is this shirt?", id: "Berapa harga baju ini?" },
+    { en: "It is fifty thousand rupiah.", id: "Harganya lima puluh ribu rupiah." },
+    { en: "How much are these shoes?", id: "Berapa harga sepatu-sepatu ini?" },
+    { en: "They are one hundred thousand rupiah.", id: "Harganya seratus ribu rupiah." },
+    { en: "I would like a red bag, please.", id: "Aku mau tas merah, tolong." },
+    { en: "Can I try it on?", id: "Bolehkah aku mencobanya?" },
+    { en: "This shirt is cheap, but that one is expensive.", id: "Baju ini murah, tapi yang itu mahal." },
+    { en: "I don't have enough money.", id: "Aku tidak punya cukup uang." },
+    { en: "Here you are. Thank you.", id: "Ini uangnya. Terima kasih." },
+    { en: "My mother buys vegetables at the market every morning.", id: "Ibuku membeli sayuran di pasar setiap pagi." },
+  ],
+  dialogueTitle: "At a Clothes Shop — Buying a Shirt",
+  dialogue: [
+    { speaker: "Shopkeeper", text: "Good morning! Can I help you?", translation: "Selamat pagi! Ada yang bisa saya bantu?" },
+    { speaker: "Sari", text: "Good morning. I'd like a shirt, please.", translation: "Selamat pagi. Saya mau baju, tolong." },
+    { speaker: "Shopkeeper", text: "What colour do you like?", translation: "Warna apa yang Anda suka?" },
+    { speaker: "Sari", text: "I like white. How much is this shirt?", translation: "Saya suka putih. Berapa harga baju ini?" },
+    { speaker: "Shopkeeper", text: "It is fifty thousand rupiah.", translation: "Harganya lima puluh ribu rupiah." },
+    { speaker: "Sari", text: "Can I try it on, please?", translation: "Bolehkah saya mencobanya?" },
+    { speaker: "Shopkeeper", text: "Of course. The changing room is over there.", translation: "Tentu. Ruang ganti ada di sana." },
+    { speaker: "Sari", text: "It is very nice. I'll take it. Here you are.", translation: "Baju ini sangat bagus. Saya ambil. Ini uangnya." },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "How do you ask the price of one shirt?",
+      options: ["How many is this shirt?", "How much is this shirt?", "How much are this shirt?", "What is this shirt?"],
+      answer: "How much is this shirt?",
+      explanation: "Harga satu barang ditanyakan dengan “How much is…?”. “How many” menanyakan jumlah, bukan harga.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan “is” atau “are”.",
+      question: "How much ___ these shoes?",
+      answer: "are",
+      explanation: "“These shoes” adalah jamak, jadi gunakan “are”: “How much are these shoes?”",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "much / is / how / bag / this",
+      answer: "How much is this bag",
+      explanation: "Urutan yang benar: “How much is this bag?”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "It is fifty thousands rupiah.",
+      answer: "It is fifty thousand rupiah.",
+      explanation: "Setelah angka, “thousand” tidak tambah “-s”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Berapa harga sepatu-sepatu ini?",
+      answer: "How much are these shoes?",
+      explanation: "“Berapa harga…?” = “How much…?”, “sepatu-sepatu ini” = “these shoes” (jamak, jadi memakai “are”).",
+    },
+  ],
+  summary: [
+    "Bertanya harga satu barang: “How much is it / this…?”; banyak barang: “How much are they / these…?”",
+    "Menjawab harga: “It is fifty thousand rupiah.” / “They are one hundred thousand rupiah.”",
+    "Setelah angka, “thousand” tidak tambah -s: fifty thousand.",
+    "Membeli: “I'd like…, please.” / “Can I have…, please?” / “Can I try it on?”",
+    "Cheap = murah, expensive = mahal; money = uang, price = harga, change = kembalian.",
+  ],
+  keyVocabulary: ["shop", "market", "price", "money", "cheap", "expensive", "shirt"],
+  grammarPoints: [
+    "How much is it? (singular) / How much are they? (plural) — menanyakan harga.",
+    "Numbers with thousand: fifty thousand, one hundred thousand (tanpa -s).",
+  ],
+  writingTask:
+    "Tulis 6 kalimat dalam Bahasa Inggris tentang pengalaman belanjamu: di mana kamu berbelanja, apa yang kamu beli, berapa harganya, dan apakah barang itu murah atau mahal. Contoh: “I buy vegetables at the market. I buy rice and fruit. The rice is thirty thousand rupiah. The fruit is cheap. I like shopping at the market.”",
+  readingPassage:
+    "My name is Budi. On Saturday morning, I go to the market with my mother. The market is near our house. My mother buys vegetables, fruit, and fish. The vegetables are cheap. One kilo of spinach is five thousand rupiah. The fruit is not expensive. A kilo of bananas is ten thousand rupiah. After the market, we go to a clothes shop. I want to buy a new shirt. The shopkeeper says, “This shirt is fifty thousand rupiah.” I try it on. It is very nice. I pay fifty thousand rupiah. I like shopping with my mother.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "When does Budi go to the market?",
+      options: ["On Sunday morning", "On Saturday morning", "On Monday morning", "Every evening"],
+      answer: "On Saturday morning",
+      explanation: "Teks mengatakan: “On Saturday morning, I go to the market with my mother.”",
+    },
+    {
+      type: "mcq",
+      question: "How much is the shirt?",
+      options: ["Ten thousand rupiah", "Thirty thousand rupiah", "Fifty thousand rupiah", "One hundred thousand rupiah"],
+      answer: "Fifty thousand rupiah",
+      explanation: "Teks mengatakan: “This shirt is fifty thousand rupiah.”",
+    },
+    {
+      type: "truefalse",
+      question: "The vegetables at the market are expensive.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Teks mengatakan: “The vegetables are cheap.”",
+    },
+  ],
+  listeningText:
+    "Hello! Welcome to my shop. I sell clothes and shoes. This shirt is thirty thousand rupiah. That shirt is fifty thousand rupiah. These shoes are one hundred thousand rupiah. Those shoes are eighty thousand rupiah. This bag is cheap. It is only twenty thousand rupiah. Do you like it? Can I help you? Thank you for shopping here!",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "How much is the first shirt (this shirt)?",
+      options: ["Twenty thousand rupiah", "Thirty thousand rupiah", "Fifty thousand rupiah", "Eighty thousand rupiah"],
+      answer: "Thirty thousand rupiah",
+      explanation: "Audio mengatakan: “This shirt is thirty thousand rupiah.”",
+    },
+    {
+      type: "mcq",
+      question: "How much is the bag?",
+      options: ["Twenty thousand rupiah", "Thirty thousand rupiah", "Fifty thousand rupiah", "One hundred thousand rupiah"],
+      answer: "Twenty thousand rupiah",
+      explanation: "Audio mengatakan: “This bag is cheap. It is only twenty thousand rupiah.”",
+    },
+    {
+      type: "truefalse",
+      question: "The shoes cost eighty thousand rupiah and one hundred thousand rupiah.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “These shoes are one hundred thousand rupiah. Those shoes are eighty thousand rupiah.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "How do you ask the price of a bag?",
+      options: ["How many is this bag?", "How much is this bag?", "What is this bag?", "How much are this bag?"],
+      answer: "How much is this bag?",
+      explanation: "Harga satu barang: “How much is this bag?”",
+    },
+    {
+      type: "mcq",
+      question: "What is the opposite of “expensive”?",
+      options: ["cheap", "big", "new", "nice"],
+      answer: "cheap",
+      explanation: "Lawan kata “expensive” (mahal) adalah “cheap” (murah).",
+    },
+    {
+      type: "truefalse",
+      question: "“How much are these shoes?” is correct for shoes.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“Shoes” adalah jamak, jadi pertanyaan memakai “are”: “How much are these shoes?”",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: It is fifty ___ rupiah. (ribu)",
+      answer: "thousand",
+      explanation: "“Fifty thousand rupiah” = lima puluh ribu rupiah. “Thousand” tidak tambah -s setelah angka.",
+    },
+    {
+      type: "mcq",
+      question: "What do you say when you want to try on clothes?",
+      options: ["Can I eat it?", "Can I try it on?", "Can I sleep here?", "Can I drive it?"],
+      answer: "Can I try it on?",
+      explanation: "“Can I try it on?” berarti “Bolehkah saya mencobanya?” (pakaian).",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: like / I / shirt / would / this",
+      answer: "I would like this shirt",
+      explanation: "Urutan yang benar: “I would like this shirt.” (biasanya ditambah “please” di akhir).",
+    },
+    {
+      type: "mcq",
+      question: "What does “change” mean in a shop?",
+      options: ["harga", "kembalian", "ukuran", "warna"],
+      answer: "kembalian",
+      explanation: "“Change” di toko berarti kembalian — uang yang dikembalikan setelah membayar.",
+    },
+    {
+      type: "truefalse",
+      question: "“I don't have enough money” means the person has a lot of money.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“I don't have enough money” berarti orang itu TIDAK punya cukup uang.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: I want to ___ a new bag. (membeli)",
+      answer: "buy",
+      explanation: "“Membeli” dalam Bahasa Inggris adalah “buy”: “I want to buy a new bag.”",
+    },
+    {
+      type: "mcq",
+      question: "A shopkeeper says: “That is fifty thousand rupiah, please.” What do you do next?",
+      options: ["Say “How much is it?”", "Pay the money.", "Ask “What size?”", "Say “Goodbye” and leave."],
+      answer: "Pay the money.",
+      explanation: "Setelah penjual menyebut harga, pembeli membayar (pay) lalu menerima barang dan kembalian.",
+    },
+  ],
+};

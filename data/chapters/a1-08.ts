@@ -1,0 +1,310 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-08 · Simple Present Tense — Simple Present Tense. */
+export const chapter: Chapter = {
+  id: "a1-08",
+  level: "A1",
+  number: 8,
+  title: "Simple Present Tense",
+  titleId: "Simple Present Tense",
+  objectives: [
+    "Memahami fungsi Simple Present Tense untuk kebiasaan, rutinitas, dan fakta.",
+    "Membentuk kalimat positif Simple Present dengan benar, termasuk -s/-es untuk he/she/it.",
+    "Membentuk kalimat negatif dengan don't dan doesn't.",
+    "Membentuk pertanyaan Yes/No dengan do dan does.",
+  ],
+  competencies: [
+    "Mampu bercerita tentang kebiasaan dan rutinitas dengan Simple Present Tense.",
+    "Mampu memakai -s/-es pada kata kerja untuk he, she, dan it.",
+    "Mampu membuat kalimat negatif dan pertanyaan sederhana dalam Simple Present.",
+  ],
+  estimatedMinutes: 40,
+  introductionId:
+    "Simple Present Tense adalah tense yang paling sering dipakai dalam Bahasa Inggris. Kamu memakainya untuk berbicara tentang kebiasaan, rutinitas, fakta, dan hal yang selalu benar: “I wake up at six.”, “She works in Denpasar.”, “The sun rises in the east.” Dalam bab ini kamu akan memakai kosakata aktivitas dari bab 7 dan belajar satu aturan penting: kata kerja mendapat akhiran -s atau -es bila subjeknya he, she, atau it.",
+  introductionEn:
+    "The Simple Present Tense is the most used tense in English. You use it to talk about habits, routines, facts, and things that are always true: “I wake up at six.”, “She works in Denpasar.”, “The sun rises in the east.” In this lesson, you will use the activity words from Chapter 7 and learn one important rule: the verb takes -s or -es when the subject is he, she, or it.",
+  whenToUse:
+    "Pakai Simple Present untuk rutinitas (“I eat breakfast every day”), kebiasaan (“She reads every night”), fakta (“Water boils at 100 degrees”), dan jadwal tetap (“The bus leaves at seven”). Jangan pakai tense ini untuk sesuatu yang sedang terjadi sekarang — itu Present Continuous, yang dipelajari di level berikutnya.",
+  theory: [
+    {
+      heading: "Positive Sentences: Subject + Verb",
+      content:
+        "Kalimat positif Simple Present memakai bentuk dasar kata kerja (base form). Untuk subjek I, you, we, dan they, kata kerjanya tidak berubah: “I work”, “They play”. Untuk subjek he, she, dan it, tambahkan -s pada kata kerja: “He works”, “She plays”, “It rains”. Ini adalah aturan terpenting bab ini — jangan sampai lupa.",
+      formula: "I / you / we / they + verb · He / she / it + verb + -s",
+      bullets: [
+        "I wake up at six. / He wakes up at six.",
+        "They eat lunch at school. / She eats lunch at school.",
+        "We watch TV in the evening. / My mother watches TV in the evening.",
+      ],
+    },
+    {
+      heading: "Spelling Rules for -s and -es",
+      content:
+        "Kebanyakan kata kerja hanya ditambah -s: work → works, play → plays, read → reads. Kata kerja yang berakhiran -s, -x, -ch, -sh, atau -o ditambah -es: watch → watches, wash → washes, go → goes, do → does. Kata kerja yang berakhiran konsonan + y berubah y menjadi -ies: study → studies, fly → flies. Tetapi bila sebelum y ada huruf vokal, hanya tambah -s: play → plays, enjoy → enjoys.",
+      formula: "work → works · watch → watches · go → goes · study → studies · play → plays",
+      bullets: [
+        "Akhiran -s, -x, -ch, -sh, -o → tambah -es: watches, washes, goes.",
+        "Konsonan + y → -ies: study → studies, cry → cries.",
+        "Vokal + y → tambah -s saja: play → plays, enjoy → enjoys.",
+      ],
+    },
+    {
+      heading: "Negative Sentences: don't / doesn't",
+      content:
+        "Kalimat negatif memakai do not (don't) atau does not (doesn't) sebelum kata kerja. Untuk I, you, we, they pakai don't; untuk he, she, it pakai doesn't. Perhatikan: setelah doesn't, kata kerja kembali ke bentuk dasar TANPA -s. “She doesn't work” benar; “She doesn't works” salah.",
+      formula: "I / you / we / they + don't + verb · He / she / it + doesn't + verb",
+      bullets: [
+        "I don't eat meat. (Aku tidak makan daging.)",
+        "He doesn't like coffee. (Dia tidak suka kopi.)",
+        "They don't watch TV at night.",
+        "Setelah doesn't, kata kerja tanpa -s: “She doesn't go”, bukan “doesn't goes”.",
+      ],
+    },
+    {
+      heading: "Yes/No Questions: Do / Does",
+      content:
+        "Pertanyaan Yes/No dimulai dengan Do atau Does, lalu subjek, lalu kata kerja bentuk dasar. Do untuk I, you, we, they; Does untuk he, she, it. Jawaban singkat: “Yes, I do.” / “No, I don't.” dan “Yes, she does.” / “No, she doesn't.” Perhatikan lagi: setelah does, kata kerja tanpa -s.",
+      formula: "Do / Does + subject + verb … ? — Yes, I do. / No, she doesn't.",
+      bullets: [
+        "Do you like English? — Yes, I do. / No, I don't.",
+        "Does he work in Denpasar? — Yes, he does.",
+        "Does she go to school every day? — No, she doesn't.",
+        "Kata tanya Wh- memakai pola yang sama: What do you do? Where does she live?",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "He work in an office.",
+      correct: "He works in an office.",
+      note: "Subjek he/she/it: kata kerja harus ditambah -s/-es.",
+    },
+    {
+      wrong: "She doesn't likes tea.",
+      correct: "She doesn't like tea.",
+      note: "Setelah doesn't, kata kerja kembali ke bentuk dasar tanpa -s.",
+    },
+    {
+      wrong: "Does he goes to school?",
+      correct: "Does he go to school?",
+      note: "Setelah does, kata kerja tanpa -s. Akhiran -s hanya ada pada kalimat positif.",
+    },
+    {
+      wrong: "They doesn't watch TV.",
+      correct: "They don't watch TV.",
+      note: "They memakai don't, bukan doesn't. Doesn't hanya untuk he/she/it.",
+    },
+  ],
+  vocabulary: [
+    { word: "wake up", translation: "bangun tidur", phonetic: "/weɪk ʌp/", example: "She wakes up at six o'clock.", exampleTranslation: "Dia bangun tidur jam enam." },
+    { word: "work", translation: "bekerja", phonetic: "/wɜːrk/", example: "My father works in a hotel.", exampleTranslation: "Ayahku bekerja di hotel." },
+    { word: "study", translation: "belajar", phonetic: "/ˈstʌdi/", example: "He studies English every day.", exampleTranslation: "Dia belajar Bahasa Inggris setiap hari." },
+    { word: "eat", translation: "makan", phonetic: "/iːt/", example: "We eat rice every day.", exampleTranslation: "Kami makan nasi setiap hari." },
+    { word: "drink", translation: "minum", phonetic: "/drɪŋk/", example: "She drinks coffee in the morning.", exampleTranslation: "Dia minum kopi di pagi hari." },
+    { word: "like", translation: "suka", phonetic: "/laɪk/", example: "I like football.", exampleTranslation: "Aku suka sepak bola." },
+    { word: "go", translation: "pergi", phonetic: "/ɡoʊ/", example: "He goes to school by bus.", exampleTranslation: "Dia pergi ke sekolah naik bus." },
+    { word: "watch", translation: "menonton", phonetic: "/wɒtʃ/", example: "My mother watches TV every evening.", exampleTranslation: "Ibuku menonton TV setiap malam." },
+    { word: "read", translation: "membaca", phonetic: "/riːd/", example: "She reads a book every night.", exampleTranslation: "Dia membaca buku setiap malam." },
+    { word: "play", translation: "bermain", phonetic: "/pleɪ/", example: "They play football on Sunday.", exampleTranslation: "Mereka bermain sepak bola hari Minggu." },
+    { word: "live", translation: "tinggal", phonetic: "/lɪv/", example: "We live in Denpasar.", exampleTranslation: "Kami tinggal di Denpasar." },
+    { word: "speak", translation: "berbicara", phonetic: "/spiːk/", example: "He speaks Indonesian and English.", exampleTranslation: "Dia berbicara Bahasa Indonesia dan Bahasa Inggris." },
+    { word: "every day", translation: "setiap hari", phonetic: "/ˈevri deɪ/", example: "I brush my teeth every day.", exampleTranslation: "Aku menggosok gigiku setiap hari." },
+    { word: "always", translation: "selalu", phonetic: "/ˈɔːlweɪz/", example: "She always eats breakfast.", exampleTranslation: "Dia selalu sarapan." },
+    { word: "usually", translation: "biasanya", phonetic: "/ˈjuːʒuəli/", example: "I usually go to bed at ten.", exampleTranslation: "Aku biasanya pergi tidur jam sepuluh." },
+  ],
+  examples: [
+    { en: "I wake up at six o'clock every day.", id: "Aku bangun tidur jam enam setiap hari." },
+    { en: "She wakes up at six o'clock every day.", id: "Dia bangun tidur jam enam setiap hari." },
+    { en: "My father works in a hotel in Denpasar.", id: "Ayahku bekerja di hotel di Denpasar." },
+    { en: "They play football every Sunday.", id: "Mereka bermain sepak bola setiap hari Minggu." },
+    { en: "He doesn't like coffee. He likes tea.", id: "Dia tidak suka kopi. Dia suka teh." },
+    { en: "We don't watch TV in the morning.", id: "Kami tidak menonton TV di pagi hari." },
+    { en: "Do you speak English?", id: "Apakah kamu berbicara Bahasa Inggris?" },
+    { en: "Yes, I do. I speak English every day.", id: "Ya. Aku berbicara Bahasa Inggris setiap hari." },
+    { en: "Does she study English?", id: "Apakah dia belajar Bahasa Inggris?" },
+    { en: "No, she doesn't. She studies maths.", id: "Tidak. Dia belajar matematika." },
+  ],
+  dialogueTitle: "Talking About Habits",
+  dialogue: [
+    { speaker: "Rudi", text: "Hi, Anna! Do you like English?", translation: "Hai, Anna! Apakah kamu suka Bahasa Inggris?" },
+    { speaker: "Anna", text: "Yes, I do! I study English every day.", translation: "Ya! Aku belajar Bahasa Inggris setiap hari." },
+    { speaker: "Rudi", text: "What time do you study?", translation: "Jam berapa kamu belajar?" },
+    { speaker: "Anna", text: "I study at seven o'clock in the evening.", translation: "Aku belajar jam tujuh malam." },
+    { speaker: "Rudi", text: "Does your brother study English too?", translation: "Apakah kakakmu juga belajar Bahasa Inggris?" },
+    { speaker: "Anna", text: "No, he doesn't. He likes maths. He studies maths every day.", translation: "Tidak. Dia suka matematika. Dia belajar matematika setiap hari." },
+    { speaker: "Rudi", text: "Does he play football?", translation: "Apakah dia bermain sepak bola?" },
+    { speaker: "Anna", text: "Yes, he does. He plays football every Sunday.", translation: "Ya. Dia bermain sepak bola setiap hari Minggu." },
+  ],
+  practice: [
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan bentuk kata kerja yang benar.",
+      question: "She ___ (watch) TV every evening.",
+      answer: "watches",
+      explanation: "Subjek she: kata kerja watch berakhiran -ch, jadi tambah -es → watches.",
+    },
+    {
+      type: "mcq",
+      instruction: "Pilih kalimat yang benar.",
+      question: "Which sentence is correct?",
+      options: ["He go to work every day.", "He goes to work every day.", "He going to work every day.", "He gone to work every day."],
+      answer: "He goes to work every day.",
+      explanation: "Subjek he: go berakhiran -o, jadi tambah -es → goes.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat negatif yang benar.",
+      question: "doesn't / She / coffee / like",
+      answer: "She doesn't like coffee",
+      explanation: "Urutan yang benar: “She doesn't like coffee.” Kata kerja like tanpa -s setelah doesn't.",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "Does she goes to school every day?",
+      answer: "Does she go to school every day?",
+      explanation: "Setelah does, kata kerja kembali ke bentuk dasar: go, bukan goes.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Ibuku memasak makan malam setiap hari.",
+      answer: "My mother cooks dinner every day.",
+      explanation: "Subjek my mother (= she): cook + -s → cooks. “Memasak makan malam” = “cooks dinner”.",
+    },
+  ],
+  summary: [
+    "Simple Present dipakai untuk kebiasaan, rutinitas, dan fakta.",
+    "He/she/it + kata kerja + -s/-es; I/you/we/they + kata kerja bentuk dasar.",
+    "Kata kerja berakhiran -s, -x, -ch, -sh, -o tambah -es; konsonan + y berubah menjadi -ies.",
+    "Negatif: don't (I/you/we/they) dan doesn't (he/she/it) + kata kerja bentuk dasar.",
+    "Pertanyaan: Do/Does + subjek + kata kerja bentuk dasar.",
+  ],
+  keyVocabulary: ["work", "study", "wake up", "like", "go", "watch", "every day"],
+  grammarPoints: [
+    "Akhiran -s/-es hanya muncul pada kalimat positif dengan subjek he/she/it.",
+    "Setelah do/does/don't/doesn't, kata kerja selalu kembali ke bentuk dasar.",
+  ],
+  writingTask:
+    "Tulis 8 kalimat dalam Bahasa Inggris tentang rutinitasmu dan rutinitas satu anggota keluargamu. Pakai Simple Present: 4 kalimat tentang dirimu (I …) dan 4 kalimat tentang dia (He/She … + -s/-es). Contoh: “I wake up at six. My mother wakes up at five. She cooks breakfast. I eat breakfast at six.”",
+  readingPassage:
+    "My name is Putu. I live in Bali. Every day, I wake up at five o'clock in the morning. I take a shower and eat breakfast with my family. Then I go to school by bus. I study English, maths, and science at school. My best friend is Made. He sits next to me. We eat lunch together at school. After school, I go home and play football with my friends. In the evening, I read a book and watch TV. I go to bed at nine o'clock. I like my daily routine very much.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "How does Putu go to school?",
+      options: ["By car", "By bus", "By bicycle", "On foot"],
+      answer: "By bus",
+      explanation: "Teks mengatakan: “I go to school by bus.”",
+    },
+    {
+      type: "mcq",
+      question: "What does Putu do after school?",
+      options: ["He reads a book.", "He watches TV.", "He plays football with his friends.", "He studies maths."],
+      answer: "He plays football with his friends.",
+      explanation: "Teks mengatakan: “After school, I go home and play football with my friends.”",
+    },
+    {
+      type: "truefalse",
+      question: "Putu goes to bed at nine o'clock.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “I go to bed at nine o'clock.”",
+    },
+  ],
+  listeningText:
+    "Hello! My name is Lisa. I am a nurse. I work in a hospital in Jakarta. Every day, I wake up at five o'clock. I take a shower and eat breakfast. I go to work at six o'clock. At the hospital, I help doctors and patients. I eat lunch at twelve o'clock. I go home at four o'clock in the afternoon. In the evening, I cook dinner and read a book. I don't watch TV every day. I go to bed at ten o'clock at night. I like my job very much.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "Where does Lisa work?",
+      options: ["In a school", "In a hospital", "In a hotel", "In an office"],
+      answer: "In a hospital",
+      explanation: "Audio mengatakan: “I work in a hospital in Jakarta.”",
+    },
+    {
+      type: "mcq",
+      question: "What time does Lisa go to work?",
+      options: ["At five o'clock", "At six o'clock", "At seven o'clock", "At eight o'clock"],
+      answer: "At six o'clock",
+      explanation: "Audio mengatakan: “I go to work at six o'clock.”",
+    },
+    {
+      type: "truefalse",
+      question: "Lisa watches TV every day.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Audio mengatakan: “I don't watch TV every day.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["She work every day.", "She works every day.", "She working every day.", "She worked every day."],
+      answer: "She works every day.",
+      explanation: "Subjek she: kata kerja work tambah -s → works.",
+    },
+    {
+      type: "mcq",
+      question: "He ___ English every day.",
+      options: ["study", "studies", "studying", "studys"],
+      answer: "studies",
+      explanation: "Study berakhiran konsonan + y → -ies: studies.",
+    },
+    {
+      type: "mcq",
+      question: "My mother ___ TV in the evening.",
+      options: ["watch", "watchs", "watches", "watching"],
+      answer: "watches",
+      explanation: "Watch berakhiran -ch → tambah -es: watches.",
+    },
+    {
+      type: "truefalse",
+      question: "“They doesn't like tea” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "They memakai don't: “They don't like tea.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: She ___ (go) to school by bus.",
+      answer: "goes",
+      explanation: "Go berakhiran -o → tambah -es: goes.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct negative sentence.",
+      options: ["He don't like coffee.", "He doesn't likes coffee.", "He doesn't like coffee.", "He not like coffee."],
+      answer: "He doesn't like coffee.",
+      explanation: "He memakai doesn't, dan kata kerja setelahnya tanpa -s: like.",
+    },
+    {
+      type: "mcq",
+      question: "___ you speak English?",
+      options: ["Do", "Does", "Are", "Is"],
+      answer: "Do",
+      explanation: "Pertanyaan Yes/No dengan subjek you memakai Do.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: does / she / English / study",
+      answer: "Does she study English",
+      explanation: "Urutan pertanyaan yang benar: “Does she study English?” Kata kerja study tanpa -s setelah does.",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence talks about a habit?",
+      options: ["I am eating now.", "I eat breakfast every day.", "I ate breakfast yesterday.", "I will eat breakfast tomorrow."],
+      answer: "I eat breakfast every day.",
+      explanation: "“Every day” menandakan kebiasaan → Simple Present.",
+    },
+    {
+      type: "truefalse",
+      question: "In “Does he play football?”, the verb “play” is correct without -s.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Setelah does, kata kerja selalu bentuk dasar tanpa -s.",
+    },
+  ],
+};

@@ -1,0 +1,310 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-13 · School and Classroom — benda kelas, This is/These are, perintah (imperatives). */
+export const chapter: Chapter = {
+  id: "a1-13",
+  level: "A1",
+  number: 13,
+  title: "School and Classroom",
+  titleId: "Sekolah dan Ruang Kelas",
+  objectives: [
+    "Menyebutkan nama-nama benda di ruang kelas dan di sekolah dalam Bahasa Inggris.",
+    "Menunjuk benda dengan “This is / That is / These are / Those are”.",
+    "Memberi dan memahami perintah sederhana di kelas (imperatives).",
+    "Bertanya dan menjawab tentang jadwal pelajaran dan mata pelajaran favorit.",
+  ],
+  competencies: [
+    "Mampu mendeskripsikan isi ruang kelas dalam Bahasa Inggris.",
+    "Mampu memahami perintah guru dalam Bahasa Inggris.",
+    "Mampu berbicara tentang mata pelajaran dan kegiatan di sekolah.",
+  ],
+  estimatedMinutes: 30,
+  introductionId:
+    "Sekolah adalah tempat kamu menghabiskan banyak waktu setiap hari. Dalam bab ini kamu akan belajar nama benda-benda di kelas, cara menunjuk benda yang dekat dan yang jauh, serta perintah-perintah yang biasa dipakai guru. Kamu juga akan berlatih berbicara tentang mata pelajaran favoritmu.",
+  introductionEn:
+    "School is where you spend a lot of time every day. In this lesson, you will learn the names of classroom objects, how to point to things that are near and far, and the instructions teachers often use. You will also practise talking about your favourite subject.",
+  whenToUse:
+    "Kamu memakai kosakata ini di sekolah, di kursus Bahasa Inggris, dan saat belajar. Perintah seperti “Open your book” dan “Listen, please” adalah kalimat yang akan kamu dengar di setiap kelas Bahasa Inggris.",
+  theory: [
+    {
+      heading: "Things in the Classroom",
+      content:
+        "Ruang kelas (classroom) berisi banyak benda. Guru (teacher) menulis di papan tulis (board) dan murid (students) duduk di meja (desk) dan kursi (chair). Murid membawa tas (bag) berisi buku (book), pena (pen), pensil (pencil), penghapus (eraser), dan penggaris (ruler). Ada juga jam (clock) di dinding dan jendela (window) di samping kelas.",
+      bullets: [
+        "board — papan tulis; desk — meja belajar; chair — kursi",
+        "book — buku; notebook — buku catatan; pen — pena; pencil — pensil",
+        "eraser — penghapus; ruler — penggaris; bag — tas",
+        "clock — jam dinding; map — peta; picture — gambar",
+      ],
+    },
+    {
+      heading: "This Is, That Is, These Are, Those Are",
+      content:
+        "Untuk menunjuk benda, gunakan “This is” untuk satu benda yang dekat, “That is” untuk satu benda yang jauh, “These are” untuk beberapa benda yang dekat, dan “Those are” untuk beberapa benda yang jauh. Bentuk jamaknya memakai “are” dan kata benda jamak.",
+      formula: "This is my book. (dekat, satu) · That is the board. (jauh, satu) · These are my pens. (dekat, jamak) · Those are the students. (jauh, jamak)",
+      bullets: [
+        "This is + singular (dekat): This is my pencil.",
+        "That is + singular (jauh): That is the teacher's desk.",
+        "These are + plural (dekat): These are my books.",
+        "Those are + plural (jauh): Those are the chairs.",
+      ],
+    },
+    {
+      heading: "Imperatives: Instructions in Class",
+      content:
+        "Perintah (imperative) memakai kata kerja bentuk dasar tanpa subjek. Untuk perintah sopan, tambahkan “please”. Untuk larangan, tambahkan “Don't” di depan kata kerja. Guru memakai imperative setiap hari: “Open your book”, “Listen carefully”, “Sit down, please”, “Don't talk, please”.",
+      formula: "Open your book. · Listen, please. · Sit down. · Don't run in the classroom.",
+      bullets: [
+        "Open / Close your book. — Buka / Tutup bukumu.",
+        "Listen to me, please. — Dengarkan saya.",
+        "Stand up. / Sit down. — Berdiri. / Duduk.",
+        "Don't + verb: Don't talk. Don't eat in class.",
+      ],
+    },
+    {
+      heading: "School Subjects",
+      content:
+        "Mata pelajaran (subjects) di sekolah antara lain English, Maths, Science, History, and Art. Untuk bertanya tentang mata pelajaran favorit, gunakan “What is your favourite subject?” Jawab dengan “My favourite subject is English.” Untuk bertanya tentang jadwal, gunakan “What time is the English lesson?”",
+      formula: "What is your favourite subject? — My favourite subject is English. · I have English on Monday.",
+      bullets: [
+        "English — Bahasa Inggris; Maths — Matematika; Science — IPA",
+        "History — Sejarah; Art — Seni; Sport — Olahraga",
+        "I like English, but I don't like Maths.",
+        "We have English every Monday and Wednesday.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "This is my books.",
+      correct: "These are my books.",
+      note: "“Books” adalah jamak, jadi gunakan “These are”, bukan “This is”.",
+    },
+    {
+      wrong: "Don't to talk in class.",
+      correct: "Don't talk in class.",
+      note: "Setelah “Don't”, kata kerja langsung bentuk dasar tanpa “to”.",
+    },
+    {
+      wrong: "That are the students.",
+      correct: "Those are the students.",
+      note: "“That” hanya untuk satu benda. Untuk benda jamak yang jauh, gunakan “Those are”.",
+    },
+    {
+      wrong: "My favourite subject are English.",
+      correct: "My favourite subject is English.",
+      note: "“Subject” adalah satu (singular), jadi gunakan “is”, bukan “are”.",
+    },
+  ],
+  vocabulary: [
+    { word: "classroom", translation: "ruang kelas", phonetic: "/ˈklɑːsruːm/", example: "There are twenty students in our classroom.", exampleTranslation: "Ada dua puluh murid di ruang kelas kami." },
+    { word: "teacher", translation: "guru", phonetic: "/ˈtiːtʃər/", example: "Our teacher is very kind.", exampleTranslation: "Guru kami sangat baik." },
+    { word: "student", translation: "murid / siswa", phonetic: "/ˈstjuːdnt/", example: "I am a student at a school in Denpasar.", exampleTranslation: "Aku seorang murid di sekolah di Denpasar." },
+    { word: "book", translation: "buku", phonetic: "/bʊk/", example: "Please open your English book.", exampleTranslation: "Tolong buka buku Bahasa Inggrismu." },
+    { word: "notebook", translation: "buku catatan", phonetic: "/ˈnoʊtbʊk/", example: "Write the new words in your notebook.", exampleTranslation: "Tulis kata-kata baru di buku catatanmu." },
+    { word: "pen", translation: "pena", phonetic: "/pen/", example: "I write with a blue pen.", exampleTranslation: "Aku menulis dengan pena biru." },
+    { word: "pencil", translation: "pensil", phonetic: "/ˈpensəl/", example: "This is my pencil.", exampleTranslation: "Ini pensilku." },
+    { word: "eraser", translation: "penghapus", phonetic: "/ɪˈreɪsər/", example: "I need an eraser, please.", exampleTranslation: "Aku butuh penghapus." },
+    { word: "ruler", translation: "penggaris", phonetic: "/ˈruːlər/", example: "The ruler is on my desk.", exampleTranslation: "Penggaris itu ada di atas mejaku." },
+    { word: "bag", translation: "tas", phonetic: "/bæɡ/", example: "My books are in my bag.", exampleTranslation: "Buku-bukuku ada di dalam tasku." },
+    { word: "desk", translation: "meja belajar", phonetic: "/desk/", example: "Please sit at your desk.", exampleTranslation: "Tolong duduk di mejamu." },
+    { word: "board", translation: "papan tulis", phonetic: "/bɔːrd/", example: "The teacher writes on the board.", exampleTranslation: "Guru menulis di papan tulis." },
+    { word: "lesson", translation: "pelajaran", phonetic: "/ˈlesən/", example: "The English lesson starts at eight o'clock.", exampleTranslation: "Pelajaran Bahasa Inggris dimulai jam delapan." },
+    { word: "homework", translation: "pekerjaan rumah (PR)", phonetic: "/ˈhoʊmwɜːrk/", example: "Please do your homework every day.", exampleTranslation: "Tolong kerjakan PR-mu setiap hari." },
+    { word: "library", translation: "perpustakaan", phonetic: "/ˈlaɪbreri/", example: "We read books in the library.", exampleTranslation: "Kami membaca buku di perpustakaan." },
+  ],
+  examples: [
+    { en: "This is my book.", id: "Ini bukuku." },
+    { en: "That is the teacher's desk.", id: "Itu meja guru." },
+    { en: "These are my pens.", id: "Ini pena-penaku." },
+    { en: "Those are the students.", id: "Itu para murid." },
+    { en: "Open your book, please.", id: "Buka bukumu, tolong." },
+    { en: "Listen to the teacher, please.", id: "Dengarkan guru, tolong." },
+    { en: "Don't talk in class.", id: "Jangan berbicara di kelas." },
+    { en: "What is your favourite subject?", id: "Apa mata pelajaran favoritmu?" },
+    { en: "My favourite subject is English.", id: "Mata pelajaran favoritku adalah Bahasa Inggris." },
+    { en: "We have English every Monday.", id: "Kami ada pelajaran Bahasa Inggris setiap hari Senin." },
+  ],
+  dialogueTitle: "In the Classroom — The First English Lesson",
+  dialogue: [
+    { speaker: "Teacher", text: "Good morning, class. Please sit down.", translation: "Selamat pagi, anak-anak. Silakan duduk." },
+    { speaker: "Students", text: "Good morning, Miss Anna.", translation: "Selamat pagi, Bu Anna." },
+    { speaker: "Teacher", text: "Open your books, please. Page ten.", translation: "Buka bukumu, halaman sepuluh." },
+    { speaker: "Budi", text: "Excuse me, Miss. I don't have a pen.", translation: "Permisi, Bu. Saya tidak punya pena." },
+    { speaker: "Teacher", text: "That's okay, Budi. This is a pen. You can use it.", translation: "Tidak apa-apa, Budi. Ini pena. Kamu bisa memakainya." },
+    { speaker: "Budi", text: "Thank you, Miss.", translation: "Terima kasih, Bu." },
+    { speaker: "Teacher", text: "Now, listen carefully. What is your favourite subject?", translation: "Sekarang, dengarkan baik-baik. Apa mata pelajaran favoritmu?" },
+    { speaker: "Sari", text: "My favourite subject is English, Miss!", translation: "Mata pelajaran favorit saya Bahasa Inggris, Bu!" },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "Which word is correct for several things near you?",
+      options: ["This is", "That is", "These are", "Those are"],
+      answer: "These are",
+      explanation: "“These are” dipakai untuk beberapa benda yang dekat. “Those are” untuk benda jamak yang jauh.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan “This is” atau “These are”.",
+      question: "___ my books.",
+      answer: "These are",
+      explanation: "“Books” adalah jamak, jadi gunakan “These are”.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi perintah yang benar.",
+      question: "your / open / please / book",
+      answer: "Open your book please",
+      explanation: "Perintah memakai kata kerja di awal: “Open your book, please.”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "Don't to run in the classroom.",
+      answer: "Don't run in the classroom.",
+      explanation: "Setelah “Don't”, kata kerja langsung bentuk dasar tanpa “to”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Tolong tutup bukumu.",
+      answer: "Close your book, please.",
+      explanation: "“Tutup” = “Close”, “bukumu” = “your book”, “tolong” = “please”.",
+    },
+  ],
+  summary: [
+    "Benda di kelas: book, notebook, pen, pencil, eraser, ruler, bag, desk, board.",
+    "“This is / That is” untuk satu benda; “These are / Those are” untuk benda jamak.",
+    "This/These = dekat; That/Those = jauh.",
+    "Perintah (imperative): kata kerja di awal kalimat, tanpa subjek. Larangan: “Don't + verb”.",
+    "Mata pelajaran: English, Maths, Science, History, Art, Sport.",
+  ],
+  keyVocabulary: ["classroom", "teacher", "student", "book", "pen", "desk", "lesson"],
+  grammarPoints: [
+    "Demonstratives: This is / That is (singular), These are / Those are (plural).",
+    "Imperatives: Open your book. Don't talk. (kata kerja bentuk dasar, tanpa subjek)",
+  ],
+  writingTask:
+    "Tulis 6 kalimat dalam Bahasa Inggris tentang sekolahmu: nama sekolahmu, benda-benda di kelasmu, mata pelajaran favoritmu, dan satu perintah yang sering dikatakan gurumu. Contoh: “My school is in Denpasar. There are twenty students in my classroom. This is my desk. My favourite subject is English. My teacher says, ‘Open your book, please.’”",
+  readingPassage:
+    "My name is Sari. I am a student. My school is in Denpasar. There are ten classrooms in my school. My classroom is big. There are twenty students in my class. There is a big board on the wall and a clock next to the door. My desk is near the window. I have a bag with books, pens, pencils, and a ruler. My favourite subject is English. I like English because my teacher, Miss Anna, is very kind. We have English every Monday and Wednesday. I do my homework every evening.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "How many classrooms are there in Sari's school?",
+      options: ["Five", "Ten", "Twenty", "Two"],
+      answer: "Ten",
+      explanation: "Teks mengatakan: “There are ten classrooms in my school.”",
+    },
+    {
+      type: "mcq",
+      question: "What is Sari's favourite subject?",
+      options: ["Maths", "Science", "English", "History"],
+      answer: "English",
+      explanation: "Teks mengatakan: “My favourite subject is English.”",
+    },
+    {
+      type: "truefalse",
+      question: "Sari's desk is near the window.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “My desk is near the window.”",
+    },
+  ],
+  listeningText:
+    "Hello, class. I am your English teacher, Miss Anna. Please listen carefully. This is our classroom. There is a board on the wall. These are your desks. Those are the books on the shelf. Open your books, please. Page twelve. Do your homework every day. Your homework is on page thirteen. Thank you, class. See you on Monday.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "Who is the teacher?",
+      options: ["Miss Sari", "Miss Anna", "Mr Budi", "Mr Tom"],
+      answer: "Miss Anna",
+      explanation: "Audio mengatakan: “I am your English teacher, Miss Anna.”",
+    },
+    {
+      type: "mcq",
+      question: "Which page do the students open?",
+      options: ["Page ten", "Page eleven", "Page twelve", "Page thirteen"],
+      answer: "Page twelve",
+      explanation: "Audio mengatakan: “Open your books, please. Page twelve.”",
+    },
+    {
+      type: "truefalse",
+      question: "The homework is on page thirteen.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “Your homework is on page thirteen.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Which one do you write with?",
+      options: ["ruler", "eraser", "pen", "bag"],
+      answer: "pen",
+      explanation: "Kita menulis dengan pena (pen). Penggaris untuk menggaris, penghapus untuk menghapus, tas untuk membawa buku.",
+    },
+    {
+      type: "mcq",
+      question: "Complete the sentence: ___ is my pencil. (benda dekat, satu)",
+      options: ["That", "Those", "This", "These"],
+      answer: "This",
+      explanation: "Untuk satu benda yang dekat, gunakan “This is my pencil.”",
+    },
+    {
+      type: "truefalse",
+      question: "“Those are my books” is correct for books near you.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“Those” dipakai untuk benda yang JAUH. Untuk buku yang dekat, gunakan “These are my books.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the instruction: ___ your book, please. (buka)",
+      answer: "Open",
+      explanation: "“Buka bukumu” = “Open your book, please.” Perintah dimulai dengan kata kerja.",
+    },
+    {
+      type: "mcq",
+      question: "What does “homework” mean?",
+      options: ["pekerjaan rumah (PR)", "papan tulis", "ruang kelas", "perpustakaan"],
+      answer: "pekerjaan rumah (PR)",
+      explanation: "“Homework” artinya pekerjaan rumah atau PR.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: are / these / my / pencils",
+      answer: "These are my pencils",
+      explanation: "Urutan yang benar: “These are my pencils.”",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence is a correct imperative?",
+      options: ["You open your book.", "Open your book, please.", "Opens your book.", "Opening your book."],
+      answer: "Open your book, please.",
+      explanation: "Perintah memakai kata kerja bentuk dasar tanpa subjek: “Open your book, please.”",
+    },
+    {
+      type: "truefalse",
+      question: "“Don't eat in class” is a correct negative imperative.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Larangan dibentuk dengan “Don't + kata kerja bentuk dasar”: “Don't eat in class.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: My favourite ___ is English.",
+      answer: "subject",
+      explanation: "“My favourite subject is English.” — mata pelajaran favorit.",
+    },
+    {
+      type: "mcq",
+      question: "Where do you read books at school?",
+      options: ["in the library", "in the bag", "on the ruler", "under the desk"],
+      answer: "in the library",
+      explanation: "Kita membaca buku di perpustakaan (library).",
+    },
+  ],
+};

@@ -1,0 +1,313 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-09 · Asking Questions: Wh- and Yes/No — Bertanya: Wh- dan Yes/No. */
+export const chapter: Chapter = {
+  id: "a1-09",
+  level: "A1",
+  number: 9,
+  title: "Asking Questions: Wh- and Yes/No",
+  titleId: "Bertanya: Wh- dan Yes/No",
+  objectives: [
+    "Membentuk pertanyaan Yes/No dengan Do/Does dan am/is/are.",
+    "Menggunakan kata tanya Wh- (what, where, when, who, why, how) dengan benar.",
+    "Menjawab pertanyaan Yes/No dengan jawaban singkat yang benar.",
+    "Bertanya tentang informasi pribadi, keluarga, dan rutinitas orang lain.",
+  ],
+  competencies: [
+    "Mampu bertanya dengan Do/Does dan To Be dalam percakapan sehari-hari.",
+    "Mampu memakai kata tanya Wh- yang tepat sesuai informasi yang dicari.",
+    "Mampu menjawab pertanyaan dengan jawaban singkat dan lengkap.",
+  ],
+  estimatedMinutes: 40,
+  introductionId:
+    "Bertanya adalah kunci percakapan. Tanpa bertanya, kamu tidak bisa mengenal orang baru, meminta bantuan, atau mencari informasi. Dalam bab ini kamu akan belajar dua jenis pertanyaan: pertanyaan Yes/No yang dijawab “ya” atau “tidak”, dan pertanyaan Wh- yang menanyakan informasi tertentu — apa, di mana, kapan, siapa, mengapa, dan bagaimana. Kamu akan memakai To Be dari bab 5 dan Do/Does dari bab 8.",
+  introductionEn:
+    "Asking questions is the key to conversation. Without questions, you cannot meet new people, ask for help, or find information. In this lesson, you will learn two types of questions: Yes/No questions, answered with “yes” or “no”, and Wh- questions, which ask for specific information — what, where, when, who, why, and how. You will use To Be from Chapter 5 and Do/Does from Chapter 8.",
+  whenToUse:
+    "Kamu bertanya setiap hari: menanyakan nama orang baru (“What is your name?”), arah jalan (“Where is the toilet?”), jam (“What time is it?”), harga (“How much is this?”), dan kabar teman (“How are you?”). Bab ini membuat semua pertanyaan itu benar secara tata bahasa.",
+  theory: [
+    {
+      heading: "Yes/No Questions with To Be",
+      content:
+        "Pertanyaan Yes/No dengan To Be dibuat dengan memindahkan am/is/are ke depan subjek. Jawaban singkatnya memakai kata kerja yang sama: “Are you a student?” — “Yes, I am.” / “No, I'm not.” Perhatikan pasangan subjek dan To Be: I → am, you/we/they → are, he/she/it → is.",
+      formula: "Am / Is / Are + subject + … ? — Yes, I am. / No, she isn't.",
+      bullets: [
+        "Are you ready? — Yes, I am. / No, I'm not.",
+        "Is she your sister? — Yes, she is. / No, she isn't.",
+        "Is it cold today? — Yes, it is.",
+        "Jawaban singkat selalu mengulang To Be: “Yes, they are.”, bukan “Yes, they do.”",
+      ],
+    },
+    {
+      heading: "Yes/No Questions with Do / Does",
+      content:
+        "Untuk kata kerja biasa (bukan To Be), pertanyaan Yes/No memakai Do atau Does di depan subjek, lalu kata kerja bentuk dasar. Do untuk I, you, we, they; Does untuk he, she, it. Jawaban singkat: “Yes, I do.” / “No, she doesn't.” Ingat aturan bab 8: setelah does, kata kerja tanpa -s.",
+      formula: "Do / Does + subject + verb … ? — Yes, I do. / No, he doesn't.",
+      bullets: [
+        "Do you like coffee? — Yes, I do. / No, I don't.",
+        "Does he work here? — Yes, he does.",
+        "Do they live in Denpasar? — No, they don't.",
+        "Jangan memakai Do dengan To Be: “Do you are happy?” SALAH — yang benar “Are you happy?”",
+      ],
+    },
+    {
+      heading: "Wh- Questions: What, Where, When, Who",
+      content:
+        "Pertanyaan Wh- menanyakan informasi tertentu, jadi jawabannya bukan “yes” atau “no”. Letakkan kata tanya di depan pola pertanyaan biasa. What menanyakan benda atau hal, Where menanyakan tempat, When menanyakan waktu, Who menanyakan orang. Untuk kata kerja biasa, polanya: Wh- + do/does + subjek + kata kerja.",
+      formula: "Wh- + do/does + subject + verb … ? · Wh- + am/is/are + subject … ?",
+      bullets: [
+        "What is your name? — My name is Diyan.",
+        "Where do you live? — I live in Denpasar.",
+        "When do you wake up? — I wake up at six.",
+        "Who is that man? — He is my father.",
+        "What do you do every day? — I study English.",
+      ],
+    },
+    {
+      heading: "Wh- Questions: Why, How, How much, How many",
+      content:
+        "Why menanyakan alasan, dan jawabannya sering memakai because (karena): “Why do you study English?” — “Because I like it.” How menanyakan cara atau keadaan: “How are you?” — “I'm fine.” How much menanyakan harga atau jumlah yang tidak bisa dihitung; How many menanyakan jumlah yang bisa dihitung.",
+      formula: "Why … ? — Because … · How much … ? (harga) · How many … ? (jumlah)",
+      bullets: [
+        "Why are you happy? — Because today is Sunday.",
+        "How do you go to school? — By bus.",
+        "How much is this book? — It is fifty thousand rupiah.",
+        "How many brothers do you have? — I have two brothers.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "Do you are a student?",
+      correct: "Are you a student?",
+      note: "Kalimat dengan To Be tidak memakai Do/Does — pindahkan saja am/is/are ke depan.",
+    },
+    {
+      wrong: "Where you live?",
+      correct: "Where do you live?",
+      note: "Pertanyaan dengan kata kerja biasa butuh Do/Does setelah kata tanya Wh-.",
+    },
+    {
+      wrong: "What time she wakes up?",
+      correct: "What time does she wake up?",
+      note: "Subjek she memakai does, dan kata kerja kembali ke bentuk dasar: wake, bukan wakes.",
+    },
+    {
+      wrong: "How many money do you have?",
+      correct: "How much money do you have?",
+      note: "Money tidak bisa dihitung satu per satu, jadi pakai How much, bukan How many.",
+    },
+  ],
+  vocabulary: [
+    { word: "what", translation: "apa", phonetic: "/wɒt/", example: "What is your name?", exampleTranslation: "Siapa namamu?" },
+    { word: "where", translation: "di mana", phonetic: "/weər/", example: "Where do you live?", exampleTranslation: "Di mana kamu tinggal?" },
+    { word: "when", translation: "kapan", phonetic: "/wen/", example: "When do you go to school?", exampleTranslation: "Kapan kamu pergi ke sekolah?" },
+    { word: "who", translation: "siapa", phonetic: "/huː/", example: "Who is your best friend?", exampleTranslation: "Siapa sahabatmu?" },
+    { word: "why", translation: "mengapa", phonetic: "/waɪ/", example: "Why do you study English?", exampleTranslation: "Mengapa kamu belajar Bahasa Inggris?" },
+    { word: "how", translation: "bagaimana", phonetic: "/haʊ/", example: "How are you today?", exampleTranslation: "Bagaimana kabarmu hari ini?" },
+    { word: "how much", translation: "berapa (harga/jumlah)", phonetic: "/haʊ mʌtʃ/", example: "How much is this book?", exampleTranslation: "Berapa harga buku ini?" },
+    { word: "how many", translation: "berapa banyak", phonetic: "/haʊ ˈmeni/", example: "How many books do you have?", exampleTranslation: "Berapa banyak buku yang kamu punya?" },
+    { word: "because", translation: "karena", phonetic: "/bɪˈkɒz/", example: "I study English because I like it.", exampleTranslation: "Aku belajar Bahasa Inggris karena aku menyukainya." },
+    { word: "question", translation: "pertanyaan", phonetic: "/ˈkwestʃən/", example: "I have a question, please.", exampleTranslation: "Aku punya pertanyaan." },
+    { word: "answer", translation: "jawaban; menjawab", phonetic: "/ˈɑːnsər/", example: "Please answer my question.", exampleTranslation: "Tolong jawab pertanyaanku." },
+    { word: "name", translation: "nama", phonetic: "/neɪm/", example: "What is his name?", exampleTranslation: "Siapa namanya?" },
+    { word: "time", translation: "waktu; jam", phonetic: "/taɪm/", example: "What time is it?", exampleTranslation: "Jam berapa sekarang?" },
+    { word: "place", translation: "tempat", phonetic: "/pleɪs/", example: "Where is your favourite place?", exampleTranslation: "Di mana tempat favoritmu?" },
+    { word: "today", translation: "hari ini", phonetic: "/təˈdeɪ/", example: "How are you today?", exampleTranslation: "Bagaimana kabarmu hari ini?" },
+  ],
+  examples: [
+    { en: "Are you a student?", id: "Apakah kamu seorang pelajar?" },
+    { en: "Yes, I am. I am a student.", id: "Ya. Aku seorang pelajar." },
+    { en: "Do you like coffee?", id: "Apakah kamu suka kopi?" },
+    { en: "No, I don't. I like tea.", id: "Tidak. Aku suka teh." },
+    { en: "What is your name?", id: "Siapa namamu?" },
+    { en: "Where do you live?", id: "Di mana kamu tinggal?" },
+    { en: "When do you wake up?", id: "Kapan kamu bangun tidur?" },
+    { en: "Who is your best friend?", id: "Siapa sahabatmu?" },
+    { en: "Why do you study English?", id: "Mengapa kamu belajar Bahasa Inggris?" },
+    { en: "How many brothers do you have?", id: "Berapa saudara laki-laki yang kamu punya?" },
+  ],
+  dialogueTitle: "Getting to Know a New Classmate",
+  dialogue: [
+    { speaker: "Made", text: "Hello! Are you new here?", translation: "Halo! Apakah kamu baru di sini?" },
+    { speaker: "Anna", text: "Yes, I am. My name is Anna.", translation: "Ya. Namaku Anna." },
+    { speaker: "Made", text: "Nice to meet you, Anna. Where are you from?", translation: "Senang bertemu denganmu, Anna. Kamu dari mana?" },
+    { speaker: "Anna", text: "I am from Jakarta. And you?", translation: "Aku dari Jakarta. Dan kamu?" },
+    { speaker: "Made", text: "I am from Denpasar. What do you do every day?", translation: "Aku dari Denpasar. Apa yang kamu lakukan setiap hari?" },
+    { speaker: "Anna", text: "I study English and play football. Do you play football too?", translation: "Aku belajar Bahasa Inggris dan bermain sepak bola. Apakah kamu juga bermain sepak bola?" },
+    { speaker: "Made", text: "Yes, I do! Why do you like football?", translation: "Ya! Mengapa kamu suka sepak bola?" },
+    { speaker: "Anna", text: "Because it is fun and healthy!", translation: "Karena menyenangkan dan sehat!" },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih pertanyaan yang benar.",
+      question: "Which question is correct?",
+      options: ["Do you are happy?", "Are you happy?", "You are happy?", "Does you happy?"],
+      answer: "Are you happy?",
+      explanation: "Kalimat dengan To Be tidak memakai Do — pindahkan are ke depan subjek.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi pertanyaan dengan kata yang tepat.",
+      question: "___ do you live? — I live in Denpasar.",
+      answer: "Where",
+      explanation: "Jawaban menyebut tempat (Denpasar), jadi kata tanyanya Where.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi pertanyaan yang benar.",
+      question: "you / Do / English / like",
+      answer: "Do you like English",
+      explanation: "Urutan yang benar: “Do you like English?”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada pertanyaan ini.",
+      question: "What time she wakes up?",
+      answer: "What time does she wake up?",
+      explanation: "Subjek she memakai does, dan kata kerja kembali ke bentuk dasar wake.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan pertanyaan ini ke Bahasa Inggris.",
+      question: "Berapa banyak buku yang kamu punya?",
+      answer: "How many books do you have?",
+      explanation: "“Berapa banyak” untuk benda yang bisa dihitung = “How many”. “Punya” = “do you have”.",
+    },
+  ],
+  summary: [
+    "Pertanyaan Yes/No dengan To Be: Am/Is/Are + subjek. Jawaban singkat mengulang To Be.",
+    "Pertanyaan Yes/No dengan kata kerja biasa: Do/Does + subjek + kata kerja bentuk dasar.",
+    "What, Where, When, Who menanyakan hal, tempat, waktu, dan orang.",
+    "Why menanyakan alasan (jawaban: because …); How menanyakan cara atau keadaan.",
+    "How much untuk harga/jumlah tak terhitung; How many untuk jumlah yang bisa dihitung.",
+  ],
+  keyVocabulary: ["what", "where", "when", "who", "why", "how", "how many"],
+  grammarPoints: [
+    "Jangan memakai Do/Does bersama To Be: “Are you happy?” benar, “Do you are happy?” salah.",
+    "Setelah Do/Does, kata kerja selalu bentuk dasar tanpa -s.",
+  ],
+  writingTask:
+    "Tulis 8 pertanyaan dalam Bahasa Inggris untuk teman sekelasmu yang baru: 4 pertanyaan Yes/No (2 dengan To Be, 2 dengan Do/Does) dan 4 pertanyaan Wh- (what, where, when, who atau why). Contoh: “Are you a student? Do you like football? Where do you live? Why do you study English?”",
+  readingPassage:
+    "Anna is a new student at our school. She is from Jakarta. Every morning, she wakes up at six o'clock. She goes to school by bus. Her favourite subject is English. She likes English because she wants to travel around the world. Her best friend is Lisa. Lisa is from Denpasar. They eat lunch together every day. After school, Anna plays football with her friends. She is very happy at her new school. Her teacher, Mr. Budi, is very kind. He always answers her questions.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "Where is Anna from?",
+      options: ["Denpasar", "Jakarta", "Bali", "Surabaya"],
+      answer: "Jakarta",
+      explanation: "Teks mengatakan: “She is from Jakarta.”",
+    },
+    {
+      type: "mcq",
+      question: "Why does Anna like English?",
+      options: ["Because her teacher is kind.", "Because she wants to travel around the world.", "Because it is easy.", "Because her friend likes it."],
+      answer: "Because she wants to travel around the world.",
+      explanation: "Teks mengatakan: “she likes English because she wants to travel around the world.”",
+    },
+    {
+      type: "truefalse",
+      question: "Anna goes to school by bus.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “She goes to school by bus.”",
+    },
+  ],
+  listeningText:
+    "Good morning! My name is Mr. Budi. I am a teacher. Today I want to ask you some questions. What is your name? Where do you live? When do you wake up in the morning? Who is your best friend? Why do you study English? Please answer my questions. I am happy to meet you all. Now, let's learn English together!",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What is the teacher's name?",
+      options: ["Mr. Andi", "Mr. Budi", "Mr. Dedi", "Mr. Made"],
+      answer: "Mr. Budi",
+      explanation: "Audio mengatakan: “My name is Mr. Budi.”",
+    },
+    {
+      type: "mcq",
+      question: "What is the first question Mr. Budi asks?",
+      options: ["Where do you live?", "What is your name?", "When do you wake up?", "Who is your best friend?"],
+      answer: "What is your name?",
+      explanation: "Audio: pertanyaan pertama adalah “What is your name?”",
+    },
+    {
+      type: "truefalse",
+      question: "Mr. Budi is happy to meet his students.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “I am happy to meet you all.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct question.",
+      options: ["Is you a teacher?", "Are you a teacher?", "Do you a teacher?", "You are a teacher?"],
+      answer: "Are you a teacher?",
+      explanation: "Subjek you memakai are: “Are you a teacher?”",
+    },
+    {
+      type: "mcq",
+      question: "___ does she live? — She lives in Bali.",
+      options: ["What", "When", "Where", "Why"],
+      answer: "Where",
+      explanation: "Jawaban menyebut tempat (Bali), jadi kata tanyanya Where.",
+    },
+    {
+      type: "mcq",
+      question: "“Why do you study English?” — The best answer is …",
+      options: ["Yes, I do.", "Because I like it.", "At six o'clock.", "In Denpasar."],
+      answer: "Because I like it.",
+      explanation: "Pertanyaan Why dijawab dengan alasan memakai because.",
+    },
+    {
+      type: "truefalse",
+      question: "“Do she like tea?” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Subjek she memakai does: “Does she like tea?”",
+    },
+    {
+      type: "fill",
+      question: "Complete the question: ___ time is it?",
+      answer: "What",
+      explanation: "Menanyakan jam: “What time is it?”",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct short answer to “Does he play football?”",
+      options: ["Yes, he do.", "Yes, he does.", "Yes, he is.", "Yes, he play."],
+      answer: "Yes, he does.",
+      explanation: "Pertanyaan dengan does dijawab “Yes, he does.”",
+    },
+    {
+      type: "mcq",
+      question: "How ___ books do you have?",
+      options: ["much", "many", "long", "old"],
+      answer: "many",
+      explanation: "Books bisa dihitung, jadi pakai How many.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: live / do / Where / you",
+      answer: "Where do you live",
+      explanation: "Urutan yang benar: “Where do you live?”",
+    },
+    {
+      type: "mcq",
+      question: "“Who is that man?” — The best answer is …",
+      options: ["He is my father.", "He lives in Bali.", "He is happy.", "He is at home."],
+      answer: "He is my father.",
+      explanation: "Who menanyakan orang — jawabannya menyebut siapa dia.",
+    },
+    {
+      type: "truefalse",
+      question: "“How much is this book?” asks about the price.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "How much dipakai untuk menanyakan harga.",
+    },
+  ],
+};

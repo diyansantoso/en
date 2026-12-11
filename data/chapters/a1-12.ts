@@ -1,0 +1,311 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-12 · At Home: Rooms and Furniture — ruangan, perabot, there is/are, preposisi tempat. */
+export const chapter: Chapter = {
+  id: "a1-12",
+  level: "A1",
+  number: 12,
+  title: "At Home: Rooms and Furniture",
+  titleId: "Di Rumah: Ruangan dan Perabot",
+  objectives: [
+    "Menyebutkan nama-nama ruangan dan perabot rumah dalam Bahasa Inggris.",
+    "Mendeskripsikan isi rumah dengan “There is…” dan “There are…”.",
+    "Mengatakan letak benda dengan preposisi tempat: in, on, under, next to, between.",
+    "Bertanya tentang rumah seseorang dengan “Is there…?” dan “Are there…?”.",
+  ],
+  competencies: [
+    "Mampu mendeskripsikan rumah dan kamarnya sendiri dalam Bahasa Inggris.",
+    "Mampu mengatakan di mana letak sebuah benda di dalam rumah.",
+    "Mampu bertanya dan menjawab tentang isi sebuah ruangan.",
+  ],
+  estimatedMinutes: 30,
+  introductionId:
+    "Rumah adalah tempat yang paling kita kenal, jadi ini topik yang bagus untuk berlatih mendeskripsikan sesuatu. Dalam bab ini kamu akan belajar nama ruangan dan perabot, cara mengatakan ada apa di sebuah ruangan dengan “There is / There are”, dan cara mengatakan letak benda dengan preposisi tempat.",
+  introductionEn:
+    "Home is the place we know best, so it is a great topic for practising descriptions. In this lesson, you will learn the names of rooms and furniture, how to say what is in a room with “There is / There are”, and how to say where things are with prepositions of place.",
+  whenToUse:
+    "Kamu memakai kosakata ini saat bercerita tentang rumahmu, mengundang teman ke rumah, atau menjelaskan di mana letak suatu barang (“The keys are on the table”). Preposisi tempat juga dipakai di luar rumah — di kantor, di sekolah, di mana saja.",
+  theory: [
+    {
+      heading: "Rooms in a House",
+      content:
+        "Sebuah rumah (house) biasanya memiliki beberapa ruangan (rooms). Di Indonesia, rumah umumnya memiliki ruang tamu (living room), dapur (kitchen), kamar tidur (bedroom), dan kamar mandi (bathroom). Ada juga ruang makan (dining room) dan garasi (garage). Setiap ruangan memiliki perabot (furniture) khasnya.",
+      bullets: [
+        "living room — ruang tamu (sofa, television, table)",
+        "kitchen — dapur (fridge, stove, sink)",
+        "bedroom — kamar tidur (bed, wardrobe, lamp)",
+        "bathroom — kamar mandi (shower, mirror, toilet)",
+        "dining room — ruang makan (table, chairs)",
+      ],
+    },
+    {
+      heading: "There Is and There Are",
+      content:
+        "Untuk mengatakan bahwa sesuatu ada di suatu tempat, gunakan “There is” untuk satu benda (singular) dan “There are” untuk lebih dari satu benda (plural). Bentuk negatifnya adalah “There isn't” dan “There aren't”. Ini berbeda dengan “It is” — “There is” berarti “Ada…”, bukan “Itu adalah…”.",
+      formula: "There is a bed in the bedroom. · There are two chairs in the kitchen. · There isn't a TV in my room. · There aren't any books on the table.",
+      bullets: [
+        "There is + a/an + singular: There is a lamp on the table.",
+        "There are + plural: There are three bedrooms in my house.",
+        "There isn't / There aren't: There isn't a garage. There aren't any chairs here.",
+        "Tanya: Is there a bathroom? — Yes, there is. / Are there any windows? — Yes, there are.",
+      ],
+    },
+    {
+      heading: "Prepositions of Place",
+      content:
+        "Preposisi tempat (prepositions of place) menjelaskan di mana letak sebuah benda. “In” berarti di dalam, “on” berarti di atas permukaan, “under” berarti di bawah, “next to” berarti di samping, dan “between” berarti di antara dua benda.",
+      formula: "The book is on the table. · The cat is under the bed. · The lamp is next to the sofa. · The table is between the chairs.",
+      bullets: [
+        "in — di dalam: The clothes are in the wardrobe.",
+        "on — di atas: The keys are on the table.",
+        "under — di bawah: The shoes are under the bed.",
+        "next to — di samping: The fridge is next to the stove.",
+        "between — di antara: The lamp is between the bed and the table.",
+      ],
+    },
+    {
+      heading: "Describing Your Home",
+      content:
+        "Untuk mendeskripsikan rumah, gabungkan semua yang sudah dipelajari: sebutkan jumlah ruangan dengan “There are…”, sebutkan perabot dengan “There is…”, dan sebutkan letaknya dengan preposisi. Tambahkan kata sifat sederhana seperti big, small, clean, dan comfortable. Contoh: “My house is small. There are two bedrooms. There is a big sofa in the living room.”",
+      bullets: [
+        "My house is big / small.",
+        "There are two bedrooms and one bathroom.",
+        "My bedroom is comfortable. There is a bed and a desk in it.",
+        "The television is on the table, next to the window.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "There is two chairs in the kitchen.",
+      correct: "There are two chairs in the kitchen.",
+      note: "Untuk benda jamak (two chairs), gunakan “There are”, bukan “There is”.",
+    },
+    {
+      wrong: "The book is in the table.",
+      correct: "The book is on the table.",
+      note: "Benda di atas permukaan meja memakai “on”, bukan “in”. “In” berarti di dalam (misalnya di dalam laci atau lemari).",
+    },
+    {
+      wrong: "Is there a two bedrooms?",
+      correct: "Are there two bedrooms?",
+      note: "Pertanyaan untuk benda jamak memakai “Are there”, dan tidak memakai “a” sebelum angka.",
+    },
+    {
+      wrong: "My house has three room.",
+      correct: "My house has three rooms.",
+      note: "Setelah angka lebih dari satu, kata benda memakai bentuk jamak: “rooms”, bukan “room”.",
+    },
+  ],
+  vocabulary: [
+    { word: "kitchen", translation: "dapur", phonetic: "/ˈkɪtʃɪn/", example: "My mother cooks in the kitchen.", exampleTranslation: "Ibuku memasak di dapur." },
+    { word: "bedroom", translation: "kamar tidur", phonetic: "/ˈbedruːm/", example: "There is a bed in my bedroom.", exampleTranslation: "Ada tempat tidur di kamarku." },
+    { word: "bathroom", translation: "kamar mandi", phonetic: "/ˈbɑːθruːm/", example: "The bathroom is next to the bedroom.", exampleTranslation: "Kamar mandi ada di samping kamar tidur." },
+    { word: "living room", translation: "ruang tamu / ruang keluarga", phonetic: "/ˈlɪvɪŋ ruːm/", example: "We watch TV in the living room.", exampleTranslation: "Kami menonton TV di ruang tamu." },
+    { word: "bed", translation: "tempat tidur", phonetic: "/bed/", example: "The bed is big and comfortable.", exampleTranslation: "Tempat tidur itu besar dan nyaman." },
+    { word: "table", translation: "meja", phonetic: "/ˈteɪbəl/", example: "The book is on the table.", exampleTranslation: "Buku itu ada di atas meja." },
+    { word: "chair", translation: "kursi", phonetic: "/tʃeər/", example: "There are four chairs in the dining room.", exampleTranslation: "Ada empat kursi di ruang makan." },
+    { word: "sofa", translation: "sofa", phonetic: "/ˈsoʊfə/", example: "We sit on the sofa in the evening.", exampleTranslation: "Kami duduk di sofa pada malam hari." },
+    { word: "lamp", translation: "lampu", phonetic: "/læmp/", example: "The lamp is on the desk.", exampleTranslation: "Lampu itu ada di atas meja belajar." },
+    { word: "television", translation: "televisi", phonetic: "/ˈtelɪvɪʒn/", example: "There is a television in the living room.", exampleTranslation: "Ada televisi di ruang tamu." },
+    { word: "fridge", translation: "kulkas", phonetic: "/frɪdʒ/", example: "The milk is in the fridge.", exampleTranslation: "Susu itu ada di dalam kulkas." },
+    { word: "door", translation: "pintu", phonetic: "/dɔːr/", example: "Please close the door.", exampleTranslation: "Tolong tutup pintunya." },
+    { word: "window", translation: "jendela", phonetic: "/ˈwɪndoʊ/", example: "There are two windows in my bedroom.", exampleTranslation: "Ada dua jendela di kamarku." },
+    { word: "mirror", translation: "cermin", phonetic: "/ˈmɪrər/", example: "The mirror is on the wall in the bathroom.", exampleTranslation: "Cermin itu ada di dinding kamar mandi." },
+    { word: "wardrobe", translation: "lemari pakaian", phonetic: "/ˈwɔːrdroʊb/", example: "My clothes are in the wardrobe.", exampleTranslation: "Pakaianku ada di dalam lemari." },
+  ],
+  examples: [
+    { en: "There is a bed in my bedroom.", id: "Ada tempat tidur di kamarku." },
+    { en: "There are two chairs in the kitchen.", id: "Ada dua kursi di dapur." },
+    { en: "The book is on the table.", id: "Buku itu ada di atas meja." },
+    { en: "The cat is under the bed.", id: "Kucing itu ada di bawah tempat tidur." },
+    { en: "The fridge is next to the stove.", id: "Kulkas itu ada di samping kompor." },
+    { en: "Is there a television in your house?", id: "Apakah ada televisi di rumahmu?" },
+    { en: "Yes, there is. It is in the living room.", id: "Ya, ada. Televisi itu ada di ruang tamu." },
+    { en: "My house is small, but it is comfortable.", id: "Rumahku kecil, tapi nyaman." },
+    { en: "There aren't any books on the desk.", id: "Tidak ada buku di atas meja belajar." },
+    { en: "The lamp is between the bed and the window.", id: "Lampu itu ada di antara tempat tidur dan jendela." },
+  ],
+  dialogueTitle: "Visiting a Friend's House",
+  dialogue: [
+    { speaker: "Diyan", text: "Welcome to my house, Tom!", translation: "Selamat datang di rumahku, Tom!" },
+    { speaker: "Tom", text: "Thank you. Your house is very nice!", translation: "Terima kasih. Rumahmu sangat bagus!" },
+    { speaker: "Diyan", text: "Thank you. There are three bedrooms and one bathroom.", translation: "Terima kasih. Ada tiga kamar tidur dan satu kamar mandi." },
+    { speaker: "Tom", text: "Is there a living room?", translation: "Apakah ada ruang tamu?" },
+    { speaker: "Diyan", text: "Yes, there is. This is the living room. There is a sofa and a television here.", translation: "Ya, ada. Ini ruang tamunya. Ada sofa dan televisi di sini." },
+    { speaker: "Tom", text: "Where is the kitchen?", translation: "Di mana dapurnya?" },
+    { speaker: "Diyan", text: "The kitchen is next to the living room. The fridge is in the kitchen.", translation: "Dapur ada di samping ruang tamu. Kulkas ada di dapur." },
+    { speaker: "Tom", text: "Great! Your house is comfortable.", translation: "Bagus! Rumahmu nyaman." },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "Which sentence is correct?",
+      options: ["There is two beds.", "There are two beds.", "There are a bed.", "There is beds."],
+      answer: "There are two beds.",
+      explanation: "Untuk benda jamak (two beds), gunakan “There are”.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan “is” atau “are”.",
+      question: "There ___ a lamp on the table.",
+      answer: "is",
+      explanation: "“A lamp” adalah satu benda (singular), jadi gunakan “There is”.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "is / the / on / book / table / the",
+      answer: "The book is on the table",
+      explanation: "Urutan yang benar: “The book is on the table.”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "The shoes are in the bed.",
+      answer: "The shoes are under the bed.",
+      explanation: "Sepatu di bawah tempat tidur memakai “under”, bukan “in”. “In the bed” berarti di dalam (di atas kasur, di bawah selimut).",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Ada televisi di ruang tamu.",
+      answer: "There is a television in the living room.",
+      explanation: "“Ada…” = “There is…”, “televisi” = “television”, “di ruang tamu” = “in the living room”.",
+    },
+  ],
+  summary: [
+    "Ruangan rumah: kitchen, bedroom, bathroom, living room, dining room.",
+    "“There is” untuk satu benda; “There are” untuk benda jamak.",
+    "Pertanyaan: “Is there…?” (singular) dan “Are there…?” (plural).",
+    "Preposisi tempat: in (di dalam), on (di atas), under (di bawah), next to (di samping), between (di antara).",
+    "Deskripsikan rumah dengan menggabungkan There is/are + preposisi + kata sifat (big, small, comfortable).",
+  ],
+  keyVocabulary: ["kitchen", "bedroom", "bathroom", "living room", "bed", "table", "chair"],
+  grammarPoints: [
+    "There is + singular / There are + plural: There is a bed. There are two chairs.",
+    "Prepositions of place: in, on, under, next to, between.",
+  ],
+  writingTask:
+    "Tulis 6 kalimat dalam Bahasa Inggris tentang rumahmu: berapa kamar yang ada, apa saja yang ada di kamarmu, dan di mana letak tiga benda di rumahmu. Contoh: “My house is small. There are two bedrooms. There is a bed and a desk in my bedroom. The television is in the living room. The fridge is in the kitchen. The lamp is on the desk.”",
+  readingPassage:
+    "My house is in Denpasar. It is a small house, but it is comfortable. There are two bedrooms, one bathroom, a kitchen, and a living room. In the living room, there is a big sofa and a television. The television is on a small table. In the kitchen, there is a fridge and a stove. The fridge is next to the window. My bedroom is my favourite room. There is a bed, a desk, and a lamp in it. The lamp is on the desk, and my books are on the desk too. There are two windows in my bedroom.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "How many bedrooms are there in the house?",
+      options: ["One", "Two", "Three", "Four"],
+      answer: "Two",
+      explanation: "Teks mengatakan: “There are two bedrooms, one bathroom, a kitchen, and a living room.”",
+    },
+    {
+      type: "mcq",
+      question: "Where is the television?",
+      options: ["In the kitchen", "In the bedroom", "In the living room", "In the bathroom"],
+      answer: "In the living room",
+      explanation: "Teks mengatakan: “In the living room, there is a big sofa and a television.”",
+    },
+    {
+      type: "truefalse",
+      question: "The fridge is next to the window.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “The fridge is next to the window.”",
+    },
+  ],
+  listeningText:
+    "This is my house. My house has three rooms: a bedroom, a kitchen, and a living room. There is a bed and a wardrobe in my bedroom. The wardrobe is next to the door. In the kitchen, there is a fridge and a table. There are two chairs next to the table. In the living room, there is a sofa, a lamp, and a television. The lamp is on the table, between the sofa and the window. I like my house very much.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "How many rooms are there in the house?",
+      options: ["Two", "Three", "Four", "Five"],
+      answer: "Three",
+      explanation: "Audio mengatakan: “My house has three rooms: a bedroom, a kitchen, and a living room.”",
+    },
+    {
+      type: "mcq",
+      question: "Where is the wardrobe?",
+      options: ["Next to the window", "Next to the door", "Under the bed", "On the table"],
+      answer: "Next to the door",
+      explanation: "Audio mengatakan: “The wardrobe is next to the door.”",
+    },
+    {
+      type: "truefalse",
+      question: "There is a television in the living room.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “In the living room, there is a sofa, a lamp, and a television.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Which room do you cook in?",
+      options: ["bedroom", "bathroom", "kitchen", "garage"],
+      answer: "kitchen",
+      explanation: "Kita memasak di dapur (kitchen).",
+    },
+    {
+      type: "mcq",
+      question: "Complete the sentence: There ___ three windows in my bedroom.",
+      options: ["is", "are", "am", "be"],
+      answer: "are",
+      explanation: "“Three windows” adalah jamak, jadi gunakan “There are”.",
+    },
+    {
+      type: "truefalse",
+      question: "“There is a book on the table” means the book is under the table.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“On the table” berarti di ATAS meja, bukan di bawah.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: The cat is ___ the bed. (di bawah)",
+      answer: "under",
+      explanation: "“Di bawah” dalam Bahasa Inggris adalah “under”: “The cat is under the bed.”",
+    },
+    {
+      type: "mcq",
+      question: "Which word means “lemari pakaian”?",
+      options: ["fridge", "wardrobe", "mirror", "lamp"],
+      answer: "wardrobe",
+      explanation: "“Wardrobe” artinya lemari pakaian. Fridge = kulkas, mirror = cermin, lamp = lampu.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: there / a / is / sofa / the / in / living room",
+      answer: "There is a sofa in the living room",
+      explanation: "Urutan yang benar: “There is a sofa in the living room.”",
+    },
+    {
+      type: "mcq",
+      question: "Which question is correct?",
+      options: ["Is there any chairs?", "Are there any chairs?", "There is chairs?", "Are there a chair?"],
+      answer: "Are there any chairs?",
+      explanation: "Untuk benda jamak (chairs), pertanyaan memakai “Are there”.",
+    },
+    {
+      type: "truefalse",
+      question: "“Between” means “di antara dua benda”.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“Between” artinya di antara, misalnya “between the bed and the table”.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: The mirror is ___ the wall. (di samping)",
+      answer: "next to",
+      explanation: "“Di samping” adalah “next to”. Perhatikan: “on the wall” berarti menempel di dinding; “next to the wall” berarti di samping dinding.",
+    },
+    {
+      type: "mcq",
+      question: "What is in the bathroom?",
+      options: ["a bed", "a stove", "a shower", "a sofa"],
+      answer: "a shower",
+      explanation: "Shower (pancuran) ada di kamar mandi. Bed ada di kamar tidur, stove di dapur, sofa di ruang tamu.",
+    },
+  ],
+};

@@ -1,0 +1,313 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-05 · To Be: am / is / are — To Be: am / is / are. */
+export const chapter: Chapter = {
+  id: "a1-05",
+  level: "A1",
+  number: 5,
+  title: "To Be: am / is / are",
+  titleId: "To Be: am / is / are",
+  objectives: [
+    "Memahami dan memakai kata kerja “to be”: am, is, are sesuai subjek.",
+    "Membuat kalimat positif, negatif, dan pertanyaan dengan am / is / are.",
+    "Menggunakan bentuk singkat (contractions): I’m, you’re, he’s, isn’t, aren’t.",
+    "Memakai to be untuk identitas, asal, usia, pekerjaan, perasaan, dan lokasi.",
+  ],
+  competencies: [
+    "Mampu membuat kalimat “to be” yang benar untuk semua subjek (I, you, he, she, it, we, they).",
+    "Mampu bertanya dan menjawab dengan “Are you …?” dan “Is he/she …?” serta jawaban singkat Yes/No.",
+    "Mampu mendeskripsikan diri sendiri dan orang lain dengan kalimat to be.",
+  ],
+  estimatedMinutes: 35,
+  introductionId:
+    "“To be” adalah kata kerja terpenting dalam Bahasa Inggris. Kamu sudah memakainya sejak bab 2: “I’m Diyan”, “She is a teacher”, “They are students”. Dalam bab ini kamu akan mempelajari polanya secara lengkap: kapan memakai am, is, atau are, cara membuat kalimat negatif, dan cara bertanya. Kuasai bab ini, dan hampir semua kalimat dasar Bahasa Inggris menjadi mungkin.",
+  introductionEn:
+    "“To be” is the most important verb in English. You have already used it since Chapter 2: “I’m Diyan”, “She is a teacher”, “They are students”. In this lesson, you will learn the full pattern: when to use am, is, or are, how to make negative sentences, and how to ask questions. Master this chapter, and almost every basic English sentence becomes possible.",
+  whenToUse:
+    "To be dipakai di hampir setiap kalimat: memperkenalkan diri (“I’m a student”), menyebutkan asal (“She is from Bali”), usia (“He is twenty years old”), pekerjaan (“They are teachers”), perasaan (“I’m happy”), dan lokasi (“The book is on the table”). Tanpa to be, kamu tidak bisa membuat kalimat lengkap.",
+  theory: [
+    {
+      heading: "am / is / are — Which One?",
+      content:
+        "Kata kerja “to be” berubah bentuk mengikuti subjeknya. “I” memakai “am”. “He”, “she”, dan “it” memakai “is”. “You”, “we”, dan “they” memakai “are”. Tidak ada pengecualian pada pola ini — hafalkan pasangannya dan kalimatmu selalu benar.",
+      formula: "I + am · He/She/It + is · You/We/They + are",
+      bullets: [
+        "I am Diyan. — Aku Diyan.",
+        "He is a teacher. — Dia (laki-laki) seorang guru.",
+        "She is from Badung. — Dia (perempuan) dari Badung.",
+        "It is a book. — Ini sebuah buku.",
+        "You are my friend. — Kamu temanku.",
+        "We are students. — Kami murid.",
+        "They are happy. — Mereka senang.",
+      ],
+    },
+    {
+      heading: "Contractions — Bentuk Singkat",
+      content:
+        "Dalam percakapan dan tulisan santai, to be hampir selalu disingkat: I’m (I am), you’re (you are), he’s (he is), she’s (she is), it’s (it is), we’re (we are), they’re (they are). Bentuk singkat terdengar lebih natural — gunakan ini saat berbicara.",
+      formula: "I’m · you’re · he’s · she’s · it’s · we’re · they’re",
+      bullets: [
+        "I’m fine, thank you. — Aku baik, terima kasih.",
+        "She’s my teacher. — Dia guruku.",
+        "They’re students. — Mereka murid.",
+        "It’s seven o’clock. — Sekarang jam tujuh tepat.",
+      ],
+    },
+    {
+      heading: "Negative Sentences — Kalimat Negatif",
+      content:
+        "Untuk membuat kalimat negatif, tambahkan “not” setelah am/is/are: “I am not a doctor.” Bentuk singkatnya: “I’m not …”, “isn’t” (is not), “aren’t” (are not). Perhatikan: “am not” TIDAK punya bentuk singkat “amn’t” — tetap “I’m not”.",
+      formula: "am not · is not = isn’t · are not = aren’t · I’m not (tidak ada “amn’t”)",
+      bullets: [
+        "I am not a teacher. / I’m not a teacher. — Aku bukan guru.",
+        "He is not from Jakarta. / He isn’t from Jakarta. — Dia bukan dari Jakarta.",
+        "They are not students. / They aren’t students. — Mereka bukan murid.",
+      ],
+    },
+    {
+      heading: "Questions and Short Answers — Pertanyaan dan Jawaban Singkat",
+      content:
+        "Untuk bertanya, pindahkan am/is/are ke depan subjek: “Are you a student?” — “Yes, I am.” / “No, I’m not.” Jawaban singkat selalu mengulang to be yang sama: “Is she a teacher?” — “Yes, she is.” Jangan jawab hanya “Yes” atau “No” — tambahkan subjek + to be agar terdengar sopan dan lengkap.",
+      formula: "Are you …? → Yes, I am. / No, I’m not. · Is he …? → Yes, he is. / No, he isn’t.",
+      bullets: [
+        "Are you from Bali? — Yes, I am. / No, I’m not.",
+        "Is he twenty years old? — Yes, he is.",
+        "Are they happy? — Yes, they are. / No, they aren’t.",
+        "Is it Monday today? — Yes, it is.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "“She are a teacher.” atau “They is happy.”",
+      correct: "“She is a teacher.” — “They are happy.”",
+      note: "He/she/it selalu dengan “is”; you/we/they selalu dengan “are”. Jangan tertukar.",
+    },
+    {
+      wrong: "“I am not teacher.” (tanpa “a”).",
+      correct: "“I’m not a teacher.”",
+      note: "Kalimat negatif tetap memakai “a/an” sebelum pekerjaan: not a teacher, not an engineer.",
+    },
+    {
+      wrong: "“Are you a student?” dijawab “Yes, I’m.” atau hanya “Yes.”",
+      correct: "“Yes, I am.” — jawaban singkat memakai bentuk penuh “am”, bukan “I’m”.",
+      note: "Dalam jawaban singkat, to be TIDAK disingkat: “Yes, I am.”, “Yes, she is.”, “No, they aren’t.”",
+    },
+    {
+      wrong: "“He is twenty years.” (tanpa “old”) atau “I am from Indonesian.”",
+      correct: "“He is twenty years old.” — “I am from Indonesia.”",
+      note: "Ingat pelajaran bab 3 dan 4: usia memakai “years old”, asal memakai nama negara setelah “from”.",
+    },
+  ],
+  vocabulary: [
+    { word: "am", translation: "adalah (untuk I)", phonetic: "/æm/", example: "I am a student.", exampleTranslation: "Aku seorang murid." },
+    { word: "is", translation: "adalah (untuk he/she/it)", phonetic: "/ɪz/", example: "She is my teacher.", exampleTranslation: "Dia guruku." },
+    { word: "are", translation: "adalah (untuk you/we/they)", phonetic: "/ɑːr/", example: "They are my friends.", exampleTranslation: "Mereka teman-temanku." },
+    { word: "happy", translation: "senang / bahagia", phonetic: "/ˈhæpi/", example: "I am happy today.", exampleTranslation: "Aku senang hari ini." },
+    { word: "tired", translation: "lelah", phonetic: "/ˈtaɪərd/", example: "She is tired after school.", exampleTranslation: "Dia lelah setelah sekolah." },
+    { word: "ready", translation: "siap", phonetic: "/ˈredi/", example: "Are you ready?", exampleTranslation: "Apakah kamu siap?" },
+    { word: "here", translation: "di sini", phonetic: "/hɪər/", example: "I am here.", exampleTranslation: "Aku di sini." },
+    { word: "there", translation: "di sana", phonetic: "/ðeər/", example: "The book is there.", exampleTranslation: "Buku itu di sana." },
+    { word: "at home", translation: "di rumah", phonetic: "/æt hoʊm/", example: "My mother is at home.", exampleTranslation: "Ibuku di rumah." },
+    { word: "at school", translation: "di sekolah", phonetic: "/æt skuːl/", example: "The children are at school.", exampleTranslation: "Anak-anak ada di sekolah." },
+    { word: "not", translation: "tidak / bukan", phonetic: "/nɒt/", example: "I am not a doctor.", exampleTranslation: "Aku bukan dokter." },
+    { word: "yes", translation: "ya", phonetic: "/jes/", example: "Yes, I am a student.", exampleTranslation: "Ya, aku seorang murid." },
+    { word: "no", translation: "tidak", phonetic: "/noʊ/", example: "No, I’m not from Jakarta.", exampleTranslation: "Tidak, aku bukan dari Jakarta." },
+    { word: "he", translation: "dia (laki-laki)", phonetic: "/hiː/", example: "He is my brother.", exampleTranslation: "Dia kakakku (laki-laki)." },
+    { word: "they", translation: "mereka", phonetic: "/ðeɪ/", example: "They are happy.", exampleTranslation: "Mereka senang." },
+  ],
+  examples: [
+    { en: "I am Diyan. I am from Denpasar.", id: "Aku Diyan. Aku dari Denpasar." },
+    { en: "She is a teacher. She is twenty-eight years old.", id: "Dia seorang guru. Dia berumur dua puluh delapan tahun." },
+    { en: "He is not a doctor. He is an engineer.", id: "Dia bukan dokter. Dia seorang insinyur." },
+    { en: "Are you a student? — Yes, I am.", id: "Apakah kamu murid? — Ya." },
+    { en: "Is she from Bali? — No, she isn’t. She is from Java.", id: "Apakah dia dari Bali? — Bukan. Dia dari Jawa." },
+    { en: "We are happy today. It is Friday!", id: "Kami senang hari ini. Sekarang hari Jumat!" },
+    { en: "They are my friends. They are from Badung.", id: "Mereka teman-temanku. Mereka dari Badung." },
+    { en: "It is seven o’clock. Are you ready?", id: "Sekarang jam tujuh tepat. Apakah kamu siap?" },
+    { en: "My mother is at home. My father is at school.", id: "Ibuku di rumah. Ayahku di sekolah." },
+    { en: "I’m not tired. I’m happy!", id: "Aku tidak lelah. Aku senang!" },
+  ],
+  dialogueTitle: "A New Student at School",
+  dialogue: [
+    { speaker: "Anna", text: "Good morning! Are you a new student?", translation: "Selamat pagi! Apakah kamu murid baru?" },
+    { speaker: "Diyan", text: "Good morning! Yes, I am. My name is Diyan.", translation: "Selamat pagi! Ya. Namaku Diyan." },
+    { speaker: "Anna", text: "Nice to meet you, Diyan. I’m Miss Anna. I’m your teacher.", translation: "Senang bertemu denganmu, Diyan. Aku Bu Anna. Aku gurumu." },
+    { speaker: "Diyan", text: "Nice to meet you too. Are you from England?", translation: "Senang bertemu denganmu juga. Apakah Ibu dari Inggris?" },
+    { speaker: "Anna", text: "Yes, I am. And you? Are you from Denpasar?", translation: "Ya. Dan kamu? Apakah kamu dari Denpasar?" },
+    { speaker: "Diyan", text: "Yes, I am. I’m twenty-eight years old.", translation: "Ya. Aku dua puluh delapan tahun." },
+    { speaker: "Anna", text: "Great! Are you ready for class?", translation: "Bagus! Apakah kamu siap untuk kelas?" },
+    { speaker: "Diyan", text: "Yes, I am. I’m happy to be here!", translation: "Ya. Aku senang berada di sini!" },
+  ],
+  practice: [
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan am, is, atau are.",
+      question: "She ___ my teacher. She ___ from England.",
+      answer: "is",
+      explanation: "“She” memakai “is” dalam kedua kalimat: “She is my teacher. She is from England.”",
+    },
+    {
+      type: "mcq",
+      instruction: "Pilih bentuk to be yang benar.",
+      question: "They ___ my friends. They ___ from Badung.",
+      options: ["is", "are", "am", "isn’t"],
+      answer: "are",
+      explanation: "“They” memakai “are”: “They are my friends.”",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi pertanyaan yang benar.",
+      question: "a / you / Are / student",
+      answer: "Are you a student",
+      explanation: "Pertanyaan yang benar: “Are you a student?”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat berikut.",
+      question: "“She are happy today.” — Perbaiki kalimat ini.",
+      answer: "She is happy today.",
+      explanation: "“She” memakai “is”, bukan “are”: “She is happy today.”",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Apakah kamu dari Bali? — Ya, saya dari Bali.",
+      answer: "Are you from Bali? Yes, I am.",
+      explanation: "“Are you from Bali?” — jawaban singkat: “Yes, I am.” (bukan “Yes, I’m.”)",
+    },
+  ],
+  summary: [
+    "I + am, he/she/it + is, you/we/they + are. Tidak ada pengecualian.",
+    "Bentuk singkat: I’m, you’re, he’s, she’s, it’s, we’re, they’re — dipakai dalam percakapan.",
+    "Kalimat negatif: tambahkan “not” — isn’t (is not), aren’t (are not), I’m not.",
+    "Pertanyaan: pindahkan am/is/are ke depan — “Are you …?”, “Is she …?”",
+    "Jawaban singkat memakai bentuk penuh: “Yes, I am.” / “No, she isn’t.”",
+  ],
+  keyVocabulary: ["am", "is", "are", "happy", "tired", "ready", "not"],
+  grammarPoints: [
+    "To be adalah kata kerja penghubung: subjek + am/is/are + pelengkap (nama, pekerjaan, asal, usia, perasaan, lokasi).",
+    "Dalam jawaban singkat Yes/No, to be tidak disingkat: “Yes, I am.” bukan “Yes, I’m.”",
+  ],
+  writingTask:
+    "Tulis 6 kalimat tentang dirimu dan satu temanmu memakai am/is/are, termasuk satu kalimat negatif dan satu pertanyaan. Contoh: “I am Diyan. I am from Denpasar. I am not a teacher. My friend is Sinta. She is a student. Is she happy? Yes, she is.”",
+  readingPassage:
+    "Hello! My name is Tom. I am from England. I am twenty years old. I am a student. My teacher is Miss Anna. She is from England too. She is very kind. My friends are Budi and Sinta. Budi is from Denpasar, and Sinta is from Badung. We are happy at school. Today is Friday. It is nine o’clock in the morning. We are ready for our English class!",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "Where is Tom from?",
+      options: ["Indonesia", "England", "Badung", "Denpasar"],
+      answer: "England",
+      explanation: "Teks mengatakan: “I am from England.”",
+    },
+    {
+      type: "mcq",
+      question: "Who is Miss Anna?",
+      options: ["Tom’s friend", "Tom’s teacher", "Tom’s mother", "Tom’s sister"],
+      answer: "Tom’s teacher",
+      explanation: "Teks mengatakan: “My teacher is Miss Anna.”",
+    },
+    {
+      type: "truefalse",
+      question: "Budi is from Badung.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Budi dari Denpasar; Sinta yang dari Badung.",
+    },
+  ],
+  listeningText:
+    "Hi! I am Sinta. I am a student. I am fifteen years old. I am from Badung, Bali. My school is in Denpasar. My teacher is Mr. Budi. He is a good teacher. My best friend is Diyan. He is not a student. He is an IT support technician. We are happy today. It is Monday, and we are ready to learn English!",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "How old is Sinta?",
+      options: ["Twenty years old", "Fifteen years old", "Twenty-five years old", "Five years old"],
+      answer: "Fifteen years old",
+      explanation: "Audio mengatakan: “I am fifteen years old.”",
+    },
+    {
+      type: "mcq",
+      question: "What is Diyan’s job?",
+      options: ["He is a teacher.", "He is a student.", "He is an IT support technician.", "He is a doctor."],
+      answer: "He is an IT support technician.",
+      explanation: "Audio mengatakan: “He is an IT support technician.”",
+    },
+    {
+      type: "truefalse",
+      question: "Sinta’s teacher is Mr. Budi.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “My teacher is Mr. Budi.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["She are a teacher.", "She is a teacher.", "She am a teacher.", "She be a teacher."],
+      answer: "She is a teacher.",
+      explanation: "“She” memakai “is”: “She is a teacher.”",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["They is happy.", "They are happy.", "They am happy.", "They be happy."],
+      answer: "They are happy.",
+      explanation: "“They” memakai “are”: “They are happy.”",
+    },
+    {
+      type: "mcq",
+      question: "What is the contraction of “I am”?",
+      options: ["I’m", "I’re", "I’s", "I amn’t"],
+      answer: "I’m",
+      explanation: "Bentuk singkat “I am” adalah “I’m”.",
+    },
+    {
+      type: "truefalse",
+      question: "“He isn’t from Jakarta.” is correct English.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“Isn’t” adalah bentuk singkat “is not” — kalimatnya benar.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: “You ___ my best friend.”",
+      answer: "are",
+      explanation: "“You” memakai “are”: “You are my best friend.”",
+    },
+    {
+      type: "mcq",
+      question: "What is the correct short answer to “Are you a student?”",
+      options: ["Yes, I’m.", "Yes, I am.", "Yes, I are.", "Yes, I is."],
+      answer: "Yes, I am.",
+      explanation: "Jawaban singkat memakai bentuk penuh: “Yes, I am.”",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: is / teacher / She / a",
+      answer: "She is a teacher",
+      explanation: "Kalimat yang benar: “She is a teacher.”",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct negative sentence.",
+      options: ["I am not a doctor.", "I not am a doctor.", "I am no a doctor.", "I amn’t a doctor."],
+      answer: "I am not a doctor.",
+      explanation: "Negatif yang benar: subjek + am/is/are + not. “Amn’t” tidak ada.",
+    },
+    {
+      type: "truefalse",
+      question: "“We is students.” is correct English.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“We” memakai “are”: “We are students.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the question: “___ she from Bali?”",
+      answer: "Is",
+      explanation: "“She” memakai “Is” di awal pertanyaan: “Is she from Bali?”",
+    },
+  ],
+};

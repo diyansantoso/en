@@ -1,0 +1,325 @@
+import type { Chapter } from "../../lib/types";
+
+/** C1-01 · Advanced Grammatical Structures — bab pembuka level C1 (Advanced). */
+export const chapter: Chapter = {
+  id: "c1-01",
+  level: "C1",
+  number: 1,
+  title: "Advanced Grammatical Structures",
+  titleId: "Advanced Grammatical Structures",
+  objectives: [
+    "Menggunakan inversion untuk penekanan dalam tulisan dan pidato formal.",
+    "Membangun cleft sentences (it-clefts dan wh-clefts) untuk memfokuskan informasi.",
+    "Memakai kolokasi tingkat lanjut dan hedging secara tepat dalam register akademik dan profesional.",
+    "Memilih struktur gramatikal yang sesuai dengan tujuan retoris: penekanan, kontras, atau kehati-hatian.",
+  ],
+  competencies: [
+    "Mampu menulis dan berbicara dengan struktur yang luwes, bervariasi, dan bernuansa formal.",
+    "Mampu mengenali dan memakai inversion, cleft sentences, dan ellipsis dalam teks autentik.",
+    "Mampu membedakan register formal dan informal serta menyesuaikan struktur kalimat dengan konteks.",
+  ],
+  estimatedMinutes: 45,
+  introductionId:
+    "Di level C1, tata bahasa bukan lagi sekadar soal benar atau salah — melainkan soal efek. Bagaimana kamu memberi penekanan pada satu kata? Bagaimana kamu terdengar tegas tanpa terdengar kasar? Bagaimana kamu menyampaikan keraguan secara elegan? Jawabannya ada pada struktur tingkat lanjut: inversion, cleft sentences, dan kolokasi yang tepat. Bab ini adalah peta umum seluruh level C1 — kamu akan bertemu masing-masing struktur ini lebih dalam di bab-bab berikutnya, dari inversion negatif sampai hedging akademik.",
+  introductionEn:
+    "At C1 level, grammar is no longer just a matter of right or wrong — it is a matter of effect. How do you emphasise a single word? How do you sound firm without sounding blunt? How do you express doubt elegantly? The answers lie in advanced structures: inversion, cleft sentences, and precise collocations. This chapter is the map for the whole C1 level — you will meet each of these structures in depth in later chapters, from negative inversion to academic hedging.",
+  whenToUse:
+    "Struktur tingkat lanjut dipakai dalam esai akademik, laporan profesional, presentasi, negosiasi, dan pidato — kapan pun kamu perlu menekankan satu poin, menyampaikan kritik dengan sopan, atau meyakinkan audiens yang kritis. Struktur ini juga muncul terus-menerus dalam teks autentik: artikel koran, jurnal, dan pidato publik, sehingga memahaminya adalah kunci membaca tingkat lanjut.",
+  theory: [
+    {
+      heading: "Inversion for Emphasis",
+      content:
+        "Inversion membalik urutan subjek dan kata kerja bantu untuk memberi penekanan, terutama setelah adverbial negatif atau restriktif di awal kalimat. Polanya: negative adverbial + auxiliary + subject + main verb. Contoh: “Never have I seen such dedication.” (bukan “I have never seen…”) — versi inversion jauh lebih dramatis dan formal. Inversion juga dipakai setelah “only” (only after, only when, only then), “hardly/scarcely … when”, “no sooner … than”, dan dalam conditional tanpa “if”: “Had I known earlier, I would have acted.”",
+      formula: "Never / Rarely / Seldom / Little + auxiliary + subject + verb · Only after … + auxiliary + subject + verb · Had + subject + past participle (conditional)",
+      bullets: [
+        "Rarely does a single decision change a company so profoundly.",
+        "Not only did she win the award, but she also founded a charity.",
+        "Only when the results were published did the public understand the scale of the problem.",
+        "No sooner had the meeting begun than the director resigned.",
+        "Should you require further information, please contact our office.",
+      ],
+    },
+    {
+      heading: "Cleft Sentences: It-clefts and Wh-clefts",
+      content:
+        "Cleft sentence membelah satu kalimat menjadi dua bagian untuk menyorot satu unsur. It-cleft memakai pola “It is/was + unsur yang ditekankan + that/who + sisa kalimat”: “It was the marketing team that saved the launch.” Wh-cleft (pseudo-cleft) memakai “What … is/was …”: “What saved the launch was the marketing team's quick thinking.” Keduanya dipakai saat kamu ingin mengoreksi asumsi (“It wasn't the budget that failed — it was the timing”) atau memperkenalkan topik baru dengan penekanan.",
+      formula: "It-cleft: It + be + focused element + that/who + clause · Wh-cleft: What + clause + be + focused element",
+      bullets: [
+        "It was in 2019 that the company expanded overseas.",
+        "What the team needs most is clear leadership.",
+        "It isn't money that motivates them; it's recognition.",
+        "What worries investors is not the loss itself, but the lack of transparency.",
+      ],
+    },
+    {
+      heading: "Advanced Collocations and Hedging",
+      content:
+        "Di level C1, ketepatan memilih kata sama pentingnya dengan tata bahasa. Kolokasi adalah pasangan kata yang secara natural dipakai bersama: kita mengatakan “draw a conclusion”, bukan “make a conclusion”; “raise concerns”, bukan “lift concerns”; “a heated debate”, bukan “a hot debate”. Hedging adalah cara melembutkan klaim dengan kata seperti “tend to”, “appear to”, “suggest”, “arguably”, “to some extent” — sangat penting dalam tulisan akademik, di mana klaim mutlak tanpa bukti dianggap tidak profesional.",
+      bullets: [
+        "Collocations: draw a conclusion, raise concerns, pose a threat, meet a deadline, take a stance.",
+        "Hedging: “The results suggest that the policy may have contributed to the decline.”",
+        "Hedging: “To some extent, the findings support the hypothesis.”",
+        "Hindari kolokasi yang salah: ✗ “do a mistake” → ✓ “make a mistake”; ✗ “big rain” → ✓ “heavy rain”.",
+      ],
+    },
+    {
+      heading: "Ellipsis, Substitution, and Fronting",
+      content:
+        "Penutur mahir sering menghilangkan kata yang sudah jelas dari konteks (ellipsis) atau menggantinya dengan kata pendek (substitution) agar kalimat tidak berulang. Contoh: “Some delegates supported the proposal; others didn't.” (didn't = didn't support it). Fronting memindahkan unsur ke awal kalimat untuk penekanan: “Such was the chaos that the session was abandoned.” dan “Under no circumstances should safety procedures be ignored.” Ketiga perangkat ini membuat teks terasa padat, elegan, dan kohesif — ciri tulisan C1 yang baik.",
+      bullets: [
+        "Ellipsis: “I wanted to attend, but I couldn't.” (couldn't attend)",
+        "Substitution: “The first draft was weak. This one is far stronger.” (one = draft)",
+        "Fronting: “Rarely in history has a single speech changed so many minds.”",
+        "Fronting dengan so/such: “So great was the demand that tickets sold out in minutes.”",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "Never I have seen such dedication.",
+      correct: "Never have I seen such dedication.",
+      note: "Setelah adverbial negatif di awal kalimat, subjek dan auxiliary harus dibalik (inversion).",
+    },
+    {
+      wrong: "It is the marketing team which saved the launch.",
+      correct: "It is the marketing team that saved the launch.",
+      note: "Dalam it-cleft untuk orang, gunakan “that” atau “who” — bukan “which”.",
+    },
+    {
+      wrong: "The report makes a conclusion that sales will fall.",
+      correct: "The report draws the conclusion that sales will fall.",
+      note: "Kolokasi yang benar adalah “draw a conclusion”, bukan “make a conclusion”.",
+    },
+    {
+      wrong: "Had I knew earlier, I would have acted.",
+      correct: "Had I known earlier, I would have acted.",
+      note: "Dalam conditional inversion, gunakan past participle (known), bukan past simple (knew).",
+    },
+  ],
+  vocabulary: [
+    { word: "emphasis", translation: "penekanan", phonetic: "/ˈemfəsɪs/", example: "Inversion places emphasis on the negative adverbial.", exampleTranslation: "Inversion memberi penekanan pada adverbial negatif." },
+    { word: "profoundly", translation: "secara mendalam / sangat", phonetic: "/prəˈfaʊndli/", example: "The crisis affected the industry profoundly.", exampleTranslation: "Krisis itu memengaruhi industri secara mendalam." },
+    { word: "draw a conclusion", translation: "menarik kesimpulan", phonetic: "/drɔː ə kənˈkluːʒn/", example: "It is too early to draw any firm conclusions.", exampleTranslation: "Masih terlalu dini untuk menarik kesimpulan yang pasti." },
+    { word: "raise concerns", translation: "menimbulkan kekhawatiran", phonetic: "/reɪz kənˈsɜːnz/", example: "The new regulations have raised concerns among small businesses.", exampleTranslation: "Peraturan baru itu telah menimbulkan kekhawatiran di kalangan usaha kecil." },
+    { word: "arguably", translation: "bisa dikatakan / bisa diperdebatkan", phonetic: "/ˈɑːɡjuəbli/", example: "She is arguably the most influential economist of her generation.", exampleTranslation: "Dia bisa dikatakan ekonom paling berpengaruh di generasinya." },
+    { word: "to some extent", translation: "sampai batas tertentu", phonetic: "/tuː sʌm ɪkˈstent/", example: "To some extent, the findings confirm earlier research.", exampleTranslation: "Sampai batas tertentu, temuan itu mengonfirmasi penelitian sebelumnya." },
+    { word: "transparency", translation: "transparansi / keterbukaan", phonetic: "/trænsˈpærənsi/", example: "Investors demand greater transparency from the board.", exampleTranslation: "Investor menuntut transparansi yang lebih besar dari dewan." },
+    { word: "stance", translation: "pendirian / sikap", phonetic: "/stɑːns/", example: "The government has taken a firm stance on corruption.", exampleTranslation: "Pemerintah telah mengambil pendirian tegas tentang korupsi." },
+    { word: "cohesive", translation: "kohesif / padu", phonetic: "/kəʊˈhiːsɪv/", example: "Ellipsis and substitution make a text more cohesive.", exampleTranslation: "Elipsis dan substitusi membuat teks lebih kohesif." },
+    { word: "rhetorical", translation: "retoris", phonetic: "/rɪˈtɒrɪkl/", example: "Skilled speakers use rhetorical devices to persuade their audience.", exampleTranslation: "Pembicara terampil memakai perangkat retoris untuk meyakinkan audiens." },
+    { word: "under no circumstances", translation: "dalam keadaan apa pun tidak", phonetic: "/ˈʌndər nəʊ ˈsɜːkəmstɑːnsɪz/", example: "Under no circumstances should safety be compromised.", exampleTranslation: "Dalam keadaan apa pun, keselamatan tidak boleh dikorbankan." },
+    { word: "no sooner", translation: "begitu … langsung …", phonetic: "/nəʊ ˈsuːnər/", example: "No sooner had she arrived than the meeting started.", exampleTranslation: "Begitu dia tiba, rapat langsung dimulai." },
+    { word: "seldom", translation: "jarang sekali", phonetic: "/ˈseldəm/", example: "Seldom has a debut novel received such praise.", exampleTranslation: "Jarang sekali novel debut menerima pujian seperti itu." },
+    { word: "heated debate", translation: "perdebatan sengit", phonetic: "/ˈhiːtɪd dɪˈbeɪt/", example: "The proposal sparked a heated debate in parliament.", exampleTranslation: "Proposal itu memicu perdebatan sengit di parlemen." },
+    { word: "pose a threat", translation: "menjadi ancaman", phonetic: "/pəʊz ə θret/", example: "Cyberattacks pose a serious threat to national security.", exampleTranslation: "Serangan siber menjadi ancaman serius bagi keamanan nasional." },
+  ],
+  examples: [
+    { en: "Never have I seen such dedication from a team.", id: "Belum pernah aku melihat dedikasi seperti itu dari sebuah tim." },
+    { en: "Not only did she win the award, but she also founded a charity.", id: "Dia tidak hanya memenangkan penghargaan, tetapi juga mendirikan badan amal." },
+    { en: "It was the marketing team that saved the launch.", id: "Tim pemasarannyalah yang menyelamatkan peluncuran itu." },
+    { en: "What worries investors is not the loss itself, but the lack of transparency.", id: "Yang mengkhawatirkan investor bukanlah kerugiannya sendiri, melainkan kurangnya transparansi." },
+    { en: "Had I known earlier, I would have acted differently.", id: "Seandainya aku tahu lebih awal, aku akan bertindak berbeda." },
+    { en: "Only when the results were published did the public understand the scale of the problem.", id: "Hanya setelah hasilnya dipublikasikan, publik memahami besarnya masalah itu." },
+    { en: "The findings suggest that the policy may have contributed to the decline.", id: "Temuan itu menunjukkan bahwa kebijakan tersebut mungkin berkontribusi pada penurunan itu." },
+    { en: "Under no circumstances should safety procedures be ignored.", id: "Dalam keadaan apa pun, prosedur keselamatan tidak boleh diabaikan." },
+    { en: "To some extent, the criticism is justified.", id: "Sampai batas tertentu, kritik itu beralasan." },
+    { en: "Seldom has a single speech changed so many minds.", id: "Jarang sekali satu pidato mengubah begitu banyak pikiran." },
+  ],
+  dialogueTitle: "A Board Meeting — Challenging a Proposal",
+  dialogue: [
+    { speaker: "Chair", text: "Thank you, Mr Hart. Before we vote, does anyone wish to raise concerns?", translation: "Terima kasih, Pak Hart. Sebelum kita memilih, apakah ada yang ingin menyampaikan kekhawatiran?" },
+    { speaker: "Ms Lee", text: "I do. Rarely have I seen a proposal with so many untested assumptions.", translation: "Ada. Jarang sekali aku melihat proposal dengan begitu banyak asumsi yang belum teruji." },
+    { speaker: "Mr Hart", text: "With respect, what worries you is not the plan itself, but the timeline — and the timeline is negotiable.", translation: "Dengan hormat, yang mengkhawatirkan Anda bukanlah rencananya sendiri, melainkan jadwalnya — dan jadwal itu bisa dinegosiasikan." },
+    { speaker: "Ms Lee", text: "It isn't the timeline that concerns me; it's the lack of a contingency budget. What happens if costs overrun?", translation: "Bukan jadwalnya yang mengkhawatirkanku; melainkan tidak adanya anggaran cadangan. Apa yang terjadi jika biaya membengkak?" },
+    { speaker: "Chair", text: "A fair point. Only after we see a revised budget should we proceed to a vote.", translation: "Poin yang adil. Hanya setelah kita melihat anggaran yang direvisi, kita sebaiknya melanjutkan ke pemungutan suara." },
+    { speaker: "Mr Hart", text: "Agreed. Had we foreseen these concerns, we would have included the figures from the start.", translation: "Setuju. Seandainya kami mengantisipasi kekhawatiran ini, kami akan menyertakan angka-angkanya sejak awal." },
+    { speaker: "Ms Lee", text: "To some extent, I share your optimism. Nevertheless, the risks arguably outweigh the benefits at this stage.", translation: "Sampai batas tertentu, aku berbagi optimisme Anda. Meskipun demikian, risikonya bisa dikatakan lebih besar daripada manfaatnya pada tahap ini." },
+    { speaker: "Chair", text: "Then we are agreed: the vote is postponed until the revised figures arrive.", translation: "Kalau begitu kita sepakat: pemungutan suara ditunda sampai angka yang direvisi tiba." },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih kalimat inversion yang benar.",
+      question: "Which sentence uses inversion correctly?",
+      options: ["Never I have witnessed such courage.", "Never have I witnessed such courage.", "Never I witnessed such courage have.", "Never have witnessed I such courage."],
+      answer: "Never have I witnessed such courage.",
+      explanation: "Setelah “Never” di awal kalimat: auxiliary (have) + subject (I) + verb.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat cleft dengan kata yang tepat.",
+      question: "It was the design team ___ rescued the project.",
+      answer: "that",
+      explanation: "Dalam it-cleft, unsur yang ditekankan diikuti “that” (atau “who” untuk orang).",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat inversion yang benar.",
+      question: "I / rarely / have / seen / dedication / such",
+      answer: "Rarely have I seen such dedication",
+      explanation: "Adverbial “Rarely” di awal → inversion: have + I + seen.",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kolokasi yang salah pada kalimat ini.",
+      question: "The committee made a conclusion that the project should continue.",
+      answer: "The committee drew the conclusion that the project should continue.",
+      explanation: "Kolokasi yang benar adalah “draw a conclusion”, bukan “make a conclusion”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris dengan inversion.",
+      question: "Seandainya aku tahu lebih awal, aku akan bertindak berbeda.",
+      answer: "Had I known earlier, I would have acted differently.",
+      explanation: "Conditional inversion: Had + subject + past participle, lalu would have + past participle.",
+    },
+  ],
+  summary: [
+    "Inversion setelah adverbial negatif/restriktif (never, rarely, only after, no sooner) membalik auxiliary dan subjek untuk penekanan formal.",
+    "It-cleft (It is/was … that …) dan wh-cleft (What … is …) menyorot satu unsur kalimat dan mengoreksi asumsi.",
+    "Kolokasi tingkat lanjut harus tepat: draw a conclusion, raise concerns, pose a threat, take a stance.",
+    "Hedging (suggest, arguably, to some extent, tend to) melembutkan klaim — penting dalam tulisan akademik.",
+    "Ellipsis, substitution, dan fronting membuat teks padat, kohesif, dan elegan.",
+  ],
+  keyVocabulary: ["emphasis", "draw a conclusion", "raise concerns", "arguably", "to some extent", "transparency", "stance"],
+  grammarPoints: [
+    "Inversion: negative adverbial + auxiliary + subject + verb; conditional inversion (Had/Should/Were + subject).",
+    "Cleft sentences: it-cleft (It + be + focus + that/who) dan wh-cleft (What + clause + be + focus).",
+  ],
+  writingTask:
+    "Tulis sebuah paragraf argumentatif (150–180 kata) tentang topik: “Should governments regulate social media?” Gunakan minimal satu inversion (misalnya “Rarely has …” atau “Only when …”), satu it-cleft atau wh-cleft, dan dua ungkapan hedging (misalnya “arguably”, “to some extent”, “the evidence suggests”). Akhiri dengan satu kalimat yang memakai kolokasi tingkat lanjut (raise concerns, pose a threat, atau draw a conclusion).",
+  readingPassage:
+    "Rarely has a technological shift provoked such heated debate. What social media has changed is not merely how we communicate, but how we form opinions. It was the speed of the platforms, rather than their content, that first raised concerns among researchers. Only when misinformation began to influence elections did governments take notice. The evidence suggests that regulation, to some extent, is inevitable. Yet the question remains: who should decide what is true? Had policymakers acted a decade earlier, the landscape might look very different today. Seldom do democracies face a dilemma quite like this one — a technology that empowers citizens and, simultaneously, poses a threat to the very discourse on which democracy depends.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "According to the passage, what first raised concerns among researchers?",
+      options: ["The content of the platforms", "The speed of the platforms", "The number of users", "The cost of advertising"],
+      answer: "The speed of the platforms",
+      explanation: "Teks mengatakan: “It was the speed of the platforms, rather than their content, that first raised concerns among researchers.”",
+    },
+    {
+      type: "mcq",
+      question: "What does the passage suggest about regulation?",
+      options: ["It is unnecessary.", "It is, to some extent, inevitable.", "It has already failed.", "It should be left to the platforms."],
+      answer: "It is, to some extent, inevitable.",
+      explanation: "Teks mengatakan: “The evidence suggests that regulation, to some extent, is inevitable.”",
+    },
+    {
+      type: "truefalse",
+      question: "The passage says governments took notice only after misinformation influenced elections.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “Only when misinformation began to influence elections did governments take notice.”",
+    },
+  ],
+  listeningText:
+    "Good evening. Tonight I want to discuss the art of emphasis. Rarely do speakers realise how much power lies in word order. Consider two sentences: “I have never seen such courage” and “Never have I seen such courage.” The second is not merely different — it is dramatic. What great orators understand is that structure itself persuades. It is not the facts alone that move an audience; it is the way those facts are framed. So, the next time you prepare a speech, ask yourself: what do I want my listeners to remember? Then place that idea where it cannot be missed — at the front of the sentence.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "According to the speaker, what makes “Never have I seen such courage” more powerful?",
+      options: ["Its vocabulary", "Its word order", "Its length", "Its rhythm"],
+      answer: "Its word order",
+      explanation: "Audio menekankan kekuatan urutan kata (word order) melalui inversion.",
+    },
+    {
+      type: "mcq",
+      question: "What does the speaker say great orators understand?",
+      options: ["That facts alone persuade", "That structure itself persuades", "That long speeches work best", "That humour is essential"],
+      answer: "That structure itself persuades",
+      explanation: "Audio mengatakan: “What great orators understand is that structure itself persuades.”",
+    },
+    {
+      type: "truefalse",
+      question: "The speaker advises placing the most important idea at the front of the sentence.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “place that idea where it cannot be missed — at the front of the sentence.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct inversion sentence.",
+      options: [
+        "Seldom I have seen such chaos.",
+        "Seldom have I seen such chaos.",
+        "Seldom have seen I such chaos.",
+        "Seldom I seen have such chaos.",
+      ],
+      answer: "Seldom have I seen such chaos.",
+      explanation: "Setelah “Seldom”: auxiliary (have) + subject (I) + past participle (seen).",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence is a wh-cleft?",
+      options: [
+        "It was John who called.",
+        "What I need is more time.",
+        "Never have I been so tired.",
+        "Only then did she understand.",
+      ],
+      answer: "What I need is more time.",
+      explanation: "Pola wh-cleft: What + clause + be + focused element.",
+    },
+    {
+      type: "fill",
+      question: "Complete the conditional inversion: “___ I known earlier, I would have warned you.”",
+      answer: "Had",
+      explanation: "Conditional inversion memakai “Had + subject + past participle” tanpa “if”.",
+    },
+    {
+      type: "truefalse",
+      question: "“It is the marketing team which saved the launch.” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Dalam it-cleft untuk orang, gunakan “that” atau “who”, bukan “which”.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct collocation.",
+      options: ["make a conclusion", "do a conclusion", "draw a conclusion", "take a conclusion"],
+      answer: "draw a conclusion",
+      explanation: "Kolokasi yang benar adalah “draw a conclusion”.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words into an inversion sentence: only / the results / published / were / when / did / understand / the public",
+      answer: "Only when the results were published did the public understand",
+      explanation: "“Only when …” di awal → inversion: did + the public + understand.",
+    },
+    {
+      type: "mcq",
+      question: "Which expression is an example of hedging?",
+      options: ["It is obvious that…", "There is no doubt that…", "The evidence suggests that…", "It is certain that…"],
+      answer: "The evidence suggests that…",
+      explanation: "“Suggest” melembutkan klaim — ciri hedging akademik.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: “Under no circumstances ___ safety be compromised.”",
+      answer: "should",
+      explanation: "“Under no circumstances” memicu inversion: should + safety + be compromised.",
+    },
+    {
+      type: "truefalse",
+      question: "“No sooner had the meeting begun than the director resigned.” is a correct inversion.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Pola “No sooner had … than …” adalah inversion yang benar.",
+    },
+    {
+      type: "mcq",
+      question: "Which sentence uses ellipsis correctly?",
+      options: [
+        "I wanted to attend, but I couldn't attend.",
+        "I wanted to attend, but I couldn't.",
+        "I wanted to attend, but I couldn't to attend.",
+        "I wanted to attend, but I can't attended.",
+      ],
+      answer: "I wanted to attend, but I couldn't.",
+      explanation: "Ellipsis menghilangkan “attend” yang sudah jelas dari konteks.",
+    },
+  ],
+};

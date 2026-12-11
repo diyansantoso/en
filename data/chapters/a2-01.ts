@@ -1,0 +1,313 @@
+import type { Chapter } from "../../lib/types";
+
+/** A2-01 · Daily Routines — bab pembuka level A2 (Elementary). */
+export const chapter: Chapter = {
+  id: "a2-01",
+  level: "A2",
+  number: 1,
+  title: "Daily Routines",
+  titleId: "Rutinitas Harian",
+  objectives: [
+    "Menceritakan rutinitas harian sendiri dengan kalimat present simple yang benar.",
+    "Menggunakan kata keterangan frekuensi (always, usually, sometimes, never) dengan tepat.",
+    "Menanyakan dan menjawab pertanyaan tentang kebiasaan dan jadwal orang lain.",
+    "Menghubungkan aktivitas harian dengan kata penghubung waktu (first, then, after that, finally).",
+  ],
+  competencies: [
+    "Mampu mendeskripsikan kegiatan sehari-hari dari bangun tidur sampai tidur lagi.",
+    "Mampu memakai adverbs of frequency dalam kalimat positif dan negatif.",
+    "Mampu bercerita tentang rutinitas orang lain dengan he/she dan kata kerja berakhiran -s/-es.",
+  ],
+  estimatedMinutes: 35,
+  introductionId:
+    "Apa yang kamu lakukan setiap hari? Bangun tidur, sarapan, bekerja atau belajar, pulang ke rumah, dan tidur lagi — semua itu adalah rutinitas harian. Dalam bab ini kamu akan belajar menceritakan rutinitasmu dalam Bahasa Inggris dengan jelas dan natural, memakai kata keterangan frekuensi dan kata penghubung waktu, supaya orang lain bisa membayangkan harimu dari awal sampai akhir.",
+  introductionEn:
+    "What do you do every day? You wake up, have breakfast, work or study, go home, and go to bed again — all of that is your daily routine. In this lesson, you will learn to describe your routine in clear, natural English, using adverbs of frequency and time connectors, so other people can picture your day from beginning to end.",
+  whenToUse:
+    "Kamu memakai topik ini setiap hari: saat berkenalan dan bercerita tentang harimu, saat menjelaskan jadwal kerja atau sekolah, saat membuat janji, dan saat menulis pesan atau email tentang kegiatanmu. Rutinitas adalah salah satu topik percakapan yang paling sering muncul dalam kehidupan nyata.",
+  theory: [
+    {
+      heading: "Present Simple for Daily Routines",
+      content:
+        "Untuk rutinitas dan kebiasaan, gunakan present simple. Polanya sederhana: subject + verb. Ingat: untuk he, she, dan it, kata kerja mendapat akhiran -s atau -es. Misalnya: I wake up at six. She wakes up at six. They go to work by bus. He goes to work by car.",
+      formula: "I / You / We / They + verb · He / She / It + verb + -s / -es",
+      bullets: [
+        "I get up at 6 a.m. — She gets up at 6 a.m.",
+        "Kata kerja berakhiran -ch, -sh, -ss, -x, -o mendapat -es: watch → watches, wash → washes, go → goes.",
+        "Kata kerja berakhiran konsonan + y berubah menjadi -ies: study → studies, try → tries.",
+        "Kalimat negatif: don't / doesn't + verb (tanpa -s): She doesn't eat breakfast.",
+        "Kalimat tanya: Do / Does + subject + verb?: Does he work on Sundays?",
+      ],
+    },
+    {
+      heading: "Adverbs of Frequency",
+      content:
+        "Adverbs of frequency menjelaskan seberapa sering sesuatu terjadi. Urutannya dari yang paling sering ke yang paling jarang: always (100%), usually (80%), often (60%), sometimes (40%), rarely (10%), never (0%). Tempatnya biasanya sebelum kata kerja utama, tetapi setelah kata kerja “be”: I always brush my teeth. She is usually on time.",
+      formula: "Subject + adverb + verb · Subject + be + adverb",
+      bullets: [
+        "I usually have breakfast at home.",
+        "He often walks to the office.",
+        "We sometimes watch TV after dinner.",
+        "She is rarely late for work.",
+        "They never drink coffee at night.",
+      ],
+    },
+    {
+      heading: "Time Connectors: Telling Your Day in Order",
+      content:
+        "Supaya cerita rutinitasmu enak diikuti, hubungkan aktivitas dengan kata penghubung waktu. Mulai dengan “first”, lanjutkan dengan “then” dan “after that”, dan akhiri dengan “finally”. Kata-kata ini membuat ceritamu runtut seperti sebuah cerita, bukan daftar acak.",
+      bullets: [
+        "First, I wake up at six o'clock.",
+        "Then, I take a shower and get dressed.",
+        "After that, I have breakfast with my family.",
+        "In the afternoon, I work at the office.",
+        "Finally, I go to bed at ten o'clock.",
+      ],
+    },
+    {
+      heading: "Talking About Time",
+      content:
+        "Jam dalam Bahasa Inggris memakai “o'clock” untuk jam tepat, dan “past” serta “to” untuk menit. Pukul 6:30 adalah “half past six”, pukul 7:15 adalah “a quarter past seven”, dan pukul 8:45 adalah “a quarter to nine”. Untuk pagi dan malam, gunakan a.m. (pagi) dan p.m. (siang/malam).",
+      bullets: [
+        "6:00 — six o'clock (in the morning)",
+        "6:30 — half past six",
+        "7:15 — a quarter past seven",
+        "8:45 — a quarter to nine",
+        "22:00 — ten o'clock at night / ten p.m.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "She wake up at six every morning.",
+      correct: "She wakes up at six every morning.",
+      note: "Untuk he/she/it, kata kerja mendapat -s: wakes, goes, watches.",
+    },
+    {
+      wrong: "I am usually wake up early.",
+      correct: "I usually wake up early.",
+      note: "Adverb of frequency diletakkan sebelum kata kerja utama, bukan setelah “am”. “Am” hanya dipakai sebelum adverb bila tidak ada kata kerja lain: “I am usually early.”",
+    },
+    {
+      wrong: "He don't like coffee.",
+      correct: "He doesn't like coffee.",
+      note: "Untuk he/she/it, bentuk negatifnya “doesn't”, bukan “don't”.",
+    },
+    {
+      wrong: "I go to bed at ten o'clock in the night.",
+      correct: "I go to bed at ten o'clock at night.",
+      note: "Gunakan “at night”, bukan “in the night”. Untuk pagi/siang/sore: “in the morning”, “in the afternoon”, “in the evening”.",
+    },
+  ],
+  vocabulary: [
+    { word: "wake up", translation: "bangun tidur", phonetic: "/weɪk ʌp/", example: "I wake up at six o'clock every day.", exampleTranslation: "Aku bangun tidur jam enam setiap hari." },
+    { word: "get dressed", translation: "berpakaian", phonetic: "/ɡet drest/", example: "After my shower, I get dressed quickly.", exampleTranslation: "Setelah mandi, aku berpakaian dengan cepat." },
+    { word: "have breakfast", translation: "sarapan", phonetic: "/hæv ˈbrekfəst/", example: "We have breakfast together at seven.", exampleTranslation: "Kami sarapan bersama jam tujuh." },
+    { word: "take a shower", translation: "mandi (dengan shower)", phonetic: "/teɪk ə ˈʃaʊər/", example: "He takes a shower every morning.", exampleTranslation: "Dia mandi setiap pagi." },
+    { word: "brush your teeth", translation: "menyikat gigi", phonetic: "/brʌʃ jɔːr tiːθ/", example: "Don't forget to brush your teeth before bed.", exampleTranslation: "Jangan lupa menyikat gigi sebelum tidur." },
+    { word: "go to work", translation: "pergi bekerja", phonetic: "/ɡəʊ tuː wɜːrk/", example: "She goes to work by motorcycle.", exampleTranslation: "Dia pergi bekerja naik motor." },
+    { word: "have lunch", translation: "makan siang", phonetic: "/hæv lʌntʃ/", example: "I usually have lunch at the office.", exampleTranslation: "Aku biasanya makan siang di kantor." },
+    { word: "come home", translation: "pulang ke rumah", phonetic: "/kʌm həʊm/", example: "My father comes home at six in the evening.", exampleTranslation: "Ayahku pulang ke rumah jam enam sore." },
+    { word: "cook dinner", translation: "memasak makan malam", phonetic: "/kʊk ˈdɪnər/", example: "My mother cooks dinner every evening.", exampleTranslation: "Ibuku memasak makan malam setiap sore." },
+    { word: "do homework", translation: "mengerjakan PR", phonetic: "/duː ˈhəʊmwɜːrk/", example: "The children do their homework after school.", exampleTranslation: "Anak-anak mengerjakan PR mereka setelah sekolah." },
+    { word: "watch TV", translation: "menonton TV", phonetic: "/wɒtʃ tiːˈviː/", example: "We sometimes watch TV after dinner.", exampleTranslation: "Kami kadang-kadang menonton TV setelah makan malam." },
+    { word: "go to bed", translation: "pergi tidur", phonetic: "/ɡəʊ tuː bed/", example: "I go to bed at ten o'clock.", exampleTranslation: "Aku pergi tidur jam sepuluh." },
+    { word: "usually", translation: "biasanya", phonetic: "/ˈjuːʒuəli/", example: "I usually walk to school.", exampleTranslation: "Aku biasanya berjalan kaki ke sekolah." },
+    { word: "sometimes", translation: "kadang-kadang", phonetic: "/ˈsʌmtaɪmz/", example: "We sometimes eat out on weekends.", exampleTranslation: "Kami kadang-kadang makan di luar pada akhir pekan." },
+    { word: "rarely", translation: "jarang", phonetic: "/ˈreəli/", example: "He rarely eats fast food.", exampleTranslation: "Dia jarang makan makanan cepat saji." },
+  ],
+  examples: [
+    { en: "I wake up at six o'clock every morning.", id: "Aku bangun tidur jam enam setiap pagi." },
+    { en: "She usually has breakfast with her family.", id: "Dia biasanya sarapan bersama keluarganya." },
+    { en: "He goes to work by bus at half past seven.", id: "Dia pergi bekerja naik bus jam setengah delapan." },
+    { en: "We have lunch at the office at twelve o'clock.", id: "Kami makan siang di kantor jam dua belas." },
+    { en: "They sometimes watch a film in the evening.", id: "Mereka kadang-kadang menonton film di malam hari." },
+    { en: "My mother cooks dinner every day.", id: "Ibuku memasak makan malam setiap hari." },
+    { en: "After dinner, I do my homework and read a book.", id: "Setelah makan malam, aku mengerjakan PR dan membaca buku." },
+    { en: "He never drinks coffee before bed.", id: "Dia tidak pernah minum kopi sebelum tidur." },
+    { en: "First I take a shower, then I get dressed.", id: "Pertama aku mandi, lalu aku berpakaian." },
+    { en: "Finally, I go to bed at ten o'clock at night.", id: "Akhirnya, aku pergi tidur jam sepuluh malam." },
+  ],
+  dialogueTitle: "Talking About a Typical Day",
+  dialogue: [
+    { speaker: "Rina", text: "What time do you usually wake up, Budi?", translation: "Jam berapa biasanya kamu bangun, Budi?" },
+    { speaker: "Budi", text: "I usually wake up at six o'clock. What about you?", translation: "Aku biasanya bangun jam enam. Kalau kamu?" },
+    { speaker: "Rina", text: "I wake up at half past five. Then I take a shower and have breakfast.", translation: "Aku bangun jam setengah enam. Lalu aku mandi dan sarapan." },
+    { speaker: "Budi", text: "Do you go to work by bus?", translation: "Apakah kamu pergi bekerja naik bus?" },
+    { speaker: "Rina", text: "No, I ride my motorcycle. It is faster. What do you do in the evening?", translation: "Tidak, aku naik motor. Lebih cepat. Apa yang kamu lakukan di malam hari?" },
+    { speaker: "Budi", text: "I usually cook dinner, watch TV, and read a book.", translation: "Aku biasanya memasak makan malam, menonton TV, dan membaca buku." },
+    { speaker: "Rina", text: "That sounds nice. What time do you go to bed?", translation: "Terdengar menyenangkan. Jam berapa kamu pergi tidur?" },
+    { speaker: "Budi", text: "At ten o'clock. I never stay up late on weekdays.", translation: "Jam sepuluh. Aku tidak pernah begadang di hari kerja." },
+  ],
+  practice: [
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan bentuk kata kerja yang benar.",
+      question: "She ___ (go) to work at eight o'clock every morning.",
+      answer: "goes",
+      explanation: "Untuk “she”, kata kerja mendapat -es: go → goes.",
+    },
+    {
+      type: "mcq",
+      instruction: "Pilih kalimat yang benar.",
+      question: "Which sentence is correct?",
+      options: ["He don't like tea.", "He doesn't likes tea.", "He doesn't like tea.", "He not like tea."],
+      answer: "He doesn't like tea.",
+      explanation: "Untuk he/she/it, bentuk negatifnya “doesn't + verb” (tanpa -s).",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "usually / I / breakfast / at home / have",
+      answer: "I usually have breakfast at home",
+      explanation: "Adverb “usually” diletakkan sebelum kata kerja utama “have”.",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "My brother wake up late every day.",
+      answer: "My brother wakes up late every day.",
+      explanation: "“My brother” = he, jadi kata kerja mendapat -s: wakes up.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Dia kadang-kadang menonton TV setelah makan malam.",
+      answer: "She sometimes watches TV after dinner.",
+      explanation: "“Kadang-kadang” = sometimes, “menonton” untuk she = watches, “setelah makan malam” = after dinner.",
+    },
+  ],
+  summary: [
+    "Rutinitas memakai present simple: I wake up, she wakes up.",
+    "Untuk he/she/it, kata kerja mendapat -s/-es; negatifnya doesn't, tanyanya Does …?",
+    "Adverbs of frequency: always, usually, often, sometimes, rarely, never — letakkan sebelum kata kerja utama.",
+    "Gunakan time connectors first, then, after that, finally untuk menceritakan harimu secara runtut.",
+    "Jam: six o'clock, half past six, a quarter past seven, a quarter to nine, at night.",
+  ],
+  keyVocabulary: ["wake up", "have breakfast", "go to work", "come home", "cook dinner", "go to bed", "usually"],
+  grammarPoints: [
+    "Present simple untuk rutinitas: subject + verb, he/she/it + verb-s/-es.",
+    "Adverbs of frequency sebelum kata kerja utama dan setelah “be”.",
+  ],
+  writingTask:
+    "Tulis 6–8 kalimat tentang rutinitas harianmu dalam Bahasa Inggris. Ceritakan jam berapa kamu bangun, apa yang kamu lakukan di pagi, siang, dan malam hari, dan jam berapa kamu tidur. Pakai minimal 3 adverbs of frequency (always, usually, sometimes, never) dan 2 time connectors (first, then, after that, finally). Contoh: “I usually wake up at six o'clock. First, I take a shower. Then, I have breakfast with my family.”",
+  readingPassage:
+    "Maria is a nurse. She works at a hospital in Denpasar. She usually wakes up at five o'clock in the morning. First, she takes a shower and gets dressed. Then, she has breakfast with her husband. After that, she goes to work by bus. She starts work at seven o'clock. At twelve, she has lunch with her friends at the hospital. She usually comes home at five in the afternoon. In the evening, she cooks dinner, watches TV, and sometimes reads a book. She goes to bed at nine o'clock because she never stays up late on weekdays.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "What is Maria's job?",
+      options: ["She is a teacher.", "She is a nurse.", "She is a driver.", "She is a cook."],
+      answer: "She is a nurse.",
+      explanation: "Teks mengatakan: “Maria is a nurse.”",
+    },
+    {
+      type: "mcq",
+      question: "How does Maria go to work?",
+      options: ["By car", "By motorcycle", "By bus", "On foot"],
+      answer: "By bus",
+      explanation: "Teks mengatakan: “she goes to work by bus.”",
+    },
+    {
+      type: "truefalse",
+      question: "Maria goes to bed at ten o'clock.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Teks mengatakan dia pergi tidur jam sembilan: “She goes to bed at nine o'clock.”",
+    },
+  ],
+  listeningText:
+    "Hello, my name is Andi. I am a student. I usually wake up at six o'clock in the morning. First, I brush my teeth and take a shower. Then, I have breakfast with my family. I go to school by bicycle at half past seven. I have lunch at school. After school, I play football with my friends. In the evening, I do my homework and watch TV. I go to bed at nine o'clock at night.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "How does Andi go to school?",
+      options: ["By bus", "By bicycle", "By motorcycle", "On foot"],
+      answer: "By bicycle",
+      explanation: "Audio mengatakan: “I go to school by bicycle.”",
+    },
+    {
+      type: "mcq",
+      question: "What does Andi do after school?",
+      options: ["He watches TV.", "He does his homework.", "He plays football.", "He cooks dinner."],
+      answer: "He plays football.",
+      explanation: "Audio mengatakan: “After school, I play football with my friends.”",
+    },
+    {
+      type: "truefalse",
+      question: "Andi goes to bed at nine o'clock at night.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “I go to bed at nine o'clock at night.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["She get up at six.", "She gets up at six.", "She getting up at six.", "She got up at six every day."],
+      answer: "She gets up at six.",
+      explanation: "Untuk “she”, kata kerja mendapat -s: gets up.",
+    },
+    {
+      type: "mcq",
+      question: "Where does the adverb of frequency go in this sentence? “I ___ watch TV in the morning.”",
+      options: ["After “I”", "After “watch”", "After “TV”", "At the end"],
+      answer: "After “I”",
+      explanation: "Adverb of frequency diletakkan sebelum kata kerja utama: “I never watch TV in the morning.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: They ___ (have) lunch at one o'clock every day.",
+      answer: "have",
+      explanation: "Untuk “they”, kata kerja tidak mendapat -s: have.",
+    },
+    {
+      type: "truefalse",
+      question: "“He doesn't goes to work on Sunday.” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Setelah “doesn't”, kata kerja tanpa -s: “He doesn't go to work on Sunday.”",
+    },
+    {
+      type: "mcq",
+      question: "What does “half past seven” mean?",
+      options: ["7:00", "7:15", "7:30", "7:45"],
+      answer: "7:30",
+      explanation: "“Half past seven” berarti jam setengah delapan (7:30).",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: dinner / I / cook / usually / at home",
+      answer: "I usually cook dinner at home",
+      explanation: "Urutan yang benar: subject + usually + verb + object + tempat.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct question.",
+      options: ["Does she works on Saturday?", "Do she work on Saturday?", "Does she work on Saturday?", "Is she work on Saturday?"],
+      answer: "Does she work on Saturday?",
+      explanation: "Pertanyaan dengan “she” memakai “Does + subject + verb” (tanpa -s).",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: My father ___ (watch) the news every evening.",
+      answer: "watches",
+      explanation: "“My father” = he; watch berakhiran -ch, jadi mendapat -es: watches.",
+    },
+    {
+      type: "truefalse",
+      question: "“A quarter to nine” means 8:45.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“A quarter to nine” berarti 15 menit sebelum jam sembilan, yaitu 8:45.",
+    },
+    {
+      type: "mcq",
+      question: "Which word comes first when you tell your day in order?",
+      options: ["Finally", "After that", "First", "Then"],
+      answer: "First",
+      explanation: "Cerita dimulai dengan “First”, lalu “then”, “after that”, dan diakhiri “finally”.",
+    },
+  ],
+};

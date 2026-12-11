@@ -1,0 +1,311 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-10 · Describing People — Mendeskripsikan Orang. */
+export const chapter: Chapter = {
+  id: "a1-10",
+  level: "A1",
+  number: 10,
+  title: "Describing People",
+  titleId: "Mendeskripsikan Orang",
+  objectives: [
+    "Mendeskripsikan penampilan fisik seseorang (tinggi, rambut, mata, dan lain-lain).",
+    "Mendeskripsikan kepribadian seseorang (kind, friendly, funny, dan lain-lain).",
+    "Menggunakan kata sifat (adjective) sebelum kata benda dan setelah To Be.",
+    "Bertanya dan menjawab tentang penampilan dan sifat orang lain.",
+  ],
+  competencies: [
+    "Mampu mendeskripsikan teman dan anggota keluarga dalam Bahasa Inggris.",
+    "Mampu memakai kata sifat dengan urutan yang benar.",
+    "Mampu membedakan deskripsi penampilan dan kepribadian.",
+  ],
+  estimatedMinutes: 35,
+  introductionId:
+    "Setiap orang berbeda: ada yang tinggi, ada yang pendek; ada yang ramah, ada yang pemalu. Dalam bab ini kamu akan belajar mendeskripsikan orang — penampilan fisiknya dan kepribadiannya. Kamu akan memakai To Be dari bab 5, kata ganti kepemilikan dari bab 6, dan Simple Present dari bab 8 untuk membuat deskripsi yang lengkap dan natural.",
+  introductionEn:
+    "Every person is different: some are tall, some are short; some are friendly, some are shy. In this lesson, you will learn how to describe people — their physical appearance and their personality. You will use To Be from Chapter 5, possessive words from Chapter 6, and the Simple Present from Chapter 8 to make complete, natural descriptions.",
+  whenToUse:
+    "Kamu memakai deskripsi ini saat memperkenalkan teman baru (“She is tall and friendly”), bercerita tentang keluargamu, menjelaskan seseorang yang hilang kepada orang lain, atau menulis profil singkat tentang dirimu sendiri.",
+  theory: [
+    {
+      heading: "Describing Appearance: Height and Build",
+      content:
+        "Penampilan fisik dimulai dari tinggi dan bentuk tubuh. Tall berarti tinggi, short berarti pendek (untuk orang), dan medium height berarti tinggi sedang. Slim berarti langsing, fat berarti gemuk (lebih sopan: big atau heavy). Untuk umur, pakai young (muda), old (tua), atau sebutkan angkanya: “She is twenty years old.”",
+      formula: "Subject + is + adjective — She is tall. · He is young.",
+      bullets: [
+        "tall — tinggi · short — pendek · medium height — tinggi sedang",
+        "slim — langsing · strong — kuat · big — besar",
+        "young — muda · old — tua",
+        "He is tall and strong. / She is short and slim.",
+      ],
+    },
+    {
+      heading: "Describing Hair and Eyes",
+      content:
+        "Rambut dideskripsikan dengan warna dan bentuknya: black hair (rambut hitam), brown hair, blonde hair (rambut pirang), long hair (rambut panjang), short hair (rambut pendek), curly hair (rambut keriting), straight hair (rambut lurus). Mata juga memakai warna: brown eyes, blue eyes, black eyes. Gunakan have got atau has untuk kepemilikan ciri fisik: “She has long black hair.”",
+      formula: "She has + long/short + colour + hair · He has + colour + eyes",
+      bullets: [
+        "She has long black hair. / He has short brown hair.",
+        "She has blue eyes. / He has brown eyes.",
+        "My father has a beard. (janggut) / My grandfather has glasses. (kacamata)",
+        "Have/has untuk ciri fisik: I have, he/she has.",
+      ],
+    },
+    {
+      heading: "Describing Personality",
+      content:
+        "Kepribadian (personality) adalah sifat seseorang. Kata sifat yang umum: kind (baik hati), friendly (ramah), funny (lucu), smart (pintar), shy (pemalu), brave (berani), hard-working (rajin), lazy (malas), honest (jujur), patient (sabar). Polanya sama seperti penampilan: “He is friendly.” atau “She is very kind.” Tambahkan very (sangat) untuk penekanan.",
+      bullets: [
+        "kind — baik hati · friendly — ramah · funny — lucu",
+        "smart — pintar · shy — pemalu · brave — berani",
+        "hard-working — rajin · honest — jujur · patient — sabar",
+        "She is very friendly. / He is smart and hard-working.",
+      ],
+    },
+    {
+      heading: "Adjective Word Order",
+      content:
+        "Kata sifat (adjective) bisa diletakkan setelah To Be (“She is tall.”) atau sebelum kata benda (“a tall woman”, “a kind teacher”). Bila sebelum kata benda, urutannya: kata sifat dulu, baru kata bendanya. Jangan letakkan kata benda sebelum kata sifat: “a woman tall” salah; yang benar “a tall woman”. Untuk dua kata sifat, sambungkan dengan and: “a tall and friendly man”.",
+      formula: "a/an + adjective + noun — a tall man · a kind teacher",
+      bullets: [
+        "She is a tall woman. / He is a friendly boy.",
+        "My teacher is very kind. / I have a smart friend.",
+        "Dua kata sifat: a tall and slim girl.",
+        "Jangan: “a man tall” — benar: “a tall man”.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "She is a woman tall.",
+      correct: "She is a tall woman.",
+      note: "Kata sifat diletakkan SEBELUM kata benda, bukan sesudahnya.",
+    },
+    {
+      wrong: "He has blue eye.",
+      correct: "He has blue eyes.",
+      note: "Mata ada dua, jadi pakai bentuk jamak: eyes, bukan eye.",
+    },
+    {
+      wrong: "She is very kind person.",
+      correct: "She is a very kind person.",
+      note: "Kata benda tunggal yang bisa dihitung butuh a/an: a kind person.",
+    },
+    {
+      wrong: "My brother is fun.",
+      correct: "My brother is funny. (atau: My brother is fun to be with.)",
+      note: "Funny berarti lucu (sifat orang); fun berarti menyenangkan (kegiatan/suasana). Untuk sifat orang, pakai funny.",
+    },
+  ],
+  vocabulary: [
+    { word: "tall", translation: "tinggi", phonetic: "/tɔːl/", example: "My father is tall.", exampleTranslation: "Ayahku tinggi." },
+    { word: "short", translation: "pendek", phonetic: "/ʃɔːrt/", example: "My sister is short.", exampleTranslation: "Adik perempuanku pendek." },
+    { word: "slim", translation: "langsing", phonetic: "/slɪm/", example: "She is tall and slim.", exampleTranslation: "Dia tinggi dan langsing." },
+    { word: "strong", translation: "kuat", phonetic: "/strɒŋ/", example: "My brother is very strong.", exampleTranslation: "Kakakku sangat kuat." },
+    { word: "hair", translation: "rambut", phonetic: "/heər/", example: "She has long black hair.", exampleTranslation: "Dia berambut hitam panjang." },
+    { word: "curly", translation: "keriting", phonetic: "/ˈkɜːrli/", example: "He has curly hair.", exampleTranslation: "Dia berambut keriting." },
+    { word: "straight", translation: "lurus", phonetic: "/streɪt/", example: "She has straight brown hair.", exampleTranslation: "Dia berambut cokelat lurus." },
+    { word: "eyes", translation: "mata", phonetic: "/aɪz/", example: "He has big blue eyes.", exampleTranslation: "Dia bermata biru besar." },
+    { word: "glasses", translation: "kacamata", phonetic: "/ˈɡlɑːsɪz/", example: "My teacher wears glasses.", exampleTranslation: "Guruku memakai kacamata." },
+    { word: "kind", translation: "baik hati", phonetic: "/kaɪnd/", example: "My mother is very kind.", exampleTranslation: "Ibuku sangat baik hati." },
+    { word: "friendly", translation: "ramah", phonetic: "/ˈfrendli/", example: "Anna is friendly to everyone.", exampleTranslation: "Anna ramah kepada semua orang." },
+    { word: "funny", translation: "lucu", phonetic: "/ˈfʌni/", example: "My best friend is very funny.", exampleTranslation: "Sahabatku sangat lucu." },
+    { word: "smart", translation: "pintar", phonetic: "/smɑːrt/", example: "She is smart and hard-working.", exampleTranslation: "Dia pintar dan rajin." },
+    { word: "shy", translation: "pemalu", phonetic: "/ʃaɪ/", example: "My little brother is shy.", exampleTranslation: "Adik laki-lakiku pemalu." },
+    { word: "brave", translation: "berani", phonetic: "/breɪv/", example: "The police officer is brave.", exampleTranslation: "Polisi itu berani." },
+  ],
+  examples: [
+    { en: "My best friend is tall and slim.", id: "Sahabatku tinggi dan langsing." },
+    { en: "She has long black hair and brown eyes.", id: "Dia berambut hitam panjang dan bermata cokelat." },
+    { en: "My teacher is very kind and patient.", id: "Guruku sangat baik hati dan sabar." },
+    { en: "He is a funny boy. He makes us laugh.", id: "Dia anak laki-laki yang lucu. Dia membuat kami tertawa." },
+    { en: "My grandfather is old, but he is strong.", id: "Kakekku sudah tua, tapi dia kuat." },
+    { en: "Anna is a friendly girl with curly hair.", id: "Anna adalah anak perempuan yang ramah dengan rambut keriting." },
+    { en: "My brother wears glasses. He is smart.", id: "Kakakku memakai kacamata. Dia pintar." },
+    { en: "She is young and beautiful.", id: "Dia muda dan cantik." },
+    { en: "He is shy, but he is very kind.", id: "Dia pemalu, tapi dia sangat baik hati." },
+    { en: "What does your friend look like?", id: "Seperti apa penampilan temanmu?" },
+  ],
+  dialogueTitle: "Describing a New Friend",
+  dialogue: [
+    { speaker: "Sari", text: "Hi, Dedi! Who is that girl over there?", translation: "Hai, Dedi! Siapa anak perempuan di sana itu?" },
+    { speaker: "Dedi", text: "She is my new classmate. Her name is Lisa.", translation: "Dia teman sekelasku yang baru. Namanya Lisa." },
+    { speaker: "Sari", text: "What does she look like?", translation: "Seperti apa penampilannya?" },
+    { speaker: "Dedi", text: "She is tall and slim. She has long brown hair and blue eyes.", translation: "Dia tinggi dan langsing. Dia berambut cokelat panjang dan bermata biru." },
+    { speaker: "Sari", text: "Is she friendly?", translation: "Apakah dia ramah?" },
+    { speaker: "Dedi", text: "Yes, she is very friendly and funny. She is my best friend now!", translation: "Ya, dia sangat ramah dan lucu. Dia sekarang sahabatku!" },
+    { speaker: "Sari", text: "Great! I want to meet her.", translation: "Bagus! Aku ingin bertemu dengannya." },
+    { speaker: "Dedi", text: "Come on! I will introduce you to her.", translation: "Ayo! Aku akan memperkenalkanmu padanya." },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih kalimat yang benar.",
+      question: "Which sentence is correct?",
+      options: ["She is a woman tall.", "She is a tall woman.", "She is tall a woman.", "She a tall woman is."],
+      answer: "She is a tall woman.",
+      explanation: "Kata sifat (tall) diletakkan sebelum kata benda (woman).",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan kata yang tepat.",
+      question: "He has long black ___.",
+      answer: "hair",
+      explanation: "Rambut = hair. “Long black hair” berarti rambut hitam panjang.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "is / She / and / kind / friendly",
+      answer: "She is kind and friendly",
+      explanation: "Urutan yang benar: “She is kind and friendly.”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "He has blue eye.",
+      answer: "He has blue eyes.",
+      explanation: "Mata ada dua, jadi pakai bentuk jamak: eyes.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Ibuku tinggi dan sangat baik hati.",
+      answer: "My mother is tall and very kind.",
+      explanation: "“Tinggi” = “tall”, “sangat baik hati” = “very kind”. Polanya: subjek + is + kata sifat.",
+    },
+  ],
+  summary: [
+    "Penampilan: tall, short, slim, strong, young, old.",
+    "Rambut dan mata: long/short hair, curly/straight hair, brown/blue eyes; pakai have/has.",
+    "Kepribadian: kind, friendly, funny, smart, shy, brave, hard-working, honest, patient.",
+    "Kata sifat diletakkan setelah To Be (“She is tall”) atau sebelum kata benda (“a tall woman”).",
+    "Pertanyaan penampilan: “What does he/she look like?” — Jawaban: deskripsi fisik.",
+  ],
+  keyVocabulary: ["tall", "short", "hair", "eyes", "kind", "friendly", "funny"],
+  grammarPoints: [
+    "Adjective + noun: kata sifat selalu sebelum kata benda (a kind teacher, bukan a teacher kind).",
+    "Have/has untuk ciri fisik: I have blue eyes; She has long hair.",
+  ],
+  writingTask:
+    "Tulis 8 kalimat dalam Bahasa Inggris yang mendeskripsikan sahabatmu: 4 kalimat tentang penampilan (tinggi, rambut, mata, dan satu ciri lain) dan 4 kalimat tentang kepribadian. Contoh: “My best friend is Sari. She is tall and slim. She has long black hair. She has brown eyes. She is very friendly. She is funny and smart. She is kind to everyone. I like her very much.”",
+  readingPassage:
+    "My best friend is Rina. She is sixteen years old. She is tall and slim. She has long black hair and big brown eyes. She wears glasses when she reads a book. Rina is a very kind girl. She always helps her friends. She is friendly and funny. She makes everyone laugh. She is also smart and hard-working. She studies English every day. She wants to be a teacher. I am happy because Rina is my best friend. We play together every day after school.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "What does Rina look like?",
+      options: ["She is short with curly hair.", "She is tall and slim with long black hair.", "She is old with grey hair.", "She is short and strong."],
+      answer: "She is tall and slim with long black hair.",
+      explanation: "Teks mengatakan: “She is tall and slim. She has long black hair.”",
+    },
+    {
+      type: "mcq",
+      question: "When does Rina wear glasses?",
+      options: ["When she plays football.", "When she reads a book.", "When she goes to school.", "Every day."],
+      answer: "When she reads a book.",
+      explanation: "Teks mengatakan: “She wears glasses when she reads a book.”",
+    },
+    {
+      type: "truefalse",
+      question: "Rina wants to be a teacher.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “She wants to be a teacher.”",
+    },
+  ],
+  listeningText:
+    "Hello! Let me tell you about my brother. His name is Budi. He is eighteen years old. He is tall and strong. He has short black hair and brown eyes. He does not wear glasses. Budi is very friendly. He is funny and brave. He likes sport. He plays football every Sunday. He is a good student too. He studies hard every day. I love my brother very much. He is my best friend.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What does Budi look like?",
+      options: ["Short and slim", "Tall and strong", "Old and short", "Tall and slim"],
+      answer: "Tall and strong",
+      explanation: "Audio mengatakan: “He is tall and strong.”",
+    },
+    {
+      type: "mcq",
+      question: "What colour are Budi's eyes?",
+      options: ["Blue", "Green", "Brown", "Black"],
+      answer: "Brown",
+      explanation: "Audio mengatakan: “He has short black hair and brown eyes.”",
+    },
+    {
+      type: "truefalse",
+      question: "Budi wears glasses.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Audio mengatakan: “He does not wear glasses.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["He is a man tall.", "He is a tall man.", "He is tall a man.", "He a tall man is."],
+      answer: "He is a tall man.",
+      explanation: "Kata sifat (tall) diletakkan sebelum kata benda (man).",
+    },
+    {
+      type: "mcq",
+      question: "“She has curly hair” means …",
+      options: ["Her hair is straight.", "Her hair is short.", "Her hair is wavy and round.", "Her hair is blonde."],
+      answer: "Her hair is wavy and round.",
+      explanation: "Curly berarti keriting — rambut yang bergelombang dan melingkar.",
+    },
+    {
+      type: "mcq",
+      question: "Which word describes personality?",
+      options: ["tall", "curly", "friendly", "blue"],
+      answer: "friendly",
+      explanation: "Friendly (ramah) adalah sifat/kepribadian; tall, curly, dan blue adalah penampilan.",
+    },
+    {
+      type: "truefalse",
+      question: "“He has blue eye” is correct English.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Yang benar: “He has blue eyes” (jamak).",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: My sister is very ___. She helps everyone.",
+      answer: "kind",
+      explanation: "Suka menolong orang lain = kind (baik hati).",
+    },
+    {
+      type: "mcq",
+      question: "What does she look like? — The best answer is …",
+      options: ["She is happy.", "She is tall with long hair.", "She likes English.", "She lives in Bali."],
+      answer: "She is tall with long hair.",
+      explanation: "“What does she look like?” menanyakan penampilan fisik.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct sentence with have/has.",
+      options: ["She have brown eyes.", "She has brown eyes.", "She haves brown eyes.", "She having brown eyes."],
+      answer: "She has brown eyes.",
+      explanation: "Subjek she memakai has, bukan have.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: is / funny / She / very",
+      answer: "She is very funny",
+      explanation: "Urutan yang benar: “She is very funny.”",
+    },
+    {
+      type: "mcq",
+      question: "Which word is the opposite of “shy”?",
+      options: ["brave", "friendly", "funny", "kind"],
+      answer: "brave",
+      explanation: "Lawan dari shy (pemalu) yang paling dekat di sini adalah brave (berani) — berani tampil dan berbicara.",
+    },
+    {
+      type: "truefalse",
+      question: "“A kind teacher” is correct word order.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Kata sifat (kind) sebelum kata benda (teacher) adalah urutan yang benar.",
+    },
+  ],
+};

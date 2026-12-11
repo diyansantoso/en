@@ -1,0 +1,311 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-14 · Jobs and Occupations — pekerjaan, “What do you do?”, Simple Present orang ketiga. */
+export const chapter: Chapter = {
+  id: "a1-14",
+  level: "A1",
+  number: 14,
+  title: "Jobs and Occupations",
+  titleId: "Pekerjaan dan Profesi",
+  objectives: [
+    "Menyebutkan nama-nama pekerjaan umum dalam Bahasa Inggris.",
+    "Bertanya dan menjawab tentang pekerjaan dengan “What do you do?”.",
+    "Mendeskripsikan pekerjaan seseorang dengan Simple Present orang ketiga.",
+    "Menyatakan tempat kerja dan kegiatan kerja sehari-hari.",
+  ],
+  competencies: [
+    "Mampu memperkenalkan pekerjaan diri sendiri dan orang lain.",
+    "Mampu bertanya tentang pekerjaan dalam percakapan sehari-hari.",
+    "Mampu menggunakan kata kerja Simple Present dengan akhiran -s/-es untuk he/she.",
+  ],
+  estimatedMinutes: 35,
+  introductionId:
+    "“What do you do?” adalah salah satu pertanyaan pertama yang ditanyakan orang saat berkenalan. Dalam bab ini kamu akan belajar nama-nama pekerjaan, cara bertanya tentang pekerjaan, dan cara menjelaskan apa yang dilakukan seseorang di tempat kerjanya. Kamu akan memperkuat Simple Present orang ketiga yang sudah dipelajari di bab-bab sebelumnya.",
+  introductionEn:
+    "“What do you do?” is one of the first questions people ask when they meet someone new. In this lesson, you will learn the names of jobs, how to ask about someone's job, and how to explain what a person does at work. You will practise the third-person Simple Present from the earlier lessons.",
+  whenToUse:
+    "Kamu memakai kosakata ini saat berkenalan, mengisi formulir, bercerita tentang keluargamu (“My father is a driver”), atau menjelaskan pekerjaanmu sendiri. Ini juga kosakata penting untuk wawancara kerja sederhana.",
+  theory: [
+    {
+      heading: "Names of Jobs",
+      content:
+        "Nama pekerjaan (job / occupation) biasanya berakhiran -er, -or, atau -ist, misalnya teacher, driver, doctor, artist. Ada juga yang tidak beraturan, seperti police officer dan shopkeeper. Untuk mengatakan pekerjaan seseorang, gunakan “to be”: “I am a teacher.” / “She is a doctor.” Perhatikan artikel “a/an” sebelum nama pekerjaan.",
+      formula: "I am a teacher. · She is a nurse. · He is an engineer.",
+      bullets: [
+        "teacher — guru; doctor — dokter; nurse — perawat",
+        "driver — sopir; cook — juru masak; farmer — petani",
+        "police officer — polisi; engineer — insinyur; singer — penyanyi",
+        "Pakai “a” sebelum pekerjaan: a teacher, a doctor. Pakai “an” sebelum bunyi vokal: an engineer, an artist.",
+      ],
+    },
+    {
+      heading: "Asking About Jobs: What Do You Do?",
+      content:
+        "Pertanyaan “What do you do?” berarti “Apa pekerjaanmu?” — bukan “Apa yang sedang kamu lakukan?”. Jawab dengan “I am a…” atau “I work as a…”. Untuk bertanya tentang orang lain, gunakan “What does he/she do?” dan jawab dengan “He/She is a…”.",
+      formula: "What do you do? — I am a teacher. · What does she do? — She is a doctor. · Where do you work? — I work in a hospital.",
+      bullets: [
+        "What do you do? — I am a cook. / I work as a cook.",
+        "What does he do? — He is a driver.",
+        "Where do you work? — I work in a school. / I work at home.",
+        "Do you like your job? — Yes, I do. I like my job very much.",
+      ],
+    },
+    {
+      heading: "Simple Present: He/She + Verb-s",
+      content:
+        "Untuk menceritakan kegiatan kerja seseorang, gunakan Simple Present orang ketiga: kata kerja tambah “-s” atau “-es”. Aturannya: kebanyakan kata kerja tambah “-s” (works, cooks, drives); kata kerja berakhiran -s, -sh, -ch, -x, atau -o tambah “-es” (teaches, watches, fixes); kata kerja berakhiran konsonan + y berubah menjadi “-ies” (studies, carries).",
+      formula: "He works in a hospital. · She teaches English. · He studies at night.",
+      bullets: [
+        "work → works: She works in a shop.",
+        "teach → teaches: He teaches Maths.",
+        "study → studies: She studies English every day.",
+        "drive → drives: My father drives a bus.",
+        "Bentuk negatif: He doesn't work on Sunday. She doesn't teach on Friday.",
+      ],
+    },
+    {
+      heading: "Places of Work",
+      content:
+        "Setiap pekerjaan memiliki tempat kerja (workplace). Guru bekerja di sekolah (school), dokter dan perawat di rumah sakit (hospital), juru masak di restoran (restaurant), petani di sawah atau kebun (farm), dan polisi di kantor polisi (police station). Untuk mengatakan tempat kerja, gunakan “work in” atau “work at”: “I work in a hospital.” / “She works at a bank.”",
+      bullets: [
+        "school — guru, murid; hospital — dokter, perawat",
+        "restaurant — juru masak, pelayan; farm — petani",
+        "office — pegawai kantor; shop — penjaga toko; bank — pegawai bank",
+        "I work in a school. She works at a restaurant.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "I am teacher.",
+      correct: "I am a teacher.",
+      note: "Nama pekerjaan selalu memakai artikel “a” atau “an”: a teacher, an engineer.",
+    },
+    {
+      wrong: "What do you do? — I do a teacher.",
+      correct: "What do you do? — I am a teacher.",
+      note: "Jawaban “What do you do?” memakai “I am a…”, bukan “I do a…”.",
+    },
+    {
+      wrong: "She teach English.",
+      correct: "She teaches English.",
+      note: "Kata kerja “teach” berakhiran -ch, jadi untuk she tambah “-es”: teaches.",
+    },
+    {
+      wrong: "He work in a hospital.",
+      correct: "He works in a hospital.",
+      note: "Untuk he/she/it pada Simple Present, kata kerja tambah “-s”: works.",
+    },
+  ],
+  vocabulary: [
+    { word: "teacher", translation: "guru", phonetic: "/ˈtiːtʃər/", example: "My mother is a teacher.", exampleTranslation: "Ibuku seorang guru." },
+    { word: "doctor", translation: "dokter", phonetic: "/ˈdɒktər/", example: "The doctor works in a hospital.", exampleTranslation: "Dokter itu bekerja di rumah sakit." },
+    { word: "nurse", translation: "perawat", phonetic: "/nɜːrs/", example: "The nurse helps the doctor.", exampleTranslation: "Perawat itu membantu dokter." },
+    { word: "driver", translation: "sopir / pengemudi", phonetic: "/ˈdraɪvər/", example: "My father is a bus driver.", exampleTranslation: "Ayahku seorang sopir bus." },
+    { word: "cook", translation: "juru masak / koki", phonetic: "/kʊk/", example: "The cook works in a restaurant.", exampleTranslation: "Juru masak itu bekerja di restoran." },
+    { word: "farmer", translation: "petani", phonetic: "/ˈfɑːrmər/", example: "The farmer grows rice in the field.", exampleTranslation: "Petani itu menanam padi di sawah." },
+    { word: "police officer", translation: "polisi", phonetic: "/pəˈliːs ˈɒfɪsər/", example: "The police officer helps people.", exampleTranslation: "Polisi itu membantu orang-orang." },
+    { word: "engineer", translation: "insinyur", phonetic: "/ˌendʒɪˈnɪər/", example: "He is an engineer. He builds houses.", exampleTranslation: "Dia seorang insinyur. Dia membangun rumah." },
+    { word: "singer", translation: "penyanyi", phonetic: "/ˈsɪŋər/", example: "She is a famous singer.", exampleTranslation: "Dia seorang penyanyi terkenal." },
+    { word: "shopkeeper", translation: "penjaga toko / pedagang", phonetic: "/ˈʃɒpkiːpər/", example: "The shopkeeper sells fruit in the market.", exampleTranslation: "Pedagang itu menjual buah di pasar." },
+    { word: "student", translation: "murid / mahasiswa", phonetic: "/ˈstjuːdnt/", example: "I am a student. I study English.", exampleTranslation: "Aku seorang murid. Aku belajar Bahasa Inggris." },
+    { word: "office", translation: "kantor", phonetic: "/ˈɒfɪs/", example: "My brother works in an office.", exampleTranslation: "Kakakku bekerja di kantor." },
+    { word: "hospital", translation: "rumah sakit", phonetic: "/ˈhɒspɪtəl/", example: "There is a hospital near my house.", exampleTranslation: "Ada rumah sakit di dekat rumahku." },
+    { word: "job", translation: "pekerjaan", phonetic: "/dʒɒb/", example: "I like my job very much.", exampleTranslation: "Aku sangat menyukai pekerjaanku." },
+    { word: "work", translation: "bekerja", phonetic: "/wɜːrk/", example: "I work in a school.", exampleTranslation: "Aku bekerja di sekolah." },
+  ],
+  examples: [
+    { en: "What do you do?", id: "Apa pekerjaanmu?" },
+    { en: "I am a teacher. I teach English.", id: "Aku seorang guru. Aku mengajar Bahasa Inggris." },
+    { en: "What does your father do?", id: "Apa pekerjaan ayahmu?" },
+    { en: "He is a driver. He drives a bus.", id: "Dia seorang sopir. Dia mengendarai bus." },
+    { en: "She works in a hospital.", id: "Dia (perempuan) bekerja di rumah sakit." },
+    { en: "My mother is a nurse.", id: "Ibuku seorang perawat." },
+    { en: "Where do you work?", id: "Di mana kamu bekerja?" },
+    { en: "I work in a restaurant.", id: "Aku bekerja di restoran." },
+    { en: "He teaches Maths at school.", id: "Dia mengajar Matematika di sekolah." },
+    { en: "Do you like your job?", id: "Apakah kamu menyukai pekerjaanmu?" },
+  ],
+  dialogueTitle: "Meeting Someone New — Talking About Jobs",
+  dialogue: [
+    { speaker: "Anna", text: "Hello! My name is Anna. Nice to meet you.", translation: "Halo! Namaku Anna. Senang bertemu denganmu." },
+    { speaker: "Budi", text: "Nice to meet you too, Anna. My name is Budi.", translation: "Senang bertemu denganmu juga, Anna. Namaku Budi." },
+    { speaker: "Anna", text: "What do you do, Budi?", translation: "Apa pekerjaanmu, Budi?" },
+    { speaker: "Budi", text: "I am a driver. I drive a bus in Denpasar. What about you?", translation: "Aku seorang sopir. Aku mengendarai bus di Denpasar. Kalau kamu?" },
+    { speaker: "Anna", text: "I am a teacher. I teach English at a school.", translation: "Aku seorang guru. Aku mengajar Bahasa Inggris di sekolah." },
+    { speaker: "Budi", text: "That's nice. Do you like your job?", translation: "Bagus. Apakah kamu menyukai pekerjaanmu?" },
+    { speaker: "Anna", text: "Yes, I do. I like my students very much. And you?", translation: "Ya. Aku sangat menyukai murid-muridku. Dan kamu?" },
+    { speaker: "Budi", text: "Yes, I like my job too. I meet many people every day.", translation: "Ya, aku juga menyukai pekerjaanku. Aku bertemu banyak orang setiap hari." },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "What does a doctor do?",
+      options: ["He teaches students.", "He works in a hospital.", "He drives a bus.", "He cooks food."],
+      answer: "He works in a hospital.",
+      explanation: "Dokter bekerja di rumah sakit (hospital).",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan bentuk kata kerja yang benar.",
+      question: "She ___ (teach) English at school.",
+      answer: "teaches",
+      explanation: "“Teach” berakhiran -ch, jadi untuk “she” menjadi “teaches”.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "a / am / I / teacher",
+      answer: "I am a teacher",
+      explanation: "Urutan yang benar: “I am a teacher.” Jangan lupa artikel “a”.",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "He work in a hospital.",
+      answer: "He works in a hospital.",
+      explanation: "Untuk “he” pada Simple Present, “work” menjadi “works”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Apa pekerjaan ayahmu?",
+      answer: "What does your father do?",
+      explanation: "“Apa pekerjaan…?” = “What does… do?”, “ayahmu” = “your father”.",
+    },
+  ],
+  summary: [
+    "Nama pekerjaan memakai artikel a/an: I am a teacher. She is an engineer.",
+    "Bertanya tentang pekerjaan: “What do you do?” — “I am a teacher.”",
+    "Untuk orang ketiga: “What does he/she do?” — “He is a driver.”",
+    "Simple Present orang ketiga: work → works, teach → teaches, study → studies.",
+    "Tempat kerja: school, hospital, restaurant, office, farm, shop.",
+  ],
+  keyVocabulary: ["teacher", "doctor", "nurse", "driver", "cook", "farmer", "engineer"],
+  grammarPoints: [
+    "What do you do? — I am a teacher. (a/an sebelum nama pekerjaan)",
+    "Simple Present orang ketiga: he/she + verb-s/-es/-ies (works, teaches, studies).",
+  ],
+  writingTask:
+    "Tulis 6 kalimat dalam Bahasa Inggris tentang pekerjaan di keluargamu: pekerjaanmu (atau pekerjaan yang kamu inginkan), pekerjaan ayahmu, pekerjaan ibumu, dan di mana mereka bekerja. Contoh: “I am a student. I want to be a teacher. My father is a driver. He drives a bus. My mother is a cook. She works in a restaurant.”",
+  readingPassage:
+    "My name is Made. I live in Bali with my family. My father is a farmer. He grows rice in the field every day. He works very hard. My mother is a shopkeeper. She sells fruit and vegetables in the market. My brother is a driver. He drives a taxi in Denpasar. He meets many people every day. My sister is a student. She studies English at school. I am a student too. I want to be a teacher when I grow up. I like my family very much.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "What does Made's father do?",
+      options: ["He is a driver.", "He is a farmer.", "He is a teacher.", "He is a cook."],
+      answer: "He is a farmer.",
+      explanation: "Teks mengatakan: “My father is a farmer. He grows rice in the field.”",
+    },
+    {
+      type: "mcq",
+      question: "Where does Made's mother work?",
+      options: ["In a hospital", "In a school", "In the market", "In a restaurant"],
+      answer: "In the market",
+      explanation: "Teks mengatakan: “She sells fruit and vegetables in the market.”",
+    },
+    {
+      type: "truefalse",
+      question: "Made wants to be a teacher when he grows up.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “I want to be a teacher when I grow up.”",
+    },
+  ],
+  listeningText:
+    "Hello, my name is Tom. I am a doctor. I work in a hospital in London. Every day, I help sick people. My wife is a nurse. She works in the same hospital. We work from Monday to Friday. On Sunday, we stay at home. My son is a student. He studies Maths and English. He wants to be an engineer. I like my job very much because I help people every day.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What is Tom's job?",
+      options: ["He is a teacher.", "He is a nurse.", "He is a doctor.", "He is a driver."],
+      answer: "He is a doctor.",
+      explanation: "Audio mengatakan: “I am a doctor. I work in a hospital.”",
+    },
+    {
+      type: "mcq",
+      question: "What does Tom's wife do?",
+      options: ["She is a teacher.", "She is a nurse.", "She is a cook.", "She is a student."],
+      answer: "She is a nurse.",
+      explanation: "Audio mengatakan: “My wife is a nurse.”",
+    },
+    {
+      type: "truefalse",
+      question: "Tom's son wants to be an engineer.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “He wants to be an engineer.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "Who works in a restaurant?",
+      options: ["a teacher", "a cook", "a farmer", "a driver"],
+      answer: "a cook",
+      explanation: "Juru masak (cook) bekerja di restoran.",
+    },
+    {
+      type: "mcq",
+      question: "Complete the sentence: She ___ in a hospital.",
+      options: ["work", "works", "working", "worked"],
+      answer: "works",
+      explanation: "Untuk “she” pada Simple Present, “work” menjadi “works”.",
+    },
+    {
+      type: "truefalse",
+      question: "“I am teacher” is correct English.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Nama pekerjaan butuh artikel: “I am a teacher.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the question: What ___ your mother do?",
+      answer: "does",
+      explanation: "Pertanyaan orang ketiga memakai “does”: “What does your mother do?”",
+    },
+    {
+      type: "mcq",
+      question: "What does “What do you do?” mean?",
+      options: ["Apa yang sedang kamu lakukan?", "Apa pekerjaanmu?", "Di mana kamu tinggal?", "Apa kabar?"],
+      answer: "Apa pekerjaanmu?",
+      explanation: "“What do you do?” adalah cara bertanya tentang pekerjaan seseorang.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: is / a / she / nurse",
+      answer: "She is a nurse",
+      explanation: "Urutan yang benar: “She is a nurse.”",
+    },
+    {
+      type: "mcq",
+      question: "Complete the sentence: He ___ Maths at school.",
+      options: ["teach", "teaches", "teaching", "taught"],
+      answer: "teaches",
+      explanation: "“Teach” berakhiran -ch, jadi untuk “he” menjadi “teaches”.",
+    },
+    {
+      type: "truefalse",
+      question: "A farmer works in a hospital.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Petani (farmer) bekerja di sawah/kebun (farm), bukan di rumah sakit.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: My father is ___ engineer.",
+      answer: "an",
+      explanation: "“Engineer” dimulai dengan bunyi vokal, jadi memakai “an”: “an engineer”.",
+    },
+    {
+      type: "mcq",
+      question: "Which question asks about a workplace?",
+      options: ["What do you do?", "Where do you work?", "Do you like your job?", "What is your name?"],
+      answer: "Where do you work?",
+      explanation: "“Where do you work?” menanyakan tempat kerja. Jawabannya misalnya “I work in a school.”",
+    },
+  ],
+};

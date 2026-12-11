@@ -1,0 +1,217 @@
+import type { ChapterMeta, LevelMeta } from "../lib/types";
+
+export const LEVELS: LevelMeta[] = [
+  {
+    code: "A1",
+    name: "Beginner",
+    nameId: "Pemula",
+    description: "For complete beginners. Learn the alphabet, greetings, everyday words, and the most basic grammar to introduce yourself and talk about your daily life.",
+    descriptionId: "Untuk pemula. Pelajari alfabet, sapaan, kosakata sehari-hari, dan tata bahasa paling dasar untuk memperkenalkan diri dan berbicara tentang kehidupan sehari-hari.",
+    color: "#059669",
+    cefr: "A1",
+  },
+  {
+    code: "A2",
+    name: "Elementary",
+    nameId: "Dasar",
+    description: "Talk about routines, past events, and future plans. Handle shopping, travelling, and everyday conversations with confidence.",
+    descriptionId: "Bercerita tentang rutinitas, kejadian lampau, dan rencana masa depan. Mampu berbelanja, bepergian, dan bercakap sehari-hari dengan percaya diri.",
+    color: "#2563eb",
+    cefr: "A2",
+  },
+  {
+    code: "B1",
+    name: "Intermediate",
+    nameId: "Menengah",
+    description: "Connect ideas, tell stories, give opinions, and handle professional conversations. Master the present perfect, conditionals, and passive voice.",
+    descriptionId: "Menghubungkan ide, bercerita, menyampaikan pendapat, dan menangani percakapan profesional. Menguasai present perfect, conditional, dan passive voice.",
+    color: "#7c3aed",
+    cefr: "B1",
+  },
+  {
+    code: "B2",
+    name: "Upper Intermediate",
+    nameId: "Menengah Atas",
+    description: "Argue, discuss, and write formally. Use advanced grammar, academic and business English, and read critically.",
+    descriptionId: "Berdebat, berdiskusi, dan menulis formal. Menggunakan tata bahasa tingkat lanjut, Bahasa Inggris akademik dan bisnis, serta membaca kritis.",
+    color: "#ea580c",
+    cefr: "B2",
+  },
+  {
+    code: "C1",
+    name: "Advanced",
+    nameId: "Mahir",
+    description: "Use English flexibly and precisely for academic and professional purposes. Master inversion, cleft sentences, collocations, and idioms.",
+    descriptionId: "Menggunakan Bahasa Inggris secara luwes dan tepat untuk keperluan akademik dan profesional. Menguasai inversion, cleft sentences, kolokasi, dan idiom.",
+    color: "#db2777",
+    cefr: "C1",
+  },
+  {
+    code: "C2",
+    name: "Proficiency",
+    nameId: "Sangat Mahir",
+    description: "Near-native mastery. Understand nuance, figurative language, and complex discourse, and communicate with precision in any context.",
+    descriptionId: "Penguasaan hampir setara penutur asli. Memahami nuansa, bahasa kiasan, dan wacana kompleks, serta berkomunikasi dengan tepat dalam konteks apa pun.",
+    color: "#142b4a",
+    cefr: "C2",
+  },
+];
+
+function meta(level: string, number: number, title: string, titleId: string, comingSoon: boolean, minutes = 30): ChapterMeta {
+  return {
+    id: `${level.toLowerCase()}-${String(number).padStart(2, "0")}`,
+    level,
+    number,
+    title,
+    titleId,
+    estimatedMinutes: minutes,
+    comingSoon,
+  };
+}
+
+/** Indeks seluruh bab (120). Bab yang belum diterbitkan bertanda comingSoon. */
+export const CHAPTER_INDEX: ChapterMeta[] = [
+  // ── A1 · Beginner ────────────────────────────────────────────────
+  meta("A1", 1, "Alphabet and Pronunciation", "Alfabet dan Pelafalan", false, 30),
+  meta("A1", 2, "Greetings and Introductions", "Sapaan dan Perkenalan", false, 30),
+  meta("A1", 3, "Numbers, Days and Time", "Angka, Hari dan Waktu", false, 35),
+  meta("A1", 4, "Personal Information", "Informasi Pribadi", false, 30),
+  meta("A1", 5, "To Be: am / is / are", "To Be: am / is / are", false, 35),
+  meta("A1", 6, "Family and Friends", "Keluarga dan Teman", false, 30),
+  meta("A1", 7, "Daily Activities", "Aktivitas Sehari-hari", false, 35),
+  meta("A1", 8, "Simple Present Tense", "Simple Present Tense", false, 40),
+  meta("A1", 9, "Asking Questions: Wh- and Yes/No", "Bertanya: Wh- dan Yes/No", false, 40),
+  meta("A1", 10, "Describing People", "Mendeskripsikan Orang", false, 35),
+  meta("A1", 11, "Food and Drinks", "Makanan dan Minuman", false, 30),
+  meta("A1", 12, "At Home: Rooms and Furniture", "Di Rumah: Ruangan dan Perabot", false, 30),
+  meta("A1", 13, "School and Classroom", "Sekolah dan Ruang Kelas", false, 30),
+  meta("A1", 14, "Jobs and Occupations", "Pekerjaan dan Profesi", false, 35),
+  meta("A1", 15, "Shopping: Prices and Money", "Belanja: Harga dan Uang", false, 35),
+  meta("A1", 16, "Weather and Seasons", "Cuaca dan Musim", false, 30),
+  meta("A1", 17, "Hobbies and Free Time", "Hobi dan Waktu Luang", false, 30),
+  meta("A1", 18, "Travelling and Transport", "Bepergian dan Transportasi", false, 35),
+  meta("A1", 19, "Health and the Body", "Kesehatan dan Tubuh", false, 35),
+  meta("A1", 20, "A1 Review: Real-Life Conversations", "Review A1: Percakapan Kehidupan Nyata", false, 45),
+
+  // ── A2 · Elementary ──────────────────────────────────────────────
+  meta("A2", 1, "Daily Routines", "Rutinitas Harian", false, 35),
+  meta("A2", 2, "Daily Routines: Talking About Habits", "Rutinitas Harian: Membicarakan Kebiasaan", true, 30),
+  meta("A2", 3, "Past Simple 1: Regular Verbs", "Past Simple 1: Kata Kerja Beraturan", true, 40),
+  meta("A2", 4, "Past Simple 2: Irregular Verbs", "Past Simple 2: Kata Kerja Tidak Beraturan", true, 40),
+  meta("A2", 5, "Future Plans: will and going to", "Rencana Masa Depan: will dan going to", true, 40),
+  meta("A2", 6, "Future Plans: Making Arrangements", "Rencana Masa Depan: Membuat Janji", true, 35),
+  meta("A2", 7, "Countable and Uncountable Nouns 1", "Kata Benda Countable dan Uncountable 1", true, 35),
+  meta("A2", 8, "Countable and Uncountable Nouns 2: some, any, much, many", "Kata Benda 2: some, any, much, many", true, 35),
+  meta("A2", 9, "Comparatives", "Comparatives (Perbandingan)", true, 35),
+  meta("A2", 10, "Superlatives", "Superlatives (Tingkat Paling)", true, 35),
+  meta("A2", 11, "Modal Verbs: can, could, must, should", "Modal Verbs: can, could, must, should", true, 40),
+  meta("A2", 12, "Modal Verbs: Advice and Obligation", "Modal Verbs: Nasihat dan Kewajiban", true, 35),
+  meta("A2", 13, "Shopping and Travelling 1: At the Shop", "Belanja dan Bepergian 1: Di Toko", true, 30),
+  meta("A2", 14, "Shopping and Travelling 2: At the Airport", "Belanja dan Bepergian 2: Di Bandara", true, 35),
+  meta("A2", 15, "Giving Directions 1: In the City", "Memberi Arah 1: Di Kota", true, 30),
+  meta("A2", 16, "Giving Directions 2: Asking for Help", "Memberi Arah 2: Meminta Bantuan", true, 30),
+  meta("A2", 17, "Describing People and Places 1: Appearance", "Mendeskripsikan 1: Penampilan", true, 35),
+  meta("A2", 18, "Describing People and Places 2: Cities and Homes", "Mendeskripsikan 2: Kota dan Rumah", true, 35),
+  meta("A2", 19, "Everyday Conversations 1: Small Talk", "Percakapan Sehari-hari 1: Obrolan Ringan", true, 30),
+  meta("A2", 20, "Everyday Conversations 2: Making Plans", "Percakapan Sehari-hari 2: Membuat Rencana", true, 30),
+
+  // ── B1 · Intermediate ────────────────────────────────────────────
+  meta("B1", 1, "Present Perfect Tense", "Present Perfect Tense", false, 40),
+  meta("B1", 2, "Present Perfect: ever, never, just, already, yet", "Present Perfect: ever, never, just, already, yet", true, 35),
+  meta("B1", 3, "Past Continuous Tense", "Past Continuous Tense", true, 40),
+  meta("B1", 4, "Past Continuous vs Past Simple", "Past Continuous vs Past Simple", true, 40),
+  meta("B1", 5, "Present Perfect Continuous", "Present Perfect Continuous", true, 40),
+  meta("B1", 6, "Present Perfect vs Present Perfect Continuous", "Present Perfect vs Present Perfect Continuous", true, 40),
+  meta("B1", 7, "First Conditional", "First Conditional", true, 40),
+  meta("B1", 8, "Second Conditional", "Second Conditional", true, 40),
+  meta("B1", 9, "Passive Voice: Present and Past", "Passive Voice: Present dan Past", true, 40),
+  meta("B1", 10, "Passive Voice: Advanced Uses", "Passive Voice: Penggunaan Lanjutan", true, 40),
+  meta("B1", 11, "Reported Speech: Statements", "Reported Speech: Pernyataan", true, 40),
+  meta("B1", 12, "Reported Speech: Questions and Requests", "Reported Speech: Pertanyaan dan Permintaan", true, 40),
+  meta("B1", 13, "Expressing Opinions", "Menyampaikan Pendapat", true, 35),
+  meta("B1", 14, "Expressing Opinions: Agreeing and Disagreeing", "Pendapat: Setuju dan Tidak Setuju", true, 35),
+  meta("B1", 15, "Storytelling 1: Sequencing Events", "Bercerita 1: Mengurutkan Kejadian", true, 35),
+  meta("B1", 16, "Storytelling 2: A Personal Experience", "Bercerita 2: Pengalaman Pribadi", true, 35),
+  meta("B1", 17, "Professional Conversations 1: Meetings", "Percakapan Profesional 1: Rapat", true, 40),
+  meta("B1", 18, "Professional Conversations 2: Phone Calls and Emails", "Percakapan Profesional 2: Telepon dan Email", true, 40),
+  meta("B1", 19, "Reading Comprehension 1: Articles", "Reading Comprehension 1: Artikel", true, 40),
+  meta("B1", 20, "Reading Comprehension 2: Stories and Reports", "Reading Comprehension 2: Cerita dan Laporan", true, 40),
+
+  // ── B2 · Upper Intermediate ──────────────────────────────────────
+  meta("B2", 1, "Advanced Grammar: Sentence Structure Review", "Advanced Grammar: Review Struktur Kalimat", false, 40),
+  meta("B2", 2, "Third Conditional", "Third Conditional", true, 40),
+  meta("B2", 3, "Mixed Conditionals", "Mixed Conditionals", true, 40),
+  meta("B2", 4, "Advanced Passive Voice", "Advanced Passive Voice", true, 40),
+  meta("B2", 5, "Complex Sentences: Relative Clauses", "Kalimat Kompleks: Relative Clauses", true, 40),
+  meta("B2", 6, "Complex Sentences: Subordinating Conjunctions", "Kalimat Kompleks: Kata Sambung", true, 40),
+  meta("B2", 7, "Argumentative Writing 1: Structuring an Essay", "Argumentative Writing 1: Struktur Esai", true, 45),
+  meta("B2", 8, "Argumentative Writing 2: Evidence and Counterarguments", "Argumentative Writing 2: Bukti dan Sanggahan", true, 45),
+  meta("B2", 9, "Formal Discussions 1: Meetings and Debates", "Diskusi Formal 1: Rapat dan Debat", true, 40),
+  meta("B2", 10, "Formal Discussions 2: Negotiation Language", "Diskusi Formal 2: Bahasa Negosiasi", true, 40),
+  meta("B2", 11, "Academic Vocabulary 1: Research and Study", "Academic Vocabulary 1: Riset dan Studi", true, 40),
+  meta("B2", 12, "Academic Vocabulary 2: Data and Analysis", "Academic Vocabulary 2: Data dan Analisis", true, 40),
+  meta("B2", 13, "Business English 1: Presentations", "Business English 1: Presentasi", true, 40),
+  meta("B2", 14, "Business English 2: Emails and Reports", "Business English 2: Email dan Laporan", true, 40),
+  meta("B2", 15, "Critical Reading 1: Identifying Arguments", "Critical Reading 1: Mengidentifikasi Argumen", true, 45),
+  meta("B2", 16, "Critical Reading 2: Evaluating Evidence", "Critical Reading 2: Menilai Bukti", true, 45),
+  meta("B2", 17, "Advanced Grammar: Participle Clauses", "Advanced Grammar: Participle Clauses", true, 40),
+  meta("B2", 18, "Advanced Grammar: Nominalisation", "Advanced Grammar: Nominalisation", true, 40),
+  meta("B2", 19, "B2 Review: Integrated Skills", "Review B2: Keterampilan Terpadu", true, 45),
+  meta("B2", 20, "B2 Final Review: Real-World Tasks", "Review Akhir B2: Tugas Dunia Nyata", true, 45),
+
+  // ── C1 · Advanced ────────────────────────────────────────────────
+  meta("C1", 1, "Advanced Grammatical Structures", "Advanced Grammatical Structures", false, 45),
+  meta("C1", 2, "Inversion 1: Negative Adverbials", "Inversion 1: Negative Adverbials", true, 45),
+  meta("C1", 3, "Inversion 2: Conditional Inversion", "Inversion 2: Conditional Inversion", true, 45),
+  meta("C1", 4, "Cleft Sentences: It-clefts and Wh-clefts", "Cleft Sentences: It-clefts dan Wh-clefts", true, 45),
+  meta("C1", 5, "Advanced Collocations 1: Verb + Noun", "Advanced Collocations 1: Verb + Noun", true, 40),
+  meta("C1", 6, "Advanced Collocations 2: Adjective + Noun", "Advanced Collocations 2: Adjective + Noun", true, 40),
+  meta("C1", 7, "Idiomatic Expressions 1: Everyday Idioms", "Idiomatic Expressions 1: Idiom Sehari-hari", true, 40),
+  meta("C1", 8, "Idiomatic Expressions 2: Business Idioms", "Idiomatic Expressions 2: Idiom Bisnis", true, 40),
+  meta("C1", 9, "Academic Writing 1: Essays and Reports", "Academic Writing 1: Esai dan Laporan", true, 45),
+  meta("C1", 10, "Academic Writing 2: Referencing and Hedging", "Academic Writing 2: Referensi dan Hedging", true, 45),
+  meta("C1", 11, "Professional Presentations 1: Structure and Delivery", "Presentasi Profesional 1: Struktur dan Penyampaian", true, 45),
+  meta("C1", 12, "Professional Presentations 2: Handling Questions", "Presentasi Profesional 2: Menjawab Pertanyaan", true, 45),
+  meta("C1", 13, "Critical Analysis 1: Evaluating Texts", "Critical Analysis 1: Menilai Teks", true, 45),
+  meta("C1", 14, "Critical Analysis 2: Building an Argument", "Critical Analysis 2: Membangun Argumen", true, 45),
+  meta("C1", 15, "Advanced Listening 1: Lectures", "Advanced Listening 1: Kuliah", true, 40),
+  meta("C1", 16, "Advanced Listening 2: Interviews and Discussions", "Advanced Listening 2: Wawancara dan Diskusi", true, 40),
+  meta("C1", 17, "Formal and Informal Registers 1: Written English", "Register Formal dan Informal 1: Bahasa Tulis", true, 40),
+  meta("C1", 18, "Formal and Informal Registers 2: Spoken English", "Register Formal dan Informal 2: Bahasa Lisan", true, 40),
+  meta("C1", 19, "C1 Review: Integrated Skills", "Review C1: Keterampilan Terpadu", true, 45),
+  meta("C1", 20, "C1 Final Review: Proficiency Tasks", "Review Akhir C1: Tugas Proficiency", true, 45),
+
+  // ── C2 · Proficiency ─────────────────────────────────────────────
+  meta("C2", 1, "Nuanced Vocabulary", "Nuanced Vocabulary (Kosakata Bernuansa)", false, 45),
+  meta("C2", 2, "Advanced Idioms and Expressions 1", "Advanced Idioms and Expressions 1", true, 40),
+  meta("C2", 3, "Advanced Idioms and Expressions 2", "Advanced Idioms and Expressions 2", true, 40),
+  meta("C2", 4, "Figurative Language: Metaphor and Simile", "Figurative Language: Metafora dan Simile", true, 45),
+  meta("C2", 5, "Figurative Language: Irony and Understatement", "Figurative Language: Ironi dan Understatement", true, 45),
+  meta("C2", 6, "Subtle Differences in Meaning 1: Near-synonyms", "Perbedaan Makna Halus 1: Near-synonyms", true, 45),
+  meta("C2", 7, "Subtle Differences in Meaning 2: Connotation", "Perbedaan Makna Halus 2: Konotasi", true, 45),
+  meta("C2", 8, "Complex Discourse: Cohesion and Coherence", "Complex Discourse: Kohesi dan Koherensi", true, 45),
+  meta("C2", 9, "Rhetorical Techniques 1: Persuasion", "Rhetorical Techniques 1: Persuasi", true, 45),
+  meta("C2", 10, "Rhetorical Techniques 2: Rhetorical Devices", "Rhetorical Techniques 2: Perangkat Retorika", true, 45),
+  meta("C2", 11, "Native-Level Comprehension 1: Fast Speech", "Native-Level Comprehension 1: Ucapan Cepat", true, 40),
+  meta("C2", 12, "Native-Level Comprehension 2: Accents and Dialects", "Native-Level Comprehension 2: Aksen dan Dialek", true, 40),
+  meta("C2", 13, "Advanced Academic Writing 1: Research Papers", "Advanced Academic Writing 1: Makalah Riset", true, 45),
+  meta("C2", 14, "Advanced Academic Writing 2: Critical Reviews", "Advanced Academic Writing 2: Ulasan Kritis", true, 45),
+  meta("C2", 15, "Professional Communication 1: Negotiation", "Professional Communication 1: Negosiasi", true, 45),
+  meta("C2", 16, "Professional Communication 2: Diplomacy and Tact", "Professional Communication 2: Diplomasi dan Taktik", true, 45),
+  meta("C2", 17, "Cultural and Linguistic Nuances 1: Politeness", "Cultural and Linguistic Nuances 1: Kesopanan", true, 45),
+  meta("C2", 18, "Cultural and Linguistic Nuances 2: Humour and Culture", "Cultural and Linguistic Nuances 2: Humor dan Budaya", true, 45),
+  meta("C2", 19, "C2 Review: Mastery Tasks", "Review C2: Tugas Penguasaan", true, 45),
+  meta("C2", 20, "C2 Final Review: Near-Native Fluency", "Review Akhir C2: Kelancaran Mendekati Native", true, 45),
+];
+
+export function getLevel(code: string): LevelMeta | undefined {
+  return LEVELS.find((l) => l.code === code);
+}
+
+export function getChaptersOfLevel(level: string): ChapterMeta[] {
+  return CHAPTER_INDEX.filter((c) => c.level === level).sort((a, b) => a.number - b.number);
+}
+
+export function getChapterMeta(id: string): ChapterMeta | undefined {
+  return CHAPTER_INDEX.find((c) => c.id === id);
+}

@@ -1,0 +1,310 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-02 · Greetings and Introductions — Sapaan dan Perkenalan. */
+export const chapter: Chapter = {
+  id: "a1-02",
+  level: "A1",
+  number: 2,
+  title: "Greetings and Introductions",
+  titleId: "Sapaan dan Perkenalan",
+  objectives: [
+    "Menyapa orang lain dalam Bahasa Inggris pada berbagai waktu (pagi, siang, sore, malam).",
+    "Memperkenalkan diri: menyebutkan nama, asal, dan pekerjaan sederhana.",
+    "Menanyakan kabar dan menjawabnya dengan sopan.",
+    "Mengucapkan salam perpisahan dan ungkapan “Nice to meet you”.",
+  ],
+  competencies: [
+    "Mampu menyapa teman, guru, dan orang baru dengan sapaan yang tepat.",
+    "Mampu memperkenalkan diri dan orang lain dalam kalimat sederhana.",
+    "Mampu bertanya dan menjawab “How are you?” secara natural.",
+  ],
+  estimatedMinutes: 30,
+  introductionId:
+    "Sapaan adalah langkah pertama dalam setiap percakapan. Dalam bab ini kamu akan belajar cara menyapa orang di pagi, siang, dan malam hari, cara memperkenalkan diri, dan cara menanyakan kabar. Dengan beberapa kalimat sederhana, kamu sudah bisa memulai percakapan Bahasa Inggris dengan siapa pun.",
+  introductionEn:
+    "Greetings are the first step in every conversation. In this lesson, you will learn how to greet people in the morning, afternoon, and evening, how to introduce yourself, and how to ask how someone is. With a few simple sentences, you can start an English conversation with anyone.",
+  whenToUse:
+    "Kamu memakai sapaan setiap kali bertemu orang: di sekolah, di kantor, di toko, atau saat berkenalan dengan orang baru. Sapaan yang tepat membuat percakapan terasa sopan dan ramah, baik secara langsung maupun lewat pesan dan telepon.",
+  theory: [
+    {
+      heading: "Greetings by Time of Day",
+      content:
+        "Sapaan Bahasa Inggris berubah mengikuti waktu. “Good morning” dipakai dari pagi sampai sekitar jam 12 siang. “Good afternoon” dipakai dari jam 12 siang sampai sekitar jam 6 sore. “Good evening” dipakai setelah jam 6 sore. “Good night” BUKAN sapaan saat bertemu — ini ucapan selamat tidur atau perpisahan di malam hari.",
+      formula: "Morning (05.00–12.00): Good morning · Afternoon (12.00–18.00): Good afternoon · Evening (18.00–...): Good evening · Good night = selamat tidur / selamat tinggal di malam hari",
+      bullets: [
+        "Good morning, Miss Anna. — Selamat pagi, Bu Anna.",
+        "Good afternoon, everyone. — Selamat siang, semuanya.",
+        "Good evening, Mr. Budi. — Selamat malam, Pak Budi.",
+        "Hi / Hello — sapaan umum, bisa dipakai kapan saja.",
+      ],
+    },
+    {
+      heading: "Asking “How Are You?”",
+      content:
+        "Setelah menyapa, penutur Bahasa Inggris biasanya menanyakan kabar: “How are you?” Jawaban singkat yang paling umum adalah “I’m fine, thank you.” atau “I’m good, thanks.” Lalu balas dengan “And you?” untuk menanyakan kabar lawan bicara. Jangan menjawab dengan kalimat panjang di tahap A1 — jawaban pendek dan ramah sudah cukup.",
+      bullets: [
+        "How are you? — Apa kabar?",
+        "I’m fine, thank you. And you? — Aku baik, terima kasih. Kamu bagaimana?",
+        "I’m good, thanks. — Aku baik, terima kasih.",
+        "Not bad, thanks. — Lumayan, terima kasih.",
+        "I’m great! — Aku hebat sekali!",
+      ],
+    },
+    {
+      heading: "Introducing Yourself and Others",
+      content:
+        "Untuk memperkenalkan diri, gunakan “My name is …” atau “I’m …”. Untuk menyebutkan asal, gunakan “I’m from …”. Untuk memperkenalkan orang lain, gunakan “This is …”. Setelah berkenalan, ucapkan “Nice to meet you.” dan jawab dengan “Nice to meet you too.”",
+      formula: "My name is + nama · I’m from + kota/negara · This is + nama (memperkenalkan orang lain)",
+      bullets: [
+        "My name is Diyan. — Namaku Diyan.",
+        "I’m from Denpasar. — Aku dari Denpasar.",
+        "This is my friend, Sinta. — Ini temanku, Sinta.",
+        "Nice to meet you. — Senang bertemu denganmu.",
+      ],
+    },
+    {
+      heading: "Saying Goodbye",
+      content:
+        "Ada banyak cara mengucapkan selamat tinggal. “Goodbye” bersifat formal. “Bye” dan “See you!” lebih santai dan paling sering dipakai sehari-hari. “See you tomorrow” berarti sampai jumpa besok, dan “Have a nice day!” berarti semoga harimu menyenangkan.",
+      bullets: [
+        "Goodbye! — Selamat tinggal!",
+        "Bye! See you! — Dah! Sampai jumpa!",
+        "See you tomorrow. — Sampai jumpa besok.",
+        "Have a nice day! — Semoga harimu menyenangkan!",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "“Good night, teacher!” saat masuk kelas di pagi hari.",
+      correct: "“Good morning, teacher!” — “Good night” hanya untuk perpisahan di malam hari atau sebelum tidur.",
+      note: "“Good night” bukan sapaan saat bertemu. Jangan tertukar dengan “Good evening”.",
+    },
+    {
+      wrong: "“How are you?” dijawab “I am fine, thank you, and you?” tanpa koma — atau dijawab “I am good” dengan arti yang salah.",
+      correct: "“I’m fine, thank you. And you?” — “I’m good” juga benar dan sangat umum dipakai penutur asli.",
+      note: "“I’m fine” dan “I’m good” sama-sama benar. “I’m good” terdengar lebih santai.",
+    },
+    {
+      wrong: "“My name is Diyan Santoso” tanpa kata kerja bantu, atau “I am name Diyan”.",
+      correct: "“My name is Diyan.” atau “I’m Diyan.”",
+      note: "“My name is …” memakai “is”. Jangan katakan “I am name …”.",
+    },
+    {
+      wrong: "“Nice to meet you” dijawab “Nice to meet you” tanpa “too”.",
+      correct: "Jawab dengan “Nice to meet you too.”",
+      note: "Kata “too” berarti “juga” — tanpa “too”, jawabanmu terdengar seperti mengulang, bukan membalas.",
+    },
+  ],
+  vocabulary: [
+    { word: "hello", translation: "halo", phonetic: "/həˈloʊ/", example: "Hello, my name is Anna.", exampleTranslation: "Halo, namaku Anna." },
+    { word: "hi", translation: "hai", phonetic: "/haɪ/", example: "Hi, how are you?", exampleTranslation: "Hai, apa kabar?" },
+    { word: "good morning", translation: "selamat pagi", phonetic: "/ɡʊd ˈmɔːrnɪŋ/", example: "Good morning, class!", exampleTranslation: "Selamat pagi, kelas!" },
+    { word: "good afternoon", translation: "selamat siang", phonetic: "/ɡʊd ˌæftərˈnuːn/", example: "Good afternoon, Mr. Budi.", exampleTranslation: "Selamat siang, Pak Budi." },
+    { word: "good evening", translation: "selamat malam", phonetic: "/ɡʊd ˈiːvnɪŋ/", example: "Good evening, everyone.", exampleTranslation: "Selamat malam, semuanya." },
+    { word: "goodbye", translation: "selamat tinggal", phonetic: "/ɡʊdˈbaɪ/", example: "Goodbye, see you tomorrow!", exampleTranslation: "Selamat tinggal, sampai jumpa besok!" },
+    { word: "please", translation: "tolong / silakan", phonetic: "/pliːz/", example: "Please sit down.", exampleTranslation: "Silakan duduk." },
+    { word: "thank you", translation: "terima kasih", phonetic: "/θæŋk juː/", example: "Thank you very much!", exampleTranslation: "Terima kasih banyak!" },
+    { word: "sorry", translation: "maaf", phonetic: "/ˈsɒri/", example: "Sorry, I am late.", exampleTranslation: "Maaf, aku terlambat." },
+    { word: "friend", translation: "teman", phonetic: "/frend/", example: "Sinta is my best friend.", exampleTranslation: "Sinta adalah teman baikku." },
+    { word: "name", translation: "nama", phonetic: "/neɪm/", example: "What is your name?", exampleTranslation: "Siapa namamu?" },
+    { word: "meet", translation: "bertemu", phonetic: "/miːt/", example: "Nice to meet you!", exampleTranslation: "Senang bertemu denganmu!" },
+    { word: "fine", translation: "baik", phonetic: "/faɪn/", example: "I am fine, thank you.", exampleTranslation: "Aku baik, terima kasih." },
+    { word: "welcome", translation: "selamat datang / sama-sama", phonetic: "/ˈwelkəm/", example: "Welcome to our school!", exampleTranslation: "Selamat datang di sekolah kami!" },
+    { word: "bye", translation: "dah / sampai jumpa", phonetic: "/baɪ/", example: "Bye! See you tomorrow.", exampleTranslation: "Dah! Sampai jumpa besok." },
+  ],
+  examples: [
+    { en: "Good morning, Miss Anna!", id: "Selamat pagi, Bu Anna!" },
+    { en: "Hello, my name is Diyan.", id: "Halo, namaku Diyan." },
+    { en: "Hi, I’m Sinta. Nice to meet you!", id: "Hai, aku Sinta. Senang bertemu denganmu!" },
+    { en: "How are you today?", id: "Apa kabarmu hari ini?" },
+    { en: "I’m fine, thank you. And you?", id: "Aku baik, terima kasih. Kamu bagaimana?" },
+    { en: "I’m from Denpasar. Where are you from?", id: "Aku dari Denpasar. Kamu dari mana?" },
+    { en: "This is my friend, Budi.", id: "Ini temanku, Budi." },
+    { en: "Good evening, Mr. Santoso.", id: "Selamat malam, Pak Santoso." },
+    { en: "Thank you very much. You’re welcome!", id: "Terima kasih banyak. Sama-sama!" },
+    { en: "Goodbye! See you tomorrow!", id: "Selamat tinggal! Sampai jumpa besok!" },
+  ],
+  dialogueTitle: "Meeting a New Friend at School",
+  dialogue: [
+    { speaker: "Diyan", text: "Good morning! My name is Diyan.", translation: "Selamat pagi! Namaku Diyan." },
+    { speaker: "Sinta", text: "Good morning, Diyan. I’m Sinta. Nice to meet you!", translation: "Selamat pagi, Diyan. Aku Sinta. Senang bertemu denganmu!" },
+    { speaker: "Diyan", text: "Nice to meet you too. How are you?", translation: "Senang bertemu denganmu juga. Apa kabar?" },
+    { speaker: "Sinta", text: "I’m great, thanks. And you?", translation: "Aku baik sekali, terima kasih. Kamu bagaimana?" },
+    { speaker: "Diyan", text: "I’m fine, thank you. Where are you from, Sinta?", translation: "Aku baik, terima kasih. Kamu dari mana, Sinta?" },
+    { speaker: "Sinta", text: "I’m from Badung. And you?", translation: "Aku dari Badung. Dan kamu?" },
+    { speaker: "Diyan", text: "I’m from Denpasar. Well, see you tomorrow!", translation: "Aku dari Denpasar. Baiklah, sampai jumpa besok!" },
+    { speaker: "Sinta", text: "See you tomorrow, Diyan. Bye!", translation: "Sampai jumpa besok, Diyan. Dah!" },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih sapaan yang benar untuk jam 9 pagi.",
+      question: "It is 9 o’clock in the morning. What do you say?",
+      options: ["Good evening", "Good afternoon", "Good morning", "Good night"],
+      answer: "Good morning",
+      explanation: "Jam 9 pagi memakai “Good morning”. “Good evening” untuk sore/malam, “Good night” untuk perpisahan di malam hari.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi percakapan dengan kata yang tepat.",
+      question: "A: How are you? B: I’m _____, thank you. And you?",
+      answer: "fine",
+      explanation: "Jawaban umum untuk “How are you?” adalah “I’m fine, thank you.”",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "name / is / My / Diyan",
+      answer: "My name is Diyan",
+      explanation: "Urutan yang benar: “My name is Diyan.”",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat berikut.",
+      question: "“I am name Budi.” — Perbaiki kalimat ini.",
+      answer: "My name is Budi.",
+      explanation: "Bentuk yang benar: “My name is Budi.” atau “I’m Budi.” Jangan katakan “I am name …”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Senang bertemu denganmu!",
+      answer: "Nice to meet you!",
+      explanation: "“Senang bertemu denganmu” = “Nice to meet you!”",
+    },
+  ],
+  summary: [
+    "Good morning untuk pagi, Good afternoon untuk siang, Good evening untuk sore/malam. Good night hanya untuk perpisahan malam atau sebelum tidur.",
+    "“How are you?” dijawab “I’m fine, thank you.” atau “I’m good, thanks.”, lalu balas “And you?”",
+    "Perkenalkan diri dengan “My name is …” atau “I’m …”, dan asal dengan “I’m from …”.",
+    "Perkenalkan orang lain dengan “This is …”.",
+    "Ucapkan “Nice to meet you.” saat berkenalan, dan jawab “Nice to meet you too.”",
+  ],
+  keyVocabulary: ["hello", "good morning", "good evening", "thank you", "please", "friend", "meet"],
+  grammarPoints: [
+    "Sapaan mengikuti waktu: morning, afternoon, evening — perhatikan jamnya.",
+    "“I’m” adalah bentuk singkat dari “I am”, sangat umum dalam percakapan.",
+  ],
+  writingTask:
+    "Tulis sebuah perkenalan diri singkat (4–5 kalimat) dalam Bahasa Inggris: sapa pembaca, sebutkan namamu, asalmu, dan satu hal tentang dirimu. Contoh: “Hello! My name is Diyan. I’m from Denpasar. I like English.”",
+  readingPassage:
+    "Hello! My name is Sinta. I am from Badung, Bali. I am a student. Every morning, I say “Good morning” to my teacher and my friends. My teacher is Miss Anna. She is very kind. At school, I meet new friends. I say, “Hi! I’m Sinta. Nice to meet you!” In the evening, I say “Goodbye” to my friends and go home. I like my school very much.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "Where is Sinta from?",
+      options: ["Denpasar", "Badung", "Jakarta", "Surabaya"],
+      answer: "Badung",
+      explanation: "Teks mengatakan: “I am from Badung, Bali.”",
+    },
+    {
+      type: "mcq",
+      question: "What does Sinta say to her teacher in the morning?",
+      options: ["Good evening", "Good night", "Good morning", "Goodbye"],
+      answer: "Good morning",
+      explanation: "Teks mengatakan: “Every morning, I say ‘Good morning’ to my teacher.”",
+    },
+    {
+      type: "truefalse",
+      question: "Sinta is a teacher.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Sinta adalah murid (student). Gurunya adalah Miss Anna.",
+    },
+  ],
+  listeningText:
+    "Good morning, everyone! My name is Mr. Budi. I am your new teacher. I am from Denpasar. Nice to meet you all! How are you today? I am fine, thank you. Please sit down. Welcome to our English class. Let’s learn English together. Good luck!",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What is the teacher’s name?",
+      options: ["Mr. Diyan", "Mr. Budi", "Miss Anna", "Mr. Sinta"],
+      answer: "Mr. Budi",
+      explanation: "Audio mengatakan: “My name is Mr. Budi.”",
+    },
+    {
+      type: "mcq",
+      question: "Where is Mr. Budi from?",
+      options: ["Badung", "Jakarta", "Denpasar", "Bandung"],
+      answer: "Denpasar",
+      explanation: "Audio mengatakan: “I am from Denpasar.”",
+    },
+    {
+      type: "truefalse",
+      question: "Mr. Budi is the new English teacher.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “I am your new teacher.” dan “Welcome to our English class.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "What do you say at 8 o’clock in the morning?",
+      options: ["Good night", "Good evening", "Good afternoon", "Good morning"],
+      answer: "Good morning",
+      explanation: "Jam 8 pagi memakai “Good morning”.",
+    },
+    {
+      type: "mcq",
+      question: "What is the correct answer to “How are you?”",
+      options: ["I’m fine, thank you.", "I’m name Diyan.", "Good night.", "My name is Diyan."],
+      answer: "I’m fine, thank you.",
+      explanation: "“I’m fine, thank you.” adalah jawaban standar untuk “How are you?”",
+    },
+    {
+      type: "mcq",
+      question: "What do you say when you meet someone for the first time?",
+      options: ["Goodbye!", "Nice to meet you!", "See you!", "Good night!"],
+      answer: "Nice to meet you!",
+      explanation: "“Nice to meet you!” dipakai saat pertama kali berkenalan.",
+    },
+    {
+      type: "truefalse",
+      question: "“Good night” is a greeting when you meet someone in the morning.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“Good night” bukan sapaan saat bertemu di pagi hari — ini ucapan perpisahan malam atau sebelum tidur.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: “_____ name is Sinta.”",
+      answer: "My",
+      explanation: "Kalimat yang benar: “My name is Sinta.”",
+    },
+    {
+      type: "mcq",
+      question: "How do you introduce another person?",
+      options: ["I’m from Bali.", "This is my friend, Budi.", "How are you?", "Goodbye!"],
+      answer: "This is my friend, Budi.",
+      explanation: "“This is …” dipakai untuk memperkenalkan orang lain.",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: you / meet / Nice / to",
+      answer: "Nice to meet you",
+      explanation: "Urutan yang benar: “Nice to meet you.”",
+    },
+    {
+      type: "mcq",
+      question: "What does “Thank you” mean in Indonesian?",
+      options: ["Maaf", "Tolong", "Terima kasih", "Selamat datang"],
+      answer: "Terima kasih",
+      explanation: "“Thank you” berarti “Terima kasih”.",
+    },
+    {
+      type: "truefalse",
+      question: "“I’m from Denpasar.” means “Aku dari Denpasar.”",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“I’m from …” berarti “Aku dari …”.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: “See you _____.” (besok)",
+      answer: "tomorrow",
+      explanation: "“See you tomorrow.” berarti “Sampai jumpa besok.”",
+    },
+  ],
+};

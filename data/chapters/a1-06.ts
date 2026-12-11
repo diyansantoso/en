@@ -1,0 +1,312 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-06 · Family and Friends — Keluarga dan Teman. */
+export const chapter: Chapter = {
+  id: "a1-06",
+  level: "A1",
+  number: 6,
+  title: "Family and Friends",
+  titleId: "Keluarga dan Teman",
+  objectives: [
+    "Menyebutkan anggota keluarga dalam Bahasa Inggris (mother, father, brother, sister, dan lain-lain).",
+    "Memperkenalkan anggota keluarga dan teman dengan kalimat sederhana.",
+    "Menggunakan kata ganti kepemilikan my, his, dan her dengan benar.",
+    "Bertanya dan menjawab tentang keluarga dan teman orang lain.",
+  ],
+  competencies: [
+    "Mampu memperkenalkan keluarga dan teman dalam Bahasa Inggris.",
+    "Mampu menjelaskan hubungan keluarga dengan kalimat sederhana.",
+    "Mampu bertanya tentang keluarga seseorang dengan sopan.",
+  ],
+  estimatedMinutes: 30,
+  introductionId:
+    "Keluarga dan teman adalah orang-orang terdekat dalam hidup kita. Dalam bab ini kamu akan belajar kosakata keluarga — ayah, ibu, kakak, adik, kakek, nenek — serta cara memperkenalkan mereka. Kamu juga akan belajar kata ganti kepemilikan seperti my, his, dan her, yang sangat penting untuk berbicara tentang orang lain.",
+  introductionEn:
+    "Family and friends are the closest people in our lives. In this lesson, you will learn family words — father, mother, brother, sister, grandfather, grandmother — and how to introduce them. You will also learn possessive words like my, his, and her, which are very important for talking about other people.",
+  whenToUse:
+    "Kamu memakai kosakata ini saat memperkenalkan keluargamu kepada orang baru, bercerita tentang temanmu, mengisi formulir keluarga, atau mengobrol tentang siapa saja yang tinggal bersamamu di rumah.",
+  theory: [
+    {
+      heading: "Family Members",
+      content:
+        "Keluarga inti (nuclear family) terdiri dari ayah, ibu, dan anak-anak. Keluarga besar (extended family) juga mencakup kakek, nenek, paman, bibi, dan sepupu. Perhatikan: Bahasa Inggris membedakan brother (saudara laki-laki) dan sister (saudara perempuan), tetapi tidak membedakan kakak dan adik — keduanya memakai kata yang sama. Untuk menjelaskan umur, tambahkan older (lebih tua) atau younger (lebih muda): older brother, younger sister.",
+      bullets: [
+        "father / dad — ayah · mother / mum — ibu",
+        "brother — saudara laki-laki · sister — saudara perempuan",
+        "son — anak laki-laki · daughter — anak perempuan",
+        "grandfather / grandpa — kakek · grandmother / grandma — nenek",
+        "uncle — paman · aunt — bibi · cousin — sepupu",
+        "husband — suami · wife — istri · baby — bayi",
+      ],
+    },
+    {
+      heading: "Possessive Words: my, his, her, our, their",
+      content:
+        "Kata ganti kepemilikan (possessive adjectives) selalu diletakkan sebelum kata benda dan tidak pernah berubah bentuk, baik bendanya tunggal maupun jamak. Gunakan my untuk milikku, his untuk milik laki-laki, her untuk milik perempuan, our untuk milik kami, dan their untuk milik mereka.",
+      formula: "my / his / her / our / their + noun — contoh: my mother, his brother, her friend",
+      bullets: [
+        "my mother — ibuku · my friends — teman-temanku",
+        "his father — ayahnya (laki-laki) · her sister — saudarinya (perempuan)",
+        "our house — rumah kami · their family — keluarga mereka",
+        "Kata ini tidak berubah untuk jamak: my brother, my brothers.",
+      ],
+    },
+    {
+      heading: "Talking About Family with To Be",
+      content:
+        "Gunakan pola dari bab 5 (am / is / are) untuk berbicara tentang keluarga. Kalimat “This is my brother” memakai is karena subjeknya this (tunggal). Untuk jamak, pakai are: “These are my parents.” Kata parents berarti “orang tua” (ayah dan ibu), dan children berarti “anak-anak”.",
+      formula: "This is + my + family word · These are + my + family word (jamak)",
+      bullets: [
+        "This is my father. He is a teacher.",
+        "These are my parents. They are very kind.",
+        "I have one brother and one sister. (have = mempunyai)",
+        "How many brothers do you have? — I have two brothers.",
+      ],
+    },
+    {
+      heading: "Friends and Relationships",
+      content:
+        "Kata friend berarti teman. Best friend berarti sahabat atau teman terbaik. Untuk memperkenalkan teman, gunakan pola yang sama: “This is my friend, Sari. She is my best friend.” Kata neighbour berarti tetangga, dan classmate berarti teman sekelas — dua kata yang sering dipakai dalam percakapan sehari-hari.",
+      bullets: [
+        "friend — teman · best friend — sahabat",
+        "classmate — teman sekelas · neighbour — tetangga",
+        "He is my friend. / She is my best friend.",
+        "We are friends. / They are classmates.",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "He is my brother. She is my sister. (lalu berkata) “He is my older brother” untuk adik laki-laki.",
+      correct: "Adik laki-laki = younger brother. Kakak laki-laki = older brother.",
+      note: "Brother tidak membedakan kakak/adik — tambahkan older atau younger.",
+    },
+    {
+      wrong: "This is my mother. He is very kind.",
+      correct: "This is my mother. She is very kind.",
+      note: "Mother adalah perempuan, jadi kata gantinya she/her, bukan he/his.",
+    },
+    {
+      wrong: "These is my parents.",
+      correct: "These are my parents.",
+      note: "These (jamak) selalu memakai are, bukan is.",
+    },
+    {
+      wrong: "My father name is Budi.",
+      correct: "My father's name is Budi. / My father is Budi.",
+      note: "Untuk kepemilikan nama, tambahkan 's (father's name) atau gunakan pola “My father is Budi.”",
+    },
+  ],
+  vocabulary: [
+    { word: "father", translation: "ayah", phonetic: "/ˈfɑːðər/", example: "My father is a driver.", exampleTranslation: "Ayahku seorang sopir." },
+    { word: "mother", translation: "ibu", phonetic: "/ˈmʌðər/", example: "My mother cooks every day.", exampleTranslation: "Ibuku memasak setiap hari." },
+    { word: "brother", translation: "saudara laki-laki", phonetic: "/ˈbrʌðər/", example: "I have one older brother.", exampleTranslation: "Aku punya satu kakak laki-laki." },
+    { word: "sister", translation: "saudara perempuan", phonetic: "/ˈsɪstər/", example: "My sister is ten years old.", exampleTranslation: "Adik perempuanku berumur sepuluh tahun." },
+    { word: "grandfather", translation: "kakek", phonetic: "/ˈɡrænfɑːðər/", example: "My grandfather is seventy years old.", exampleTranslation: "Kakekku berumur tujuh puluh tahun." },
+    { word: "grandmother", translation: "nenek", phonetic: "/ˈɡrænmʌðər/", example: "My grandmother lives in the village.", exampleTranslation: "Nenekku tinggal di desa." },
+    { word: "uncle", translation: "paman", phonetic: "/ˈʌŋkəl/", example: "My uncle is a teacher.", exampleTranslation: "Pamanku seorang guru." },
+    { word: "aunt", translation: "bibi", phonetic: "/ɑːnt/", example: "My aunt has a small shop.", exampleTranslation: "Bibiku punya toko kecil." },
+    { word: "cousin", translation: "sepupu", phonetic: "/ˈkʌzən/", example: "Rina is my cousin.", exampleTranslation: "Rina adalah sepupuku." },
+    { word: "parents", translation: "orang tua", phonetic: "/ˈpeərənts/", example: "My parents are very kind.", exampleTranslation: "Orang tuaku sangat baik." },
+    { word: "children", translation: "anak-anak", phonetic: "/ˈtʃɪldrən/", example: "They have two children.", exampleTranslation: "Mereka punya dua anak." },
+    { word: "husband", translation: "suami", phonetic: "/ˈhʌzbənd/", example: "Her husband is a doctor.", exampleTranslation: "Suaminya seorang dokter." },
+    { word: "wife", translation: "istri", phonetic: "/waɪf/", example: "His wife is a nurse.", exampleTranslation: "Istrinya seorang perawat." },
+    { word: "friend", translation: "teman", phonetic: "/frend/", example: "Sari is my best friend.", exampleTranslation: "Sari adalah sahabatku." },
+    { word: "family", translation: "keluarga", phonetic: "/ˈfæməli/", example: "My family is big.", exampleTranslation: "Keluargaku besar." },
+  ],
+  examples: [
+    { en: "This is my father. His name is Budi.", id: "Ini ayahku. Namanya Budi." },
+    { en: "My mother is a teacher. She is very kind.", id: "Ibuku seorang guru. Dia sangat baik." },
+    { en: "I have one brother and two sisters.", id: "Aku punya satu saudara laki-laki dan dua saudara perempuan." },
+    { en: "These are my parents. They live in Denpasar.", id: "Ini orang tuaku. Mereka tinggal di Denpasar." },
+    { en: "My grandfather is old, but he is strong.", id: "Kakekku sudah tua, tapi dia kuat." },
+    { en: "Her best friend is Anna.", id: "Sahabatnya adalah Anna." },
+    { en: "How many children do you have?", id: "Berapa anak yang kamu punya?" },
+    { en: "My cousin is my best friend too.", id: "Sepupuku juga sahabatku." },
+    { en: "Our family is happy.", id: "Keluarga kami bahagia." },
+    { en: "Their house is near my house.", id: "Rumah mereka dekat dengan rumahku." },
+  ],
+  dialogueTitle: "Meeting a New Friend — Talking About Family",
+  dialogue: [
+    { speaker: "Lina", text: "Hi, Tom! This is my family photo.", translation: "Hai, Tom! Ini foto keluargaku." },
+    { speaker: "Tom", text: "Nice photo! Who is this man?", translation: "Foto yang bagus! Siapa laki-laki ini?" },
+    { speaker: "Lina", text: "This is my father. His name is Andi.", translation: "Ini ayahku. Namanya Andi." },
+    { speaker: "Tom", text: "And this girl? Is she your sister?", translation: "Dan anak perempuan ini? Apakah dia saudara perempuanmu?" },
+    { speaker: "Lina", text: "Yes, she is my younger sister. Her name is Sari.", translation: "Ya, dia adik perempuanku. Namanya Sari." },
+    { speaker: "Tom", text: "Do you have a brother too?", translation: "Apakah kamu juga punya saudara laki-laki?" },
+    { speaker: "Lina", text: "No, I don't. I have only one sister.", translation: "Tidak. Aku hanya punya satu saudara perempuan." },
+    { speaker: "Tom", text: "Your family is lovely. I like this photo!", translation: "Keluargamu menyenangkan. Aku suka foto ini!" },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "What is the English word for “saudara perempuan”?",
+      options: ["brother", "sister", "cousin", "aunt"],
+      answer: "sister",
+      explanation: "“Sister” berarti saudara perempuan; “brother” adalah saudara laki-laki.",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan kata yang tepat.",
+      question: "This is my mother. ___ name is Dewi.",
+      answer: "Her",
+      explanation: "Mother adalah perempuan, jadi kata ganti kepemilikannya “her”.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "is / my / This / father",
+      answer: "This is my father",
+      explanation: "Urutan yang benar: “This is my father.” (Ini ayahku.)",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "These is my grandparents.",
+      answer: "These are my grandparents.",
+      explanation: "“These” (jamak) memakai “are”, bukan “is”.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Aku punya dua saudara laki-laki dan satu saudara perempuan.",
+      answer: "I have two brothers and one sister.",
+      explanation: "“Punya” = “have”, “dua saudara laki-laki” = “two brothers”, “satu saudara perempuan” = “one sister”.",
+    },
+  ],
+  summary: [
+    "Keluarga inti: father, mother, brother, sister, son, daughter.",
+    "Keluarga besar: grandfather, grandmother, uncle, aunt, cousin.",
+    "Kata ganti kepemilikan my, his, her, our, their selalu diletakkan sebelum kata benda.",
+    "Gunakan older dan younger untuk membedakan kakak dan adik.",
+    "Pola memperkenalkan: “This is my …” (tunggal) dan “These are my …” (jamak).",
+  ],
+  keyVocabulary: ["father", "mother", "brother", "sister", "grandfather", "grandmother", "family"],
+  grammarPoints: [
+    "Possessive adjectives (my, his, her, our, their) tidak berubah bentuk untuk kata benda jamak.",
+    "This is + kata benda tunggal; These are + kata benda jamak.",
+  ],
+  writingTask:
+    "Tulis 6 kalimat dalam Bahasa Inggris tentang keluargamu: sebutkan ayah, ibu, saudara, dan satu anggota keluarga lain. Gunakan kata my dan his/her. Contoh: “My father is a driver. His name is Budi. My mother is a teacher. I have one sister. Her name is Sari. My family is happy.”",
+  readingPassage:
+    "Hello! My name is Dedi. I have a big family. My father is a farmer and my mother is a teacher. I have two brothers and one sister. My older brother is a student. My younger brother is ten years old. My sister is my best friend. We live in a small village. My grandparents live near our house. Every Sunday, we visit my grandmother. She cooks delicious food for us. I love my family very much.",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "What is Dedi's mother's job?",
+      options: ["She is a farmer.", "She is a teacher.", "She is a doctor.", "She is a student."],
+      answer: "She is a teacher.",
+      explanation: "Teks mengatakan: “my mother is a teacher.”",
+    },
+    {
+      type: "mcq",
+      question: "How many brothers does Dedi have?",
+      options: ["One", "Two", "Three", "Four"],
+      answer: "Two",
+      explanation: "Teks mengatakan: “I have two brothers and one sister.”",
+    },
+    {
+      type: "truefalse",
+      question: "Dedi's grandparents live far from his house.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Teks mengatakan: “My grandparents live near our house.”",
+    },
+  ],
+  listeningText:
+    "Hi, my name is Maya. I want to tell you about my family. My father is a police officer. My mother is a nurse. I have one brother. His name is Rudi. He is fifteen years old. My best friend is Lisa. She is my classmate too. We go to school together every day. My family is small, but we are very happy.",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What is Maya's father's job?",
+      options: ["Teacher", "Doctor", "Police officer", "Driver"],
+      answer: "Police officer",
+      explanation: "Audio mengatakan: “My father is a police officer.”",
+    },
+    {
+      type: "mcq",
+      question: "What is Rudi?",
+      options: ["Maya's cousin", "Maya's brother", "Maya's friend", "Maya's uncle"],
+      answer: "Maya's brother",
+      explanation: "Audio mengatakan: “I have one brother. His name is Rudi.”",
+    },
+    {
+      type: "truefalse",
+      question: "Lisa is Maya's classmate.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “She is my classmate too.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "What is the English word for “kakek”?",
+      options: ["uncle", "grandfather", "cousin", "father"],
+      answer: "grandfather",
+      explanation: "“Grandfather” berarti kakek; “uncle” adalah paman.",
+    },
+    {
+      type: "mcq",
+      question: "Choose the correct sentence.",
+      options: ["This is my mother. She is kind.", "This is my mother. He is kind.", "These is my mother.", "This are my mother."],
+      answer: "This is my mother. She is kind.",
+      explanation: "Mother adalah perempuan (she) dan “this” memakai “is”.",
+    },
+    {
+      type: "mcq",
+      question: "“My aunt” means …",
+      options: ["my grandmother", "my sister", "my father's or mother's sister", "my daughter"],
+      answer: "my father's or mother's sister",
+      explanation: "“Aunt” adalah saudara perempuan ayah atau ibu — bibi.",
+    },
+    {
+      type: "truefalse",
+      question: "“Parents” means father and mother.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "“Parents” adalah bentuk jamak yang berarti ayah dan ibu.",
+    },
+    {
+      type: "fill",
+      question: "Complete the sentence: These ___ my grandparents.",
+      answer: "are",
+      explanation: "“These” (jamak) memakai “are”.",
+    },
+    {
+      type: "mcq",
+      question: "Which word is the possessive word for “milik mereka”?",
+      options: ["my", "his", "our", "their"],
+      answer: "their",
+      explanation: "“Their” berarti milik mereka; “our” berarti milik kami.",
+    },
+    {
+      type: "mcq",
+      question: "My sister's son is my …",
+      options: ["nephew", "cousin", "uncle", "brother"],
+      answer: "nephew",
+      explanation: "Anak laki-laki dari saudara perempuanmu adalah nephew (keponakan laki-laki).",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: have / I / sister / one",
+      answer: "I have one sister",
+      explanation: "Urutan yang benar: “I have one sister.”",
+    },
+    {
+      type: "mcq",
+      question: "What is a “best friend”?",
+      options: ["A teacher", "A favourite friend", "A cousin", "A neighbour"],
+      answer: "A favourite friend",
+      explanation: "“Best friend” berarti sahabat — teman yang paling dekat.",
+    },
+    {
+      type: "truefalse",
+      question: "“Older brother” means a brother who is younger than you.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "“Older brother” adalah kakak laki-laki; adik laki-laki adalah “younger brother”.",
+    },
+  ],
+};

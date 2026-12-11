@@ -1,0 +1,313 @@
+import type { Chapter } from "../../lib/types";
+
+/** A1-20 · A1 Review: Real-Life Conversations — review seluruh materi A1. */
+export const chapter: Chapter = {
+  id: "a1-20",
+  level: "A1",
+  number: 20,
+  title: "A1 Review: Real-Life Conversations",
+  titleId: "Review A1: Percakapan Kehidupan Nyata",
+  objectives: [
+    "Mengulang dan memakai seluruh materi A1 dalam percakapan nyata sehari-hari.",
+    "Memperkenalkan diri lengkap: nama, asal, pekerjaan, keluarga, dan hobi.",
+    "Bertanya dan menjawab dengan To Be, Simple Present, dan Wh-questions.",
+    "Menangani situasi nyata: berbelanja, bertanya arah, membicarakan cuaca dan kesehatan.",
+  ],
+  competencies: [
+    "Mampu bercakap dalam Bahasa Inggris sederhana tentang kehidupan sehari-hari.",
+    "Mampu menggabungkan kosakata dan tata bahasa dari semua bab A1.",
+    "Mampu memahami dan menjawab pertanyaan umum dalam percakapan nyata.",
+  ],
+  estimatedMinutes: 45,
+  introductionId:
+    "Selamat! Kamu sudah menyelesaikan seluruh level A1. Dalam bab terakhir ini, semua yang kamu pelajari — alfabet, sapaan, angka, To Be, keluarga, aktivitas harian, Simple Present, pertanyaan, deskripsi orang, makanan, rumah, sekolah, pekerjaan, belanja, cuaca, hobi, perjalanan, dan kesehatan — dipakai bersama dalam percakapan kehidupan nyata. Bab ini adalah latihan besar sebelum kamu naik ke level A2.",
+  introductionEn:
+    "Congratulations! You have finished the whole A1 level. In this final lesson, everything you have learned — the alphabet, greetings, numbers, To Be, family, daily activities, Simple Present, questions, describing people, food, home, school, jobs, shopping, weather, hobbies, travelling, and health — comes together in real-life conversations. This lesson is your big practice before you move up to level A2.",
+  whenToUse:
+    "Kamu memakai semua materi A1 ini setiap kali bercakap dalam Bahasa Inggris: saat berkenalan dengan orang baru, berbelanja, bepergian, bertanya arah, atau mengobrol tentang cuaca, hobi, dan keluarga. Bab ini melatihmu menggabungkan semuanya dengan lancar.",
+  theory: [
+    {
+      heading: "Review 1: To Be and Introducing Yourself",
+      content:
+        "To Be (am / is / are) dipakai untuk memperkenalkan diri dan mendeskripsikan orang atau benda. “I am Diyan. I am from Bali. I am a technician.” Bentuk negatif: “I am not a teacher.” Pertanyaan: “Are you from Indonesia?” — “Yes, I am.” Ingat: I + am, he/she/it + is, you/we/they + are.",
+      formula: "I + am · he/she/it + is · you/we/they + are. Negative: am/is/are + not.",
+      bullets: [
+        "I am Diyan. I am 25 years old. — Aku Diyan. Umurku 25 tahun.",
+        "She is a teacher. She is from Jakarta. — Dia guru. Dia dari Jakarta.",
+        "Are you a student? — Yes, I am. / No, I am not.",
+        "My house is big. My family is happy. — Rumahku besar. Keluargaku bahagia.",
+      ],
+    },
+    {
+      heading: "Review 2: Simple Present and Daily Life",
+      content:
+        "Simple Present dipakai untuk kebiasaan, rutinitas, dan fakta. Bentuk dasar untuk I/you/we/they: “I work every day.” Tambahkan -s/-es untuk he/she/it: “She works every day.” Negatif: don't/doesn't + kata kerja dasar. Pertanyaan: Do/Does + subjek + kata kerja. Kata keterangan waktu: every day, on Monday, at the weekend, in the morning.",
+      formula: "I/you/we/they + verb · he/she/it + verb-s. Do/Does + subject + verb?",
+      bullets: [
+        "I get up at six o'clock. — Aku bangun jam enam.",
+        "He goes to school by bus. — Dia pergi ke sekolah naik bus.",
+        "She doesn't like cooking. — Dia tidak suka memasak.",
+        "Do you speak English? — Yes, I do. / No, I don't.",
+        "What time does she start work? — She starts at eight.",
+      ],
+    },
+    {
+      heading: "Review 3: Asking Questions and Describing",
+      content:
+        "Wh-questions memakai kata tanya: What (apa), Where (di mana), When (kapan), Who (siapa), Why (mengapa), How (bagaimana), How much / How many (berapa). Untuk mendeskripsikan orang, gunakan have/has + kata sifat: “She has long hair.” “He is tall and friendly.” Untuk benda dan tempat: “The room is big. There is a table in the kitchen.”",
+      bullets: [
+        "What is your job? — I am a driver.",
+        "Where do you live? — I live in Denpasar.",
+        "How much is this shirt? — It is 100,000 rupiah.",
+        "She has brown eyes and long black hair. — Dia bermata cokelat dan berambut hitam panjang.",
+        "There are three bedrooms in my house. — Ada tiga kamar tidur di rumahku.",
+      ],
+    },
+    {
+      heading: "Review 4: Real-Life Situations",
+      content:
+        "Dalam kehidupan nyata, kamu menggabungkan banyak topik sekaligus: cuaca (“It is sunny today.”), belanja (“How much is it? I'd like this one, please.”), arah (“Go straight, then turn left.”), hobi (“I like swimming.”), kesehatan (“I have a headache. You should rest.”), dan rencana (“I am going to visit Bali.”). Kunci kelancaran adalah latihan: ucapkan kalimat lengkap, jangan hanya kata demi kata.",
+      bullets: [
+        "Shopping: “How much is this?” — “It is 50,000 rupiah.”",
+        "Directions: “Excuse me, where is the station?” — “Go straight.”",
+        "Weather: “What is the weather like?” — “It is rainy.”",
+        "Health: “How are you feeling?” — “I have a cold.”",
+        "Plans: “I am going to travel by train.” — “Have a nice trip!”",
+      ],
+    },
+  ],
+  commonMistakes: [
+    {
+      wrong: "She don't like coffee.",
+      correct: "She doesn't like coffee.",
+      note: "He/she/it memakai doesn't, bukan don't. Ini kesalahan paling umum di A1.",
+    },
+    {
+      wrong: "I am go to school by bus.",
+      correct: "I go to school by bus.",
+      note: "Simple Present tidak memakai am/is/are sebelum kata kerja biasa. “I am going” hanya untuk rencana atau kegiatan yang sedang berlangsung.",
+    },
+    {
+      wrong: "What is your age? (untuk menanyakan umur — tidak salah, tapi kurang natural)",
+      correct: "How old are you?",
+      note: "Untuk umur, penutur asli memakai “How old are you?”",
+    },
+    {
+      wrong: "I have 25 years old.",
+      correct: "I am 25 years old.",
+      note: "Umur memakai To Be (am/is/are), bukan have. “I am 25 years old.”",
+    },
+  ],
+  vocabulary: [
+    { word: "introduce", translation: "memperkenalkan", phonetic: "/ˌɪntrəˈdjuːs/", example: "Let me introduce myself. My name is Diyan.", exampleTranslation: "Izinkan aku memperkenalkan diri. Namaku Diyan." },
+    { word: "conversation", translation: "percakapan", phonetic: "/ˌkɒnvəˈseɪʃən/", example: "We have a short conversation every morning.", exampleTranslation: "Kami bercakap singkat setiap pagi." },
+    { word: "everyday", translation: "sehari-hari", phonetic: "/ˈevrideɪ/", example: "English is useful in everyday life.", exampleTranslation: "Bahasa Inggris berguna dalam kehidupan sehari-hari." },
+    { word: "question", translation: "pertanyaan", phonetic: "/ˈkwestʃən/", example: "Can I ask you a question?", exampleTranslation: "Bolehkah aku bertanya?" },
+    { word: "answer", translation: "jawaban / menjawab", phonetic: "/ˈɑːnsər/", example: "Please answer my question.", exampleTranslation: "Tolong jawab pertanyaanku." },
+    { word: "family", translation: "keluarga", phonetic: "/ˈfæməli/", example: "My family is big. I have two brothers.", exampleTranslation: "Keluargaku besar. Aku punya dua saudara laki-laki." },
+    { word: "describe", translation: "mendeskripsikan", phonetic: "/dɪˈskraɪb/", example: "Can you describe your friend?", exampleTranslation: "Bisakah kamu mendeskripsikan temanmu?" },
+    { word: "favourite", translation: "favorit", phonetic: "/ˈfeɪvərɪt/", example: "What is your favourite food?", exampleTranslation: "Apa makanan favoritmu?" },
+    { word: "usually", translation: "biasanya", phonetic: "/ˈjuːʒuəli/", example: "I usually get up at six o'clock.", exampleTranslation: "Aku biasanya bangun jam enam." },
+    { word: "sometimes", translation: "kadang-kadang", phonetic: "/ˈsʌmtaɪmz/", example: "Sometimes I go swimming on Sunday.", exampleTranslation: "Kadang-kadang aku berenang hari Minggu." },
+    { word: "because", translation: "karena", phonetic: "/bɪˈkɒz/", example: "I like Bali because it is beautiful.", exampleTranslation: "Aku suka Bali karena indah." },
+    { word: "cheap", translation: "murah", phonetic: "/tʃiːp/", example: "This shirt is cheap and nice.", exampleTranslation: "Baju ini murah dan bagus." },
+    { word: "expensive", translation: "mahal", phonetic: "/ɪkˈspensɪv/", example: "That bag is too expensive for me.", exampleTranslation: "Tas itu terlalu mahal bagiku." },
+    { word: "healthy", translation: "sehat", phonetic: "/ˈhelθi/", example: "Vegetables are healthy.", exampleTranslation: "Sayuran itu sehat." },
+    { word: "together", translation: "bersama-sama", phonetic: "/təˈɡeðər/", example: "We study English together.", exampleTranslation: "Kami belajar Bahasa Inggris bersama-sama." },
+  ],
+  examples: [
+    { en: "Hello! My name is Diyan. I am from Bali, Indonesia.", id: "Halo! Namaku Diyan. Aku dari Bali, Indonesia." },
+    { en: "I am 25 years old. I work as a computer technician.", id: "Umurku 25 tahun. Aku bekerja sebagai teknisi komputer." },
+    { en: "I have a small family: my father, my mother, and one sister.", id: "Aku punya keluarga kecil: ayah, ibu, dan satu saudara perempuan." },
+    { en: "I get up at six o'clock every day and go to work by motorbike.", id: "Aku bangun jam enam setiap hari dan pergi kerja naik motor." },
+    { en: "My favourite food is nasi goreng. I like cooking at the weekend.", id: "Makanan favoritku adalah nasi goreng. Aku suka memasak di akhir pekan." },
+    { en: "What is the weather like today? It is sunny and warm.", id: "Bagaimana cuaca hari ini? Cerah dan hangat." },
+    { en: "Excuse me, how much is this shirt? It is 120,000 rupiah.", id: "Permisi, berapa harga baju ini? Harganya 120.000 rupiah." },
+    { en: "I am going to visit my grandmother next week. She lives in Surabaya.", id: "Aku akan mengunjungi nenekku minggu depan. Dia tinggal di Surabaya." },
+    { en: "I have a headache today. I should rest and drink a lot of water.", id: "Hari ini aku sakit kepala. Aku harus istirahat dan minum banyak air." },
+    { en: "Thank you for the conversation. See you tomorrow!", id: "Terima kasih atas percakapannya. Sampai jumpa besok!" },
+  ],
+  dialogueTitle: "Meeting a New Friend — A Real-Life Conversation",
+  dialogue: [
+    { speaker: "Emma", text: "Hello! My name is Emma. What is your name?", translation: "Halo! Namaku Emma. Siapa namamu?" },
+    { speaker: "Diyan", text: "Hello, Emma! I am Diyan. Nice to meet you. Where are you from?", translation: "Halo, Emma! Aku Diyan. Senang bertemu denganmu. Kamu dari mana?" },
+    { speaker: "Emma", text: "I am from Australia. I am a teacher. What do you do?", translation: "Aku dari Australia. Aku seorang guru. Apa pekerjaanmu?" },
+    { speaker: "Diyan", text: "I am a computer technician. I work in Denpasar. How long are you in Bali?", translation: "Aku teknisi komputer. Aku bekerja di Denpasar. Berapa lama kamu di Bali?" },
+    { speaker: "Emma", text: "I am here for two weeks. I like Bali because the weather is warm and the people are friendly.", translation: "Aku di sini selama dua minggu. Aku suka Bali karena cuacanya hangat dan orang-orangnya ramah." },
+    { speaker: "Diyan", text: "What do you like doing in your free time?", translation: "Apa yang kamu suka lakukan di waktu luangmu?" },
+    { speaker: "Emma", text: "I like swimming and reading. And you? What is your hobby?", translation: "Aku suka berenang dan membaca. Dan kamu? Apa hobimu?" },
+    { speaker: "Diyan", text: "My hobby is cooking. Let's have lunch together tomorrow!", translation: "Hobiku memasak. Ayo makan siang bersama besok!" },
+  ],
+  practice: [
+    {
+      type: "mcq",
+      instruction: "Pilih jawaban yang benar.",
+      question: "______ old are you? — I am 25 years old.",
+      options: ["What", "How", "When", "Where"],
+      answer: "How",
+      explanation: "Menanyakan umur: “How old are you?”",
+    },
+    {
+      type: "fill",
+      instruction: "Lengkapi kalimat dengan bentuk To Be yang benar.",
+      question: "She ______ a teacher. She works at a school.",
+      answer: "is",
+      explanation: "She (orang ketiga tunggal) memakai is: She is a teacher.",
+    },
+    {
+      type: "arrange",
+      instruction: "Susun kata-kata ini menjadi kalimat yang benar.",
+      question: "like / do / you / cooking",
+      answer: "Do you like cooking",
+      explanation: "Urutan yang benar: Do you like cooking? (Apakah kamu suka memasak?)",
+    },
+    {
+      type: "error",
+      instruction: "Perbaiki kesalahan pada kalimat ini.",
+      question: "I have 25 years old.",
+      answer: "I am 25 years old.",
+      explanation: "Umur memakai To Be: I am 25 years old, bukan have.",
+    },
+    {
+      type: "translate",
+      instruction: "Terjemahkan kalimat ini ke Bahasa Inggris.",
+      question: "Aku pergi ke sekolah naik bus setiap hari.",
+      answer: "I go to school by bus every day.",
+      explanation: "“Pergi ke sekolah” = “go to school”, “naik bus” = “by bus”, “setiap hari” = “every day”.",
+    },
+  ],
+  summary: [
+    "To Be (am / is / are) untuk identitas dan deskripsi: I am a student. She is from Jakarta.",
+    "Simple Present untuk rutinitas: I work every day. He doesn't like coffee. Do you speak English?",
+    "Wh-questions: What, Where, When, Who, Why, How, How much / How many.",
+    "Situasi nyata: belanja (How much is it?), arah (Go straight), cuaca (It is sunny), kesehatan (I have a cold), rencana (I am going to visit Bali).",
+    "Kamu kini bisa memperkenalkan diri, bertanya, menjawab, dan bercakap tentang kehidupan sehari-hari dalam Bahasa Inggris.",
+  ],
+  keyVocabulary: ["introduce", "conversation", "everyday", "question", "favourite", "usually", "because"],
+  grammarPoints: [
+    "To Be + Simple Present: I am a teacher. I teach English every day.",
+    "Questions: Do/Does + subject + verb? dan Wh- + do/does + subject + verb? — What do you do? Where does she live?",
+  ],
+  writingTask:
+    "Tulis sebuah paragraf (8–10 kalimat) tentang dirimu dalam Bahasa Inggris: nama, umur, asal, pekerjaan, keluarga, rutinitas harian, makanan favorit, hobi, dan satu rencana minggu depan. Pakai To Be, Simple Present, like + verb-ing, dan going to. Contoh awal: “My name is … I am … years old. I live in …”",
+  readingPassage:
+    "Hello! My name is Made. I am 22 years old. I live in Denpasar with my family: my father, my mother, and my little brother. My father is a driver and my mother is a cook. I am a student at a university. I study English every day. I get up at six o'clock in the morning. I go to university by bus. My classes start at eight o'clock. In the afternoon, I study at home and help my mother in the kitchen. My favourite food is chicken satay. In my free time, I like playing football and listening to music. At the weekend, I play football with my friends. Next month, I am going to visit my grandmother in Singaraja. I am happy because my English is better now. I can introduce myself, ask questions, and talk about my daily life in English!",
+  readingQuestions: [
+    {
+      type: "mcq",
+      question: "What does Made's mother do?",
+      options: ["She is a teacher.", "She is a cook.", "She is a driver.", "She is a student."],
+      answer: "She is a cook.",
+      explanation: "Teks mengatakan: “My mother is a cook.”",
+    },
+    {
+      type: "mcq",
+      question: "How does Made go to university?",
+      options: ["By motorbike", "By car", "By bus", "On foot"],
+      answer: "By bus",
+      explanation: "Teks mengatakan: “I go to university by bus.”",
+    },
+    {
+      type: "truefalse",
+      question: "Made is going to visit his grandmother next month.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Teks mengatakan: “Next month, I am going to visit my grandmother in Singaraja.”",
+    },
+  ],
+  listeningText:
+    "Hi, everyone! My name is Sarah. I am from England. I am 30 years old and I am a nurse. I live in London with my husband. We have one daughter. She is five years old. I get up at six o'clock every morning. I go to work by train. I work at a big hospital. I like my job because I help sick people. In my free time, I like reading and cooking. My favourite food is pasta. At the weekend, we go to the park together. The weather in London is often cloudy and rainy, but I like my city. Thank you for listening!",
+  listeningQuestions: [
+    {
+      type: "mcq",
+      question: "What is Sarah's job?",
+      options: ["She is a teacher.", "She is a nurse.", "She is a doctor.", "She is a cook."],
+      answer: "She is a nurse.",
+      explanation: "Audio mengatakan: “I am a nurse.”",
+    },
+    {
+      type: "mcq",
+      question: "How does Sarah go to work?",
+      options: ["By bus", "By car", "By train", "On foot"],
+      answer: "By train",
+      explanation: "Audio mengatakan: “I go to work by train.”",
+    },
+    {
+      type: "truefalse",
+      question: "Sarah's favourite food is pasta.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Audio mengatakan: “My favourite food is pasta.”",
+    },
+  ],
+  quiz: [
+    {
+      type: "mcq",
+      question: "______ is your name? — My name is Diyan.",
+      options: ["How", "What", "Where", "When"],
+      answer: "What",
+      explanation: "Menanyakan nama: “What is your name?”",
+    },
+    {
+      type: "mcq",
+      question: "She ______ from Jakarta. She lives in Surabaya now.",
+      options: ["am", "is", "are", "be"],
+      answer: "is",
+      explanation: "She memakai is: She is from Jakarta.",
+    },
+    {
+      type: "mcq",
+      question: "He ______ to work by motorbike every day.",
+      options: ["go", "goes", "going", "is go"],
+      answer: "goes",
+      explanation: "He (orang ketiga tunggal) + goes: He goes to work.",
+    },
+    {
+      type: "truefalse",
+      question: "“She don't like tea.” is correct.",
+      options: ["True", "False"],
+      answer: "False",
+      explanation: "Yang benar: “She doesn't like tea.”",
+    },
+    {
+      type: "fill",
+      question: "Complete the question: ______ do you live? — I live in Bali.",
+      answer: "Where",
+      explanation: "Menanyakan tempat tinggal: “Where do you live?”",
+    },
+    {
+      type: "mcq",
+      question: "How much ______ this book?",
+      options: ["is", "are", "does", "do"],
+      answer: "is",
+      explanation: "Menanyakan harga benda tunggal: “How much is this book?”",
+    },
+    {
+      type: "mcq",
+      question: "It is rainy today. What should you take?",
+      options: ["Sunglasses", "An umbrella", "Shorts", "A T-shirt"],
+      answer: "An umbrella",
+      explanation: "Saat hujan, bawalah payung (umbrella).",
+    },
+    {
+      type: "arrange",
+      question: "Arrange the words: like / I / swimming",
+      answer: "I like swimming",
+      explanation: "Urutan yang benar: I like swimming. (Aku suka berenang.)",
+    },
+    {
+      type: "mcq",
+      question: "I am going to ______ my family next week.",
+      options: ["visiting", "visit", "visits", "visited"],
+      answer: "visit",
+      explanation: "Setelah “going to”, kata kerja bentuk dasar: visit.",
+    },
+    {
+      type: "truefalse",
+      question: "“I have a headache. You should rest.” is good advice.",
+      options: ["True", "False"],
+      answer: "True",
+      explanation: "Saat sakit kepala, istirahat adalah saran yang tepat: You should rest.",
+    },
+  ],
+};
