@@ -38,6 +38,13 @@ export default function AdminPage() {
   const [students, setStudents] = useState<DemoStudent[]>(DEMO_STUDENTS);
   const [studentsSource, setStudentsSource] = useState<"demo" | "supabase">("demo");
 
+  // Reset kata sandi member
+  const [resetTarget, setResetTarget] = useState<DemoStudent | null>(null);
+  const [resetPassword, setResetPassword] = useState("");
+  const [resetBusy, setResetBusy] = useState(false);
+  const [resetError, setResetError] = useState("");
+  const [resetDone, setResetDone] = useState(false);
+
   // Pengaturan
   const [passingGrade, setPassingGrade] = useState(80);
   const [lockingEnabled, setLockingEnabled] = useState(true);
@@ -89,6 +96,54 @@ export default function AdminPage() {
       }
     }
   }, []);
+
+  function generateTempPassword(): string {
+    const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789";
+    const bytes = new Uint8Array(10);
+    window.crypto.getRandomValues(bytes);
+    return Array.from(bytes, (b) => chars[b % chars.length]).join("");
+  }
+
+  function openReset(student: DemoStudent) {
+    setResetTarget(student);
+    setResetPassword(generateTempPassword());
+    setResetError("");
+    setResetDone(false);
+  }
+
+  async function handleResetPassword() {
+    if (!resetTarget) return;
+    if (resetPassword.length < 6) {
+      setResetError("Kata sandi minimal 6 karakter.");
+      return;
+    }
+    setResetBusy(true);
+    setResetError("");
+    try {
+      const supabase = getSupabase();
+      const { data } = supabase ? await supabase.auth.getSession() : { data: { session: null } };
+      const token = data.session?.access_token;
+      if (!token) {
+        setResetError("Sesi login tidak ditemukan. Masuk ulang sebagai admin.");
+        setResetBusy(false);
+        return;
+      }
+      const res = await fetch("/api/admin/reset-password", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ userId: resetTarget.id, newPassword: resetPassword }),
+      });
+      const json = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
+      if (!res.ok || !json?.ok) {
+        setResetError(json?.error || "Gagal mereset kata sandi. Coba lagi.");
+      } else {
+        setResetDone(true);
+      }
+    } catch {
+      setResetError("Gagal menghubungi server. Periksa koneksi lalu coba lagi.");
+    }
+    setResetBusy(false);
+  }
 
   function applyOverridesLocal(): ChapterMeta[] {
     const ov = loadChapterOverrides();
@@ -468,7 +523,8 @@ export default function AdminPage() {
                     <th className="py-2 pr-3">Bab Selesai</th>
                     <th className="py-2 pr-3">Kuis</th>
                     <th className="py-2 pr-3">Rata-rata</th>
-                    <th className="py-2">Terakhir Aktif</th>
+                    <th className="py-2 pr-3">Terakhir Aktif</th>
+                    {studentsSource === "supabase" && <th className="py-2">Aksi</th>}
                   </tr>
                 </thead>
                 <tbody>
@@ -482,7 +538,18 @@ export default function AdminPage() {
                       <td className="py-2.5 pr-3">
                         <Badge color={s.averageScore >= 80 ? "#059669" : "#d97706"}>{s.averageScore}%</Badge>
                       </td>
-                      <td className="py-2.5 text-slate-500">{s.lastActive}</td>
+                      <td className="py-2.5 pr-3 text-slate-500">{s.lastActive}</td>
+                      {studentsSource === "supabase" && (
+                        <td className="py-2.5">
+                          <button
+                            type="button"
+                            onClick={() => openReset(s)}
+                            className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-700 transition hover:bg-amber-100"
+                          >
+                            Reset Password
+                          </button>
+                        </td>
+                      )}
                     </tr>
                   ))}
                 </tbody>
@@ -490,6 +557,88 @@ export default function AdminPage() {
             </div>
           </CardBody>
         </Card>
+      )}
+
+      {resetTarget && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 px-4" role="dialog" aria-modal="true">
+          <div className="w-full max-w-md rounded-2xl bg-white p-6 shadow-card">
+            <h3 className="text-lg font-extrabold text-navy-700">Reset Kata Sandi Member</h3>
+            <p className="mt-1 text-sm text-slate-500">
+              {resetTarget.name} · {resetTarget.email}
+            </p>
+            {!resetDone ? (
+              <>
+                <label htmlFor="reset-password" className="mb-1 mt-4 block text-sm font-semibold text-slate-700">
+                  Kata sandi sementara baru
+                </label>
+                <div className="flex gap-2">
+                  <input
+                    id="reset-password"
+                    type="text"
+                    value={resetPassword}
+                    onChange={(e) => setResetPassword(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 px-4 py-3 font-mono text-sm outline-none focus:border-brand"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setResetPassword(generateTempPassword())}
+                    className="shrink-0 rounded-xl border border-slate-300 px-3 py-2 text-sm font-bold text-slate-600 transition hover:bg-slate-100"
+                  >
+                    Acak
+                  </button>
+                </div>
+                <p className="mt-2 text-xs leading-relaxed text-slate-400">
+                  Setelah disimpan, sampaikan kata sandi ini ke member (mis. lewat WhatsApp) dan minta dia
+                  menggantinya di menu Profil setelah masuk.
+                </p>
+                {resetError && <p className="mt-3 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{resetError}</p>}
+                <div className="mt-5 flex gap-2">
+                  <button
+                    type="button"
+                    disabled={resetBusy}
+                    onClick={() => void handleResetPassword()}
+                    className="flex-1 rounded-xl bg-navy-700 py-3 text-sm font-bold text-white transition hover:bg-navy-600 disabled:opacity-50"
+                  >
+                    {resetBusy ? "Menyimpan…" : "Simpan Kata Sandi Baru"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setResetTarget(null)}
+                    className="rounded-xl border border-slate-300 px-4 py-3 text-sm font-bold text-slate-600 transition hover:bg-slate-100"
+                  >
+                    Batal
+                  </button>
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="mt-4 rounded-xl bg-emerald-50 px-4 py-4 text-sm leading-relaxed text-emerald-800">
+                  <p>
+                    Kata sandi <strong>{resetTarget.name}</strong> sudah diganti menjadi:
+                  </p>
+                  <p className="mt-2 break-all font-mono text-base font-bold">{resetPassword}</p>
+                  <p className="mt-2">Sampaikan ke member dan minta dia menggantinya di menu Profil setelah masuk.</p>
+                </div>
+                <div className="mt-5 flex gap-2">
+                  <button
+                    type="button"
+                    onClick={() => void navigator.clipboard?.writeText(resetPassword)}
+                    className="flex-1 rounded-xl border border-slate-300 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-100"
+                  >
+                    Salin Kata Sandi
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setResetTarget(null)}
+                    className="flex-1 rounded-xl bg-navy-700 py-3 text-sm font-bold text-white transition hover:bg-navy-600"
+                  >
+                    Selesai
+                  </button>
+                </div>
+              </>
+            )}
+          </div>
+        </div>
       )}
 
       {tab === "settings" && (

@@ -9,7 +9,7 @@ import { Card, CardBody, CardHeader, SectionTitle } from "../../components/ui";
 import { formatDateId } from "../../lib/utils";
 
 export default function ProfilePage() {
-  const { user, loading, updateProfile, logout } = useAuth();
+  const { user, loading, updateProfile, changePassword, logout } = useAuth();
   const { state, resetAll } = useProgress();
   const router = useRouter();
   const [name, setName] = useState("");
@@ -17,6 +17,12 @@ export default function ProfilePage() {
   const [level, setLevel] = useState("A1");
   const [saved, setSaved] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
+  const [pwError, setPwError] = useState("");
+  const [pwSaved, setPwSaved] = useState(false);
+  const [pwBusy, setPwBusy] = useState(false);
 
   useEffect(() => {
     if (!loading && !user) router.push("/auth/login");
@@ -35,6 +41,31 @@ export default function ProfilePage() {
     await updateProfile({ name: name.trim() || user.name, dailyTargetMinutes: Math.max(5, Math.min(180, target)), level });
     setSaved(true);
     setTimeout(() => setSaved(false), 2500);
+  }
+
+  async function handleChangePassword() {
+    setPwError("");
+    setPwSaved(false);
+    if (newPassword.length < 6) {
+      setPwError("Kata sandi baru minimal 6 karakter.");
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setPwError("Konfirmasi kata sandi baru tidak sama.");
+      return;
+    }
+    setPwBusy(true);
+    const res = await changePassword(currentPassword, newPassword);
+    setPwBusy(false);
+    if (res.ok) {
+      setCurrentPassword("");
+      setNewPassword("");
+      setConfirmPassword("");
+      setPwSaved(true);
+      setTimeout(() => setPwSaved(false), 4000);
+    } else {
+      setPwError(res.error || "Gagal mengganti kata sandi. Coba lagi.");
+    }
   }
 
   return (
@@ -119,6 +150,55 @@ export default function ProfilePage() {
             <p className="text-2xl font-extrabold text-navy-700">{state.studyLog.reduce((n, e) => n + e.minutes, 0)} mnt</p>
             <p className="text-slate-500">Total belajar</p>
           </div>
+        </CardBody>
+      </Card>
+
+      <Card className="mt-6">
+        <CardHeader title="Ganti Kata Sandi" />
+        <CardBody className="space-y-4">
+          <div>
+            <label htmlFor="current-password" className="mb-1 block text-sm font-semibold text-slate-700">Kata sandi lama</label>
+            <input
+              id="current-password"
+              type="password"
+              value={currentPassword}
+              onChange={(e) => setCurrentPassword(e.target.value)}
+              placeholder="Kata sandi yang sekarang"
+              className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-brand"
+            />
+          </div>
+          <div>
+            <label htmlFor="new-password" className="mb-1 block text-sm font-semibold text-slate-700">Kata sandi baru</label>
+            <input
+              id="new-password"
+              type="password"
+              value={newPassword}
+              onChange={(e) => setNewPassword(e.target.value)}
+              placeholder="Minimal 6 karakter"
+              className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-brand"
+            />
+          </div>
+          <div>
+            <label htmlFor="confirm-password" className="mb-1 block text-sm font-semibold text-slate-700">Ulangi kata sandi baru</label>
+            <input
+              id="confirm-password"
+              type="password"
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              placeholder="Ketik ulang kata sandi baru"
+              className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-brand"
+            />
+          </div>
+          {pwError && <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{pwError}</p>}
+          {pwSaved && <p className="text-sm font-semibold text-emerald-600">Kata sandi berhasil diganti.</p>}
+          <button
+            type="button"
+            disabled={pwBusy || !currentPassword || !newPassword || !confirmPassword}
+            onClick={() => void handleChangePassword()}
+            className="rounded-xl bg-navy-700 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-navy-600 disabled:opacity-50"
+          >
+            {pwBusy ? "Menyimpan…" : "Ganti Kata Sandi"}
+          </button>
         </CardBody>
       </Card>
 

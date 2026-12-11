@@ -73,6 +73,8 @@ interface AuthContextValue {
   requestPasswordReset: (email: string) => Promise<{ ok: boolean; error?: string }>;
   /** Atur kata sandi baru untuk sesi pemulihan (dari tautan email). */
   updatePassword: (password: string) => Promise<{ ok: boolean; error?: string }>;
+  /** Ganti kata sandi dari halaman profil (verifikasi kata sandi lama dulu). */
+  changePassword: (currentPassword: string, newPassword: string) => Promise<{ ok: boolean; error?: string }>;
   logout: () => Promise<void>;
   updateProfile: (patch: Partial<UserProfile>) => Promise<void>;
 }
@@ -173,7 +175,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const supabase = getSupabase();
       if (!supabase) return { ok: false, error: "Supabase belum dikonfigurasi." };
       const { data, error } = await supabase.auth.signInWithPassword({ email: cleanEmail, password });
-      if (error) return { ok: false, error: "Email atau kata sandi salah." };
+      if (error) {
+        if (/email not confirmed/i.test(error.message)) {
+          return { ok: false, error: "Email belum dikonfirmasi. Buka inbox email kamu dan klik tautan konfirmasi dari Supabase, lalu masuk lagi." };
+        }
+        if (/rate limit/i.test(error.message)) {
+          return { ok: false, error: "Terlalu banyak percobaan masuk. Tunggu beberapa menit, lalu coba lagi." };
+        }
+        return { ok: false, error: "Email atau kata sandi salah." };
+      }
       const u = data.user;
       if (u) setUser(await fetchSupabaseProfile(u.id, u.email || cleanEmail, u.user_metadata?.name as string | undefined));
       return { ok: true };
@@ -272,6 +282,28 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return { ok: false, error: "Atur kata sandi baru hanya tersedia di mode Supabase." };
   }
 
+  async function changePassword(currentPassword: string, newPassword: string): Promise<{ ok: boolean; error?: string }> {
+    if (!user) return { ok: false, error: "Kamu belum masuk." };
+    if (newPassword.length < 6) return { ok: false, error: "Kata sandi baru minimal 6 karakter." };
+    if (newPassword === currentPassword) return { ok: false, error: "Kata sandi baru harus berbeda dari kata sandi lama." };
+    if (isSupabaseConfigured) {
+      const supabase = getSupabase();
+      if (!supabase) return { ok: false, error: "Supabase belum dikonfigurasi." };
+      // Verifikasi kata sandi lama dulu.
+      const { error: verifyError } = await supabase.auth.signInWithPassword({ email: user.email, password: currentPassword });
+      if (verifyError) return { ok: false, error: "Kata sandi lama salah." };
+      const { error } = await supabase.auth.updateUser({ password: newPassword });
+      if (error) return { ok: false, error: `Gagal mengganti kata sandi: ${error.message}` };
+      return { ok: true };
+    }
+    // Mode demo: perbarui kata sandi akun demo di localStorage.
+    const users = loadDemoUsers();
+    const me = users.find((u) => u.id === user.id);
+    if (!me || me.password !== currentPassword) return { ok: false, error: "Kata sandi lama salah." };
+    saveDemoUsers(users.map((u) => (u.id === user.id ? { ...u, password: newPassword } : u)));
+    return { ok: true };
+  }
+
   async function logout(): Promise<void> {
     if (isSupabaseConfigured) {
       const supabase = getSupabase();
@@ -306,7 +338,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }
 
   return (
-    <AuthContext.Provider value={{ user, loading, isDemo, login, register, requestPasswordReset, updatePassword, logout, updateProfile }}>
+    <AuthContext.Provider value={{ user, loading, isDemo, login, register, requestPasswordReset, updatePassword, changePassword, logout, updateProfile }}>
       {children}
     </AuthContext.Provider>
   );
