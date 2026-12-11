@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { GraduationCap, Menu, X, LogOut, LayoutDashboard, BookOpen, ShieldCheck, User } from "lucide-react";
 import { useAuth } from "../lib/auth";
 import { isSupabaseConfigured } from "../lib/supabase";
@@ -23,6 +23,11 @@ export function Navbar() {
   const { user, logout } = useAuth();
   const [open, setOpen] = useState(false);
 
+  // Tutup menu mobile setiap pindah halaman.
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
@@ -32,7 +37,7 @@ export function Navbar() {
           </span>
           <span className="leading-tight">
             <span className="block text-base font-extrabold text-navy-700">English Mastery</span>
-            <span className="block text-[11px] font-semibold tracking-wide text-slate-400">LEARN ENGLISH A1 TO C2</span>
+            <span className="hidden text-[11px] font-semibold tracking-wide text-slate-400 sm:block">LEARN ENGLISH A1 TO C2</span>
           </span>
         </Link>
 
@@ -92,7 +97,7 @@ export function Navbar() {
             <>
               <Link
                 href="/auth/login"
-                className="rounded-xl px-3.5 py-2 text-sm font-bold text-navy-700 transition hover:bg-slate-100"
+                className="hidden rounded-xl px-3.5 py-2 text-sm font-bold text-navy-700 transition hover:bg-slate-100 sm:block"
               >
                 Masuk
               </Link>
@@ -100,7 +105,8 @@ export function Navbar() {
                 href="/auth/register"
                 className="rounded-xl bg-brand px-3.5 py-2 text-sm font-bold text-white transition hover:bg-brand-dark"
               >
-                Daftar Gratis
+                <span className="sm:hidden">Daftar</span>
+                <span className="hidden sm:inline">Daftar Gratis</span>
               </Link>
             </>
           )}
@@ -109,6 +115,7 @@ export function Navbar() {
             onClick={() => setOpen(!open)}
             className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 lg:hidden"
             aria-label="Menu"
+            aria-expanded={open}
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -123,11 +130,72 @@ export function Navbar() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+                className={cx(
+                  "flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold",
+                  pathname === l.href || pathname.startsWith(l.href + "/")
+                    ? "bg-brand-light text-brand-dark"
+                    : "text-slate-700 hover:bg-slate-100"
+                )}
               >
                 <BookOpen className="h-4 w-4 text-brand" /> {l.label}
               </Link>
             ))}
+          </div>
+          <div className="mt-3 grid gap-1 border-t border-slate-100 pt-3">
+            {user ? (
+              <>
+                <Link
+                  href="/dashboard"
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+                >
+                  <LayoutDashboard className="h-4 w-4 text-brand" /> Dashboard
+                </Link>
+                {user.isAdmin && (
+                  <Link
+                    href="/admin"
+                    onClick={() => setOpen(false)}
+                    className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-bold text-amber-700 hover:bg-amber-50"
+                  >
+                    <ShieldCheck className="h-4 w-4" /> Admin
+                  </Link>
+                )}
+                <Link
+                  href="/profile"
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+                >
+                  <User className="h-4 w-4 text-brand" /> Profil ({user.name})
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpen(false);
+                    void logout();
+                  }}
+                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold text-red-600 hover:bg-red-50"
+                >
+                  <LogOut className="h-4 w-4" /> Keluar
+                </button>
+              </>
+            ) : (
+              <>
+                <Link
+                  href="/auth/login"
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+                >
+                  <User className="h-4 w-4 text-brand" /> Masuk
+                </Link>
+                <Link
+                  href="/auth/register"
+                  onClick={() => setOpen(false)}
+                  className="flex items-center justify-center gap-2 rounded-lg bg-brand px-3 py-2.5 text-sm font-bold text-white hover:bg-brand-dark"
+                >
+                  Daftar Gratis
+                </Link>
+              </>
+            )}
           </div>
         </nav>
       )}
