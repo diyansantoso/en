@@ -246,7 +246,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail, {
         redirectTo: `${window.location.origin}/auth/reset-password`,
       });
-      if (error) return { ok: false, error: "Gagal mengirim tautan reset. Coba lagi sebentar lagi." };
+      if (error) {
+        if (/rate limit/i.test(error.message)) {
+          return { ok: false, error: "Terlalu banyak email terkirim dalam waktu singkat (batas layanan email Supabase). Tunggu sekitar 1 jam, lalu coba sekali lagi." };
+        }
+        return { ok: false, error: `Gagal mengirim tautan reset: ${error.message}` };
+      }
       return { ok: true };
     }
     return {
