@@ -10,6 +10,7 @@ import { AudioButton } from "../../components/AudioButton";
 import { SpeechSettingsBar } from "../../components/SpeechSettingsBar";
 import { SectionTitle } from "../../components/ui";
 import { cx } from "../../lib/utils";
+import { useFocusSession } from "../../lib/focusSession";
 
 export default function VocabularyPage() {
   const all = useMemo(() => getAllVocabulary(), []);
@@ -18,6 +19,7 @@ export default function VocabularyPage() {
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"cards" | "list">("cards");
   const [cardIndex, setCardIndex] = useState(0);
+  useFocusSession(mode === "cards");
 
   useEffect(() => {
     setCustom(
@@ -41,7 +43,7 @@ export default function VocabularyPage() {
   const current = filtered[Math.min(cardIndex, Math.max(0, filtered.length - 1))];
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+    <div className={cx("mx-auto max-w-7xl px-4 py-5 sm:px-6 sm:py-8", mode === "cards" && "em-session")}>
       <SectionTitle
         title="Vocabulary Practice — Latihan Kosakata"
         subtitle={`${merged.length} kosakata dari bab yang terbit, lengkap dengan fonetik, contoh kalimat, dan audio. Tap kartu untuk membalik dan melihat artinya.`}
@@ -91,13 +93,13 @@ export default function VocabularyPage() {
           Tidak ada kosakata yang cocok. Coba kata kunci atau level lain.
         </p>
       ) : mode === "cards" ? (
-        <div className="mx-auto max-w-xl">
+        <div className="em-session-scroll mx-auto w-full max-w-xl">
           <p className="mb-3 text-center text-sm font-semibold text-slate-500">
             Kartu {Math.min(cardIndex + 1, filtered.length)} dari {filtered.length}
             {current && ` · Bab ${current.chapter.number} Level ${current.chapter.level} — ${current.chapter.title}`}
           </p>
           {current && <Flashcard key={`${current.chapter.id}-${current.item.word}`} item={current.item} />}
-          <div className="mt-5 flex items-center justify-center gap-3">
+          <div className="em-session-actions mt-4 flex items-center justify-center gap-3">
             <button
               type="button"
               disabled={cardIndex === 0}

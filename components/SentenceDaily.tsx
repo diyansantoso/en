@@ -48,6 +48,7 @@ import { formatDateKey, todayKey } from "../lib/srs";
 import { loadSpeechSettings, speak, speechSupported } from "../lib/speech";
 import { AudioButton } from "./AudioButton";
 import { cx } from "../lib/utils";
+import { useFocusSession } from "../lib/focusSession";
 
 type QuizMode = "flashcard" | "listen" | "order" | "cloze" | "conversation";
 const MODES: QuizMode[] = ["flashcard", "listen", "order", "cloze", "conversation"];
@@ -150,6 +151,7 @@ export function SentenceDaily() {
   const [state, setState] = useState<SentenceSrsState | null>(null);
   const [today, setToday] = useState<string>(() => todayKey());
   const [screen, setScreen] = useState<"home" | "session" | "summary">("home");
+  useFocusSession(screen === "session");
   const [queue, setQueue] = useState<SessionItem[]>([]);
   const [index, setIndex] = useState(0);
   const [result, setResult] = useState<SessionResult | null>(null);
@@ -749,9 +751,9 @@ function SessionView({
     item.kind === "review" ? "🔁 Ulangan" : item.kind === "new" ? "✨ Kalimat baru" : "🎲 Latihan bebas";
 
   return (
-    <div className="mx-auto max-w-2xl">
+    <div className="em-session mx-auto w-full max-w-2xl">
       <div className="flex items-center justify-between gap-3">
-        <span className="rounded-full bg-slate-100 px-3 py-1.5 text-xs font-extrabold text-slate-600">
+        <span className="truncate rounded-full bg-slate-100 px-3 py-1.5 text-xs font-extrabold text-slate-600">
           {kindLabel} · {s.themeName}
         </span>
         <span className="text-sm font-bold text-slate-400">
@@ -772,6 +774,7 @@ function SessionView({
         />
       </div>
 
+      <div className="em-session-scroll">
       {item.phase === "study" ? (
         <div className="mt-5">
           <p className="text-center font-bold text-slate-500">
@@ -986,6 +989,7 @@ function SessionView({
           )}
         </div>
       )}
+      </div>
     </div>
   );
 }
@@ -1004,7 +1008,7 @@ function SentenceCard({
       type="button"
       onClick={onFlip}
       className={cx(
-        "mt-3 flex min-h-[240px] w-full flex-col items-center justify-center rounded-3xl border-2 p-6 text-center shadow-card transition",
+        "em-session-card mt-3 flex min-h-[200px] w-full flex-col items-center justify-center rounded-3xl border-2 p-5 text-center shadow-card transition",
         flipped ? "border-emerald-300 bg-emerald-50" : "border-slate-200 bg-white"
       )}
       aria-label={flipped ? "Kartu arti, ketuk untuk membalik" : "Kartu kalimat, ketuk untuk membalik"}
@@ -1014,7 +1018,7 @@ function SentenceCard({
           <span className="rounded-full bg-brand-light px-3 py-1 text-xs font-extrabold text-brand-dark">
             {s.type} · {s.level} · {s.themeName}
           </span>
-          <span className="mt-4 text-2xl font-extrabold leading-snug text-navy-700 sm:text-3xl">{s.en}</span>
+          <span className="em-session-big mt-4 text-2xl font-extrabold leading-snug text-navy-700 sm:text-3xl">{s.en}</span>
           <span className="mt-3 text-sm font-semibold text-slate-400">Ketuk untuk melihat arti</span>
         </>
       ) : (

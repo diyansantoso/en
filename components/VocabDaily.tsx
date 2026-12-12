@@ -45,6 +45,7 @@ import { useAgePath } from "../lib/agePath";
 import { loadSpeechSettings, speak, speechSupported } from "../lib/speech";
 import { AudioButton } from "./AudioButton";
 import { cx } from "../lib/utils";
+import { useFocusSession } from "../lib/focusSession";
 
 // ─── Tipe sesi ───────────────────────────────────────────────────────────────
 
@@ -145,6 +146,7 @@ export function VocabDaily() {
   const mastered = state ? masteredCount(state) : 0;
   const learned = state ? Object.keys(state.words).length : 0;
   const hardIds = state ? hardWordIds(state) : [];
+  useFocusSession(screen === "session");
   const upcoming = state ? nextDueDate(state, today) : null;
 
   const persist = useCallback((next: SrsState) => {
@@ -319,7 +321,7 @@ export function VocabDaily() {
     <div className="mx-auto max-w-4xl">
       <div
         className={cx(
-          "rounded-3xl p-6 text-white shadow-soft sm:p-8",
+          "rounded-3xl p-5 text-white shadow-soft sm:p-8",
           kid ? "bg-gradient-to-br from-amber-400 via-orange-500 to-rose-500" : "bg-navy-700"
         )}
       >
@@ -404,11 +406,16 @@ export function VocabDaily() {
                 )}
               </li>
             </ul>
+            <div className="mt-4 grid grid-cols-2 gap-2 text-center text-xs font-extrabold sm:grid-cols-4">
+              {["🎯 Pilih arti", "🔤 Pilih kata", "🎧 Dengar kata", "⌨️ Ketik ejaan"].map((m) => (
+                <span key={m} className="rounded-xl bg-slate-50 px-2 py-2.5 text-slate-600">{m}</span>
+              ))}
+            </div>
             <button
               type="button"
               onClick={() => startSession(false)}
               disabled={dueIds.length === 0 && newIds.length === 0}
-              className="mt-4 inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl bg-brand px-6 py-3 text-base font-extrabold text-white transition hover:bg-brand-dark disabled:opacity-40 sm:w-auto"
+              className="em-sticky-start mt-4 inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-2xl bg-brand px-6 py-3 text-base font-extrabold text-white transition hover:bg-brand-dark disabled:opacity-40 sm:w-auto"
             >
               Mulai sesi hari ini <ArrowRight className="h-5 w-5" />
             </button>
@@ -538,12 +545,12 @@ function SessionView({
 
   const kindLabel =
     item.kind === "review" ? "🔁 Ulangan" : item.kind === "new" ? "✨ Kata baru" : "🎲 Latihan bebas";
-  const big = kid ? "text-4xl sm:text-5xl" : "text-3xl sm:text-4xl";
+  const big = kid ? "em-session-big text-4xl sm:text-5xl" : "em-session-big text-3xl sm:text-4xl";
 
   return (
-    <div className="mx-auto max-w-2xl">
+    <div className="em-session mx-auto w-full max-w-2xl">
       <div className="flex items-center justify-between gap-3">
-        <span className="rounded-full bg-slate-100 px-3 py-1.5 text-xs font-extrabold text-slate-600">
+        <span className="truncate rounded-full bg-slate-100 px-3 py-1.5 text-xs font-extrabold text-slate-600">
           {kindLabel} · {item.word.themeName}
         </span>
         <span className="text-sm font-bold text-slate-400">
@@ -564,6 +571,7 @@ function SessionView({
         />
       </div>
 
+      <div className="em-session-scroll">
       {item.phase === "study" ? (
         <div className="mt-5">
           <p className={cx("text-center font-bold text-slate-500", kid && "text-lg")}>
@@ -573,7 +581,7 @@ function SessionView({
             type="button"
             onClick={() => setFlipped(!flipped)}
             className={cx(
-              "mt-3 flex min-h-[260px] w-full flex-col items-center justify-center rounded-3xl border-2 p-6 text-center shadow-card transition",
+              "em-session-card mt-3 flex min-h-[220px] w-full flex-col items-center justify-center rounded-3xl border-2 p-5 text-center shadow-card transition",
               flipped
                 ? "border-emerald-300 bg-emerald-50"
                 : kid
@@ -743,6 +751,7 @@ function SessionView({
           )}
         </div>
       )}
+      </div>
     </div>
   );
 }

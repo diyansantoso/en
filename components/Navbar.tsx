@@ -441,7 +441,7 @@ export function Navbar() {
 export function DemoBanner() {
   if (isSupabaseConfigured) return null;
   return (
-    <div className="border-b border-amber-200 bg-amber-50 px-4 py-2.5 text-center text-xs font-medium text-amber-800 sm:text-sm">
+    <div data-demo-banner="true" className="border-b border-amber-200 bg-amber-50 px-4 py-2.5 text-center text-xs font-medium text-amber-800 sm:text-sm">
       Mode Demo — Supabase belum dikonfigurasi. Akun dan progres tersimpan di browser ini saja (localStorage).
       Isi <code className="rounded bg-amber-100 px-1 font-semibold">.env.local</code> dengan kredensial Supabase untuk mode penuh (lihat README).
     </div>

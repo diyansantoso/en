@@ -31,7 +31,7 @@ export function generateMetadata({ params }: { params: { path: string } }): Meta
 
 function ChapterOrderList({ ids, color }: { ids: string[]; color: string }) {
   return (
-    <ol className="mt-4 space-y-2.5">
+    <ol className="relative mt-4 space-y-2.5 before:absolute before:bottom-6 before:left-[2.35rem] before:top-6 before:w-0.5 before:bg-slate-200">
       {ids.map((id, i) => {
         const meta = getChapterMeta(id);
         if (!meta) return null;
@@ -63,7 +63,7 @@ function ChapterOrderList({ ids, color }: { ids: string[]; color: string }) {
           </>
         );
         const cls =
-          "flex items-center gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-card";
+          "relative flex min-h-[64px] items-center gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-card";
         return (
           <li key={id}>
             {meta.comingSoon ? (

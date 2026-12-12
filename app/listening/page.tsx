@@ -10,11 +10,13 @@ import { SimpleQuestion } from "../../components/SimpleQuestion";
 import { SectionTitle } from "../../components/ui";
 import { ChevronDown, Headphones } from "lucide-react";
 import { cx } from "../../lib/utils";
+import { useFocusSession } from "../../lib/focusSession";
 
 export default function ListeningPage() {
   const [level, setLevel] = useState<string>("ALL");
   const [openId, setOpenId] = useState<string | null>(null);
   const [showText, setShowText] = useState<Record<string, boolean>>({});
+  useFocusSession(openId !== null);
 
   const chapters = useMemo(
     () => ALL_CHAPTERS.filter((c) => level === "ALL" || c.level === level),
@@ -22,7 +24,7 @@ export default function ListeningPage() {
   );
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+    <div className="mx-auto max-w-4xl px-4 py-5 sm:px-6 sm:py-8">
       <SectionTitle
         title="Listening Practice — Latihan Mendengarkan"
         subtitle="Dengarkan audio (Text-to-Speech), lalu jawab pertanyaannya tanpa melihat teks. Teks bisa dibuka setelah kamu menjawab."

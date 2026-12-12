@@ -8,6 +8,7 @@ import { SpeechSettingsBar } from "../../components/SpeechSettingsBar";
 import { SectionTitle } from "../../components/ui";
 import { AlertTriangle, Mic, Play, RotateCcw, Square } from "lucide-react";
 import { normalizeAnswer } from "../../lib/utils";
+import { useFocusSession } from "../../lib/focusSession";
 
 interface RecognitionResult {
   transcript: string;
@@ -23,6 +24,7 @@ export default function SpeakingPage() {
   const [recognition, setRecognition] = useState<RecognitionResult | null>(null);
   const [listening, setListening] = useState(false);
   const [recSupported, setRecSupported] = useState(true);
+  useFocusSession(recording || listening);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
 
@@ -113,7 +115,7 @@ export default function SpeakingPage() {
   }, [recognition, target]);
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+    <div className="mx-auto max-w-4xl px-4 py-5 sm:px-6 sm:py-8">
       <SectionTitle
         title="Speaking Practice — Latihan Berbicara"
         subtitle="Baca kalimatnya, dengarkan contohnya, rekam suaramu, lalu putar ulang dan bandingkan."

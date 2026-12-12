@@ -28,7 +28,7 @@ export function AgePathPicker({ compact = false }: { compact?: boolean }) {
             href={`/jalur/${p.id}`}
             onClick={() => setPathId(p.id)}
             className={cx(
-              "group relative flex min-w-0 flex-col rounded-3xl border-2 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:shadow-soft",
+              "group relative flex min-h-[180px] min-w-0 flex-col rounded-3xl border-2 bg-white p-5 shadow-card transition active:scale-[0.99] hover:-translate-y-0.5 hover:shadow-soft",
               selected ? "border-transparent" : "border-slate-200"
             )}
             style={selected ? { borderColor: p.color, backgroundColor: p.softBg } : undefined}

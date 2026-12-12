@@ -77,3 +77,72 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
 }
+
+/* ── Mode fokus sesi latihan: pas satu layar HP ─────────────────────────────
+   Saat body.em-focus-session aktif di mobile (<1024px): navbar besar, menu
+   bawah melayang, banner, dan footer disembunyikan; layar sesi (.em-session)
+   mengisi 100dvh tanpa scroll halaman, aksi bawah nempel selalu terlihat. */
+@media (max-width: 1023px) {
+  body.em-focus-session header,
+  body.em-focus-session footer,
+  body.em-focus-session [data-mobile-bottom-nav],
+  body.em-focus-session [data-demo-banner] {
+    display: none !important;
+  }
+  body.em-focus-session main {
+    min-height: 0;
+  }
+  body.em-focus-session main > div {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .em-session {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+    padding: calc(0.5rem + env(safe-area-inset-top)) 0 calc(0.75rem + env(safe-area-inset-bottom));
+  }
+  .em-session-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  .em-session-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  .em-session-actions {
+    flex: 0 0 auto;
+    padding-top: 0.625rem;
+  }
+  .em-session button {
+    min-height: 48px;
+  }
+  /* Layar pendek (mis. 360x640): teks & jarak mengecil adaptif agar muat. */
+  @media (max-height: 700px) {
+    .em-session {
+      font-size: 0.9375rem;
+    }
+    .em-session .em-session-big {
+      font-size: clamp(1.5rem, 7dvh, 2.25rem) !important;
+      line-height: 1.15 !important;
+    }
+    .em-session .em-session-card {
+      padding: 1rem !important;
+      min-height: 0 !important;
+    }
+  }
+}
+
+/* Tombol Mulai nempel di atas menu bawah pada halaman hafalan (mobile). */
+@media (max-width: 1023px) {
+  .em-sticky-start {
+    position: sticky;
+    bottom: calc(5.75rem + env(safe-area-inset-bottom));
+    z-index: 30;
+    box-shadow: 0 12px 32px rgba(20, 43, 74, 0.28);
+  }
+}

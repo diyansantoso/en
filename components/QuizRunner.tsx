@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, XCircle, Clock, RotateCcw, ArrowRight, Award, BookOpen } from "lucide-react";
 import { shuffle, answersMatch, normalizeAnswer } from "../lib/utils";
+import { useFocusSession } from "../lib/focusSession";
 import type { QuizQuestion } from "../lib/types";
 
 export interface QuizResult {
@@ -130,6 +131,7 @@ export function QuizRunner({
   }
 
   const answeredCount = Object.keys(answers).length;
+  useFocusSession(!finished);
 
   // ── Layar hasil ──────────────────────────────────────────────────────────
   if (finished && result) {
@@ -205,11 +207,11 @@ export function QuizRunner({
   const ss = timeLeft !== null ? timeLeft % 60 : 0;
 
   return (
-    <div className="animate-fade-up">
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 className="text-lg font-bold text-navy-700">{title}</h2>
-          {subtitle && <p className="text-sm text-slate-500">{subtitle}</p>}
+    <div className="em-session animate-fade-up">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="min-w-0">
+          <h2 className="truncate text-base font-bold text-navy-700 sm:text-lg">{title}</h2>
+          {subtitle && <p className="hidden text-sm text-slate-500 sm:block">{subtitle}</p>}
         </div>
         {timeLeft !== null && (
           <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-bold ${timeLeft < 300 ? "bg-red-100 text-red-700" : "bg-navy-700 text-white"}`}>
@@ -227,7 +229,7 @@ export function QuizRunner({
         </span>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-card sm:p-6">
+      <div className="em-session-scroll em-session-card rounded-2xl border border-slate-200 bg-white p-4 shadow-card sm:p-6">
         {q.passage && (
           <div className="mb-4 rounded-xl bg-slate-50 p-4 text-sm leading-relaxed text-slate-700">
             <p className="mb-1 text-xs font-bold uppercase tracking-wide text-slate-400">Bacaan</p>
@@ -352,12 +354,12 @@ export function QuizRunner({
         )}
       </div>
 
-      <div className="mt-4 flex justify-end">
+      <div className="em-session-actions mt-3 flex justify-end">
         <button
           type="button"
           onClick={next}
           disabled={!answered}
-          className="inline-flex items-center gap-2 rounded-xl bg-navy-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-navy-600 disabled:cursor-not-allowed disabled:opacity-40"
+          className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl bg-navy-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-navy-600 disabled:cursor-not-allowed disabled:opacity-40 sm:w-auto"
         >
           {index + 1 === total ? finishLabel : "Soal Berikutnya"} <ArrowRight className="h-4 w-4" />
         </button>
