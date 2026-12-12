@@ -6,6 +6,7 @@ import { useParams, useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, Award, CheckCircle2, Clock, Lock } from "lucide-react";
 import { getLevel } from "../../../data/curriculum";
 import { getPublishedChapters } from "../../../data/chapters";
+import { hasKidsVersion } from "../../../data/kids";
 import { useProgress } from "../../../lib/progress";
 import { loadSettings } from "../../../lib/settings";
 import { isChapterUnlocked, isExamUnlocked, levelProgressPercent } from "../../../lib/locking";
@@ -125,7 +126,12 @@ export default function CourseDetailsPage() {
                     <span className="block truncate font-semibold text-navy-700">
                       Bab {meta.number}: {meta.title}
                     </span>
-                    <span className="block truncate text-sm text-slate-500">{meta.titleId}</span>
+                    <span className="block truncate text-sm text-slate-500">
+                      {meta.titleId}
+                      {level.code === "A1" && !meta.comingSoon && (hasKidsVersion(meta.id)
+                        ? <span className="font-bold text-emerald-600"> · Ada Versi Anak</span>
+                        : <span className="font-bold text-amber-600"> · Versi anak segera hadir</span>)}
+                    </span>
                   </span>
                 </span>
                 <span className="flex shrink-0 items-center gap-3 text-xs text-slate-400">

@@ -11,6 +11,7 @@ import {
   getAgePath,
 } from "../../../data/agePaths";
 import { CHAPTER_INDEX, LEVELS, getChapterMeta } from "../../../data/curriculum";
+import { hasKidsVersion } from "../../../data/kids";
 import { AgePathPicker } from "../../../components/AgePathPicker";
 import { KidsLearning } from "../../../components/KidsLearning";
 
@@ -48,6 +49,9 @@ function ChapterOrderList({ ids, color }: { ids: string[]; color: string }) {
               <span className="flex items-center gap-1 text-xs text-slate-400">
                 <Clock className="h-3.5 w-3.5" /> ±{meta.estimatedMinutes} menit
                 {meta.comingSoon && <span className="font-bold text-amber-600">· Segera hadir</span>}
+                {!meta.comingSoon && (hasKidsVersion(meta.id)
+                  ? <span className="font-bold text-emerald-600">· Ada Versi Anak</span>
+                  : <span className="font-bold text-amber-600">· Versi anak segera hadir</span>)}
               </span>
             </span>
             {meta.comingSoon ? (
@@ -64,7 +68,7 @@ function ChapterOrderList({ ids, color }: { ids: string[]; color: string }) {
             {meta.comingSoon ? (
               <div className={cls}>{inner}</div>
             ) : (
-              <Link href={`/learn/${meta.level}/${meta.id}`} className={`${cls} transition hover:-translate-y-0.5 hover:shadow-soft`}>
+              <Link href={`/learn/${meta.level}/${meta.id}?versi=anak`} className={`${cls} transition hover:-translate-y-0.5 hover:shadow-soft`}>
                 {inner}
               </Link>
             )}

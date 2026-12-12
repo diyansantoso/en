@@ -87,7 +87,7 @@ export function KidsLearning({ topics, big = false }: { topics: KidTopic[]; big?
 
           {topic.chapterId && (
             <Link
-              href={`/learn/A1/${topic.chapterId}`}
+              href={`/learn/A1/${topic.chapterId}?versi=anak`}
               className="mt-6 flex items-center justify-between gap-3 rounded-3xl bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:shadow-soft"
             >
               <span className="min-w-0">
@@ -95,7 +95,7 @@ export function KidsLearning({ topics, big = false }: { topics: KidTopic[]; big?
                   Lanjut belajar lebih dalam
                 </span>
                 <span className="mt-0.5 block truncate font-extrabold text-navy-700">{topic.chapterLabel}</span>
-                <span className="text-sm text-slate-500">Teori, kosakata lengkap, latihan, dan kuis bab.</span>
+                <span className="text-sm text-slate-500">Versi anak: teori sederhana, kosakata, dialog, latihan, dan kuis seru.</span>
               </span>
               <ArrowRight className="h-6 w-6 shrink-0" style={{ color: topic.color }} />
             </Link>

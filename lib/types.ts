@@ -154,3 +154,37 @@ export interface ProgressState {
   certificates: CertificateData[];
   studyLog: StudyLogEntry[];
 }
+
+/** Versi anak (kelas 4–6 SD) dari sebuah bab: target grammar/kosakata inti
+ * sama dengan bab umum, tetapi contoh, dialog, cerita, dan latihan diganti
+ * konteks dunia anak. */
+export interface KidsVocabItem {
+  word: string;
+  translation: string;
+  emoji: string;
+  example: string;
+  exampleTranslation: string;
+}
+
+export interface KidsChapter {
+  chapterId: string; // contoh: "a1-02"
+  /** Judul seru versi anak, Bahasa Indonesia. */
+  titleKid: string;
+  /** Pengantar sederhana dan menyemangati (Bahasa Indonesia). */
+  intro: string;
+  objectives: string[]; // 3 tujuan sederhana
+  theory: TheorySection[]; // 2–3 bagian, penjelasan pendek
+  commonMistakes: MistakeItem[]; // 2 kesalahan umum versi anak
+  vocabulary: KidsVocabItem[]; // 10–12 kata inti bab
+  examples: { en: string; id: string }[]; // 8 contoh konteks anak
+  dialogueTitle: string;
+  dialogue: DialogueLine[]; // 6–8 baris antar anak/guru/orang tua
+  practice: PracticeItem[]; // 5 latihan (mcq/fill/arrange)
+  summary: string[]; // 4 ringkasan
+  writingTask: string;
+  readingPassage: string; // cerita pendek anak, 5–7 kalimat
+  readingQuestions: QuizQuestion[]; // 3 soal mcq/truefalse
+  listeningText: string; // teks dengar pendek konteks anak
+  listeningQuestions: QuizQuestion[]; // 3 soal mcq/truefalse
+  quiz: QuizQuestion[]; // 8 soal kuis akhir versi anak
+}
