@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, Headphones, Mic, Award, BarChart3, CheckCircle2, GraduationCap, Lock } from "lucide-react";
 import { LEVELS, CHAPTER_INDEX } from "../data/curriculum";
 import { ALL_CHAPTERS } from "../data/chapters";
+import { AgePathPicker } from "../components/AgePathPicker";
 
 const FEATURES = [
   {
@@ -116,6 +117,20 @@ export default function LandingPage() {
               );
             })}
           </div>
+        </div>
+      </section>
+
+      {/* Jalur umur */}
+      <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6">
+        <h2 className="text-center text-2xl font-extrabold text-navy-700 sm:text-3xl">
+          Belajar Sesuai Umurmu
+        </h2>
+        <p className="mx-auto mt-2 max-w-2xl text-center text-slate-500">
+          Anak kelas 5 SD, remaja SMP–SMA, dan orang dewasa belajar dengan cara berbeda.
+          Pilih jalurnya — topik, tampilan, dan urutan materinya menyesuaikan.
+        </p>
+        <div className="mt-9">
+          <AgePathPicker />
         </div>
       </section>
 

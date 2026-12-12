@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Award, BookOpen, Flame, Target, TrendingUp, Lock, CheckCircle2 } from "lucide-react";
 import { useAuth } from "../../lib/auth";
+import { useAgePath } from "../../lib/agePath";
 import { useProgress } from "../../lib/progress";
 import { loadSettings } from "../../lib/settings";
 import { getLevel } from "../../data/curriculum";
@@ -15,6 +16,7 @@ import { formatDateTimeId, todayKey } from "../../lib/utils";
 
 export default function DashboardPage() {
   const { user, loading: authLoading } = useAuth();
+  const { path: agePath } = useAgePath();
   const { state, loading: progressLoading } = useProgress();
   const router = useRouter();
   const [settings] = useState(loadSettings);
@@ -64,6 +66,41 @@ export default function DashboardPage() {
           <BookOpen className="h-4 w-4" /> Lanjut Belajar
         </Link>
       </div>
+
+      {agePath ? (
+        <Link
+          href={`/jalur/${agePath.id}`}
+          className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 p-4 transition hover:-translate-y-0.5 hover:shadow-soft"
+          style={{ borderColor: agePath.color, backgroundColor: agePath.softBg }}
+        >
+          <span className="min-w-0">
+            <span className="block text-xs font-extrabold uppercase tracking-wide" style={{ color: agePath.color }}>
+              Jalur belajarmu
+            </span>
+            <span className="block truncate font-extrabold text-navy-700">
+              {agePath.name} {agePath.ageLabel} · {agePath.schoolLabel} · Level {agePath.cefrLabel}
+            </span>
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-sm font-extrabold" style={{ color: agePath.color }}>
+            Buka jalur <ArrowRight className="h-4 w-4" />
+          </span>
+        </Link>
+      ) : (
+        <Link
+          href="/jalur"
+          className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-dashed border-slate-300 bg-white p-4 transition hover:border-brand hover:shadow-soft"
+        >
+          <span className="min-w-0">
+            <span className="block font-extrabold text-navy-700">Belum memilih jalur umur</span>
+            <span className="block text-sm text-slate-500">
+              Anak 7–9, Anak 10–12, Remaja 13–17, atau Dewasa 18+ — materinya menyesuaikan umurmu.
+            </span>
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-sm font-extrabold text-brand">
+            Pilih jalur <ArrowRight className="h-4 w-4" />
+          </span>
+        </Link>
+      )}
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Stat label="Bab selesai" value={String(stats.completed)} sub="dari seluruh level" />

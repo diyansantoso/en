@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { AuthProvider } from "../lib/auth";
 import { ProgressProvider } from "../lib/progress";
+import { AgePathProvider } from "../lib/agePath";
 import { Navbar, Footer, DemoBanner } from "../components/Navbar";
 
 export const metadata: Metadata = {
@@ -24,10 +25,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <AuthProvider>
           <ProgressProvider>
-            <DemoBanner />
-            <Navbar />
-            <main className="min-h-[70vh]">{children}</main>
-            <Footer />
+            <AgePathProvider>
+              <DemoBanner />
+              <Navbar />
+              <main className="min-h-[70vh]">{children}</main>
+              <Footer />
+            </AgePathProvider>
           </ProgressProvider>
         </AuthProvider>
       </body>

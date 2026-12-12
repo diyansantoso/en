@@ -9,6 +9,7 @@ import { isSupabaseConfigured } from "../lib/supabase";
 import { cx } from "../lib/utils";
 
 const NAV_LINKS = [
+  { href: "/jalur", label: "Jalur Umur" },
   { href: "/levels", label: "Level Belajar" },
   { href: "/vocabulary", label: "Kosakata" },
   { href: "/grammar", label: "Grammar" },
@@ -41,7 +42,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-1 xl:flex">
           {NAV_LINKS.map((l) => (
             <Link
               key={l.href}
@@ -113,7 +114,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setOpen(!open)}
-            className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 lg:hidden"
+            className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 xl:hidden"
             aria-label="Menu"
             aria-expanded={open}
           >
@@ -123,7 +124,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <nav className="border-t border-slate-100 bg-white px-4 py-3 lg:hidden">
+        <nav className="border-t border-slate-100 bg-white px-4 py-3 xl:hidden">
           <div className="grid gap-1">
             {NAV_LINKS.map((l) => (
               <Link
@@ -230,6 +231,7 @@ export function Footer() {
         <div>
           <p className="text-sm font-bold uppercase tracking-wide text-white">Belajar</p>
           <ul className="mt-3 space-y-2 text-sm">
+            <li><Link href="/jalur" className="hover:text-white">Jalur Sesuai Umur (Anak–Dewasa)</Link></li>
             <li><Link href="/levels" className="hover:text-white">Semua Level (A1–C2)</Link></li>
             <li><Link href="/vocabulary" className="hover:text-white">Latihan Kosakata</Link></li>
             <li><Link href="/listening" className="hover:text-white">Latihan Listening</Link></li>
