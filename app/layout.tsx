@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { AuthProvider } from "../lib/auth";
 import { ProgressProvider } from "../lib/progress";
@@ -9,6 +9,19 @@ export const metadata: Metadata = {
   title: "English Mastery — Learn English A1 to C2",
   description:
     "Platform belajar Bahasa Inggris berbasis CEFR: dari A1 (Beginner) sampai C2 (Proficiency). Materi dwibahasa, audio, latihan interaktif, kuis, ujian akhir, dan sertifikat.",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: { capable: true, title: "English Mastery", statusBarStyle: "default" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#142B4A",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -23,6 +36,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}",
+          }}
+        />
         <AuthProvider>
           <ProgressProvider>
             <AgePathProvider>
