@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: "/jalur", label: "Jalur Umur" },
   { href: "/levels", label: "Level Belajar" },
   { href: "/kosakata", label: "Hafalan Harian" },
+  { href: "/kalimat-harian", label: "Kalimat Harian" },
   { href: "/vocabulary", label: "Kosakata" },
   { href: "/grammar", label: "Grammar" },
   { href: "/listening", label: "Listening" },
@@ -49,7 +50,7 @@ export function Navbar() {
               key={l.href}
               href={l.href}
               className={cx(
-                "rounded-lg px-3 py-2 text-sm font-semibold transition",
+                "whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition",
                 pathname === l.href || pathname.startsWith(l.href + "/")
                   ? "bg-brand-light text-brand-dark"
                   : "text-slate-600 hover:bg-slate-100 hover:text-navy-700"
@@ -235,6 +236,7 @@ export function Footer() {
             <li><Link href="/jalur" className="hover:text-white">Jalur Sesuai Umur (Anak–Dewasa)</Link></li>
             <li><Link href="/levels" className="hover:text-white">Semua Level (A1–C2)</Link></li>
             <li><Link href="/kosakata" className="hover:text-white">Hafalan Kosakata Harian</Link></li>
+            <li><Link href="/kalimat-harian" className="hover:text-white">Kalimat Harian Percakapan</Link></li>
             <li><Link href="/vocabulary" className="hover:text-white">Latihan Kosakata</Link></li>
             <li><Link href="/listening" className="hover:text-white">Latihan Listening</Link></li>
             <li><Link href="/speaking" className="hover:text-white">Latihan Speaking</Link></li>
