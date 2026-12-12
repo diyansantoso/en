@@ -10,6 +10,8 @@ import {
 } from "lucide-react";
 import { useAuth } from "../lib/auth";
 import { isSupabaseConfigured } from "../lib/supabase";
+import { dueWordIds, loadSrs, todayKey } from "../lib/srs";
+import { dueSentenceIds, loadSentenceSrs } from "../lib/sentenceSrs";
 import { cx } from "../lib/utils";
 
 type NavItem = { href: string; label: string; desc: string; icon: typeof BookOpen };
@@ -48,6 +50,84 @@ const NAV_GROUPS: NavGroup[] = [
 
 function isActive(pathname: string, href: string) {
   return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
+}
+
+/** Jalan pintas menu bawah mobile (ikon saja), sesuai mockup yang disetujui. */
+const BOTTOM_NAV = [
+  { href: "/", label: "Home", icon: Home, badge: null },
+  { href: "/jalur", label: "Jalur Umur", icon: Route, badge: null },
+  { href: "/kosakata", label: "Hafalan Kosakata", icon: Layers, badge: "vocab" },
+  { href: "/kalimat-harian", label: "Kalimat Harian", icon: MessagesSquare, badge: "sentence" },
+] as const;
+
+/**
+ * Menu bawah khusus mobile (<1024px): bar melayang kaca, ikon saja.
+ * Badge hanya dari data nyata localStorage SRS (ulangan jatuh tempo hari ini).
+ * Hamburger + drawer di header tetap untuk menu lengkap.
+ */
+export function MobileBottomNav() {
+  const pathname = usePathname();
+  const [badges, setBadges] = useState<{ vocab: number; sentence: number }>({ vocab: 0, sentence: 0 });
+
+  useEffect(() => {
+    const read = () => {
+      try {
+        const today = todayKey();
+        setBadges({
+          vocab: dueWordIds(loadSrs(), today).length,
+          sentence: dueSentenceIds(loadSentenceSrs(), today).length,
+        });
+      } catch {
+        setBadges({ vocab: 0, sentence: 0 });
+      }
+    };
+    read();
+    window.addEventListener("focus", read);
+    window.addEventListener("storage", read);
+    return () => {
+      window.removeEventListener("focus", read);
+      window.removeEventListener("storage", read);
+    };
+  }, [pathname]);
+
+  return (
+    <nav
+      aria-label="Menu bawah mobile"
+      data-mobile-bottom-nav="true"
+      className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-40 lg:hidden"
+    >
+      <div className="mx-auto flex max-w-md items-stretch justify-around gap-1 rounded-[1.75rem] border border-white/60 bg-white/85 p-1.5 shadow-[0_12px_36px_rgba(20,43,74,0.22)] backdrop-blur-xl">
+        {BOTTOM_NAV.map((item) => {
+          const Icon = item.icon;
+          const active = isActive(pathname, item.href);
+          const count = item.badge ? badges[item.badge] : 0;
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-label={count > 0 ? `${item.label}, ${count} ulangan jatuh tempo` : item.label}
+              title={item.label}
+              aria-current={active ? "page" : undefined}
+              className={cx(
+                "relative flex min-h-[52px] flex-1 items-center justify-center rounded-3xl transition active:scale-95",
+                active ? "bg-brand text-white shadow-lg shadow-brand/30" : "text-slate-500 hover:bg-slate-100 hover:text-navy-700"
+              )}
+            >
+              <Icon className="h-6 w-6" aria-hidden="true" />
+              {count > 0 && (
+                <span
+                  aria-hidden="true"
+                  className="absolute right-[calc(50%-1.35rem)] top-1.5 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-500 px-1 text-[11px] font-extrabold leading-none text-white ring-2 ring-white"
+                >
+                  {count > 99 ? "99+" : count}
+                </span>
+              )}
+            </Link>
+          );
+        })}
+      </div>
+    </nav>
+  );
 }
 
 function DesktopDropdown({ group, pathname }: { group: NavGroup; pathname: string }) {

@@ -3,7 +3,7 @@ import "./globals.css";
 import { AuthProvider } from "../lib/auth";
 import { ProgressProvider } from "../lib/progress";
 import { AgePathProvider } from "../lib/agePath";
-import { Navbar, Footer, DemoBanner } from "../components/Navbar";
+import { Navbar, Footer, DemoBanner, MobileBottomNav } from "../components/Navbar";
 
 export const metadata: Metadata = {
   title: "English Mastery — Learn English A1 to C2",
@@ -48,7 +48,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <DemoBanner />
               <Navbar />
               <main className="min-h-[70vh]">{children}</main>
-              <Footer />
+              <div className="bg-navy-700 pb-[calc(6.5rem+env(safe-area-inset-bottom))] lg:bg-transparent lg:pb-0">
+                <Footer />
+              </div>
+              <MobileBottomNav />
             </AgePathProvider>
           </ProgressProvider>
         </AuthProvider>
