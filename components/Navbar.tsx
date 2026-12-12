@@ -11,6 +11,7 @@ import { cx } from "../lib/utils";
 const NAV_LINKS = [
   { href: "/jalur", label: "Jalur Umur" },
   { href: "/levels", label: "Level Belajar" },
+  { href: "/kosakata", label: "Hafalan Harian" },
   { href: "/vocabulary", label: "Kosakata" },
   { href: "/grammar", label: "Grammar" },
   { href: "/listening", label: "Listening" },
@@ -42,7 +43,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 xl:flex">
+        <nav className="hidden items-center gap-0.5 min-[1440px]:flex">
           {NAV_LINKS.map((l) => (
             <Link
               key={l.href}
@@ -114,7 +115,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setOpen(!open)}
-            className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 xl:hidden"
+            className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 min-[1440px]:hidden"
             aria-label="Menu"
             aria-expanded={open}
           >
@@ -124,7 +125,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <nav className="border-t border-slate-100 bg-white px-4 py-3 xl:hidden">
+        <nav className="border-t border-slate-100 bg-white px-4 py-3 min-[1440px]:hidden">
           <div className="grid gap-1">
             {NAV_LINKS.map((l) => (
               <Link
@@ -233,6 +234,7 @@ export function Footer() {
           <ul className="mt-3 space-y-2 text-sm">
             <li><Link href="/jalur" className="hover:text-white">Jalur Sesuai Umur (Anak–Dewasa)</Link></li>
             <li><Link href="/levels" className="hover:text-white">Semua Level (A1–C2)</Link></li>
+            <li><Link href="/kosakata" className="hover:text-white">Hafalan Kosakata Harian</Link></li>
             <li><Link href="/vocabulary" className="hover:text-white">Latihan Kosakata</Link></li>
             <li><Link href="/listening" className="hover:text-white">Latihan Listening</Link></li>
             <li><Link href="/speaking" className="hover:text-white">Latihan Speaking</Link></li>

@@ -14,6 +14,7 @@ import { CHAPTER_INDEX, LEVELS, getChapterMeta } from "../../../data/curriculum"
 import { hasKidsVersion } from "../../../data/kids";
 import { AgePathPicker } from "../../../components/AgePathPicker";
 import { KidsLearning } from "../../../components/KidsLearning";
+import { VocabDailyCard } from "../../../components/VocabDailyCard";
 
 export function generateStaticParams() {
   return AGE_PATHS.map((p) => ({ path: p.id }));
@@ -173,6 +174,10 @@ export default function JalurDetailPage({ params }: { params: { path: string } }
       </section>
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+        <div className="mb-10">
+          <VocabDailyCard kid={path.kid} />
+        </div>
+
         {path.id === "anak-7-9" && (
           <>
             <KidsLearning topics={KID_TOPICS_7_9} big />
