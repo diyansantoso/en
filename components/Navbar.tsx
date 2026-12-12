@@ -2,24 +2,144 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import { GraduationCap, Menu, X, LogOut, LayoutDashboard, BookOpen, ShieldCheck, User } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  GraduationCap, Menu, X, LogOut, LayoutDashboard, ShieldCheck, User,
+  ChevronDown, Home, BookOpen, Route, SpellCheck, BookMarked, PenLine,
+  Layers, MessagesSquare, WholeWord, Headphones, Mic, TrendingUp, Award,
+} from "lucide-react";
 import { useAuth } from "../lib/auth";
 import { isSupabaseConfigured } from "../lib/supabase";
 import { cx } from "../lib/utils";
 
-const NAV_LINKS = [
-  { href: "/jalur", label: "Jalur Umur" },
-  { href: "/levels", label: "Level Belajar" },
-  { href: "/kosakata", label: "Hafalan Harian" },
-  { href: "/kalimat-harian", label: "Kalimat Harian" },
-  { href: "/vocabulary", label: "Kosakata" },
-  { href: "/grammar", label: "Grammar" },
-  { href: "/listening", label: "Listening" },
-  { href: "/speaking", label: "Speaking" },
-  { href: "/progress", label: "Progres" },
-  { href: "/certificates", label: "Sertifikat" },
+type NavItem = { href: string; label: string; desc: string; icon: typeof BookOpen };
+type NavGroup = { label: string; items: NavItem[] };
+
+/** Menu dikelompokkan supaya navbar lega: Beranda | Belajar | Latihan | Progres | akun. */
+const NAV_GROUPS: NavGroup[] = [
+  {
+    label: "Belajar",
+    items: [
+      { href: "/levels", label: "Level A1–C2", desc: "Bab per level CEFR", icon: BookOpen },
+      { href: "/jalur", label: "Jalur Umur", desc: "Anak, remaja, dewasa", icon: Route },
+      { href: "/grammar", label: "Grammar", desc: "Tata bahasa per level", icon: SpellCheck },
+      { href: "/reading", label: "Reading", desc: "Latihan membaca", icon: BookMarked },
+      { href: "/writing", label: "Writing", desc: "Latihan menulis", icon: PenLine },
+    ],
+  },
+  {
+    label: "Latihan",
+    items: [
+      { href: "/kosakata", label: "Hafalan Kosakata", desc: "Repetisi berjarak harian", icon: Layers },
+      { href: "/kalimat-harian", label: "Kalimat Harian", desc: "Percakapan sehari-hari", icon: MessagesSquare },
+      { href: "/vocabulary", label: "Kosakata", desc: "Latihan kata per tema", icon: WholeWord },
+      { href: "/listening", label: "Listening", desc: "Latihan mendengar", icon: Headphones },
+      { href: "/speaking", label: "Speaking", desc: "Latihan berbicara", icon: Mic },
+    ],
+  },
+  {
+    label: "Progres",
+    items: [
+      { href: "/progress", label: "Progres Belajar", desc: "Streak dan pencapaian", icon: TrendingUp },
+      { href: "/certificates", label: "Sertifikat", desc: "Sertifikat penyelesaian level", icon: Award },
+    ],
+  },
 ];
+
+function isActive(pathname: string, href: string) {
+  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
+}
+
+function DesktopDropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const groupActive = group.items.some((i) => isActive(pathname, i.href));
+
+  useEffect(() => setOpen(false), [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (e: MouseEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        buttonRef.current?.focus();
+      }
+    };
+    document.addEventListener("mousedown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open ]);
+
+  return (
+    <div ref={wrapRef} className="relative">
+      <button
+        ref={buttonRef}
+        type="button"
+        aria-haspopup="true"
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+        onKeyDown={(e) => {
+          if (e.key === "ArrowDown" && !open) {
+            e.preventDefault();
+            setOpen(true);
+            requestAnimationFrame(() =>
+              wrapRef.current?.querySelector<HTMLAnchorElement>("a")?.focus()
+            );
+          }
+        }}
+        className={cx(
+          "inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-semibold transition",
+          groupActive
+            ? "bg-brand-light text-brand-dark"
+            : "text-slate-600 hover:bg-slate-100 hover:text-navy-700"
+        )}
+      >
+        {group.label}
+        <ChevronDown className={cx("h-4 w-4 transition-transform", open && "rotate-180")} />
+      </button>
+      {open && (
+        <div className="absolute left-1/2 top-full z-50 mt-2 w-72 -translate-x-1/2 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl shadow-slate-900/10">
+          {group.items.map((item) => {
+            const Icon = item.icon;
+            const active = isActive(pathname, item.href);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                aria-current={active ? "page" : undefined}
+                className={cx(
+                  "flex items-start gap-3 rounded-xl px-3 py-2.5 transition",
+                  active ? "bg-brand-light" : "hover:bg-slate-50"
+                )}
+              >
+                <span className={cx(
+                  "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
+                  active ? "bg-brand text-white" : "bg-brand-light text-brand-dark"
+                )}>
+                  <Icon className="h-[18px] w-[18px]" />
+                </span>
+                <span>
+                  <span className={cx("block text-sm font-bold", active ? "text-brand-dark" : "text-navy-700")}>
+                    {item.label}
+                  </span>
+                  <span className="block text-xs text-slate-500">{item.desc}</span>
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export function Navbar() {
   const pathname = usePathname();
@@ -33,8 +153,8 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
+        <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-700 text-white">
             <GraduationCap className="h-6 w-6" />
           </span>
@@ -44,20 +164,21 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-0.5 min-[1440px]:flex">
-          {NAV_LINKS.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={cx(
-                "whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition",
-                pathname === l.href || pathname.startsWith(l.href + "/")
-                  ? "bg-brand-light text-brand-dark"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-navy-700"
-              )}
-            >
-              {l.label}
-            </Link>
+        <nav aria-label="Menu utama" className="hidden items-center gap-1 lg:flex">
+          <Link
+            href="/"
+            aria-current={pathname === "/" ? "page" : undefined}
+            className={cx(
+              "whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-semibold transition",
+              pathname === "/"
+                ? "bg-brand-light text-brand-dark"
+                : "text-slate-600 hover:bg-slate-100 hover:text-navy-700"
+            )}
+          >
+            Beranda
+          </Link>
+          {NAV_GROUPS.map((g) => (
+            <DesktopDropdown key={g.label} group={g} pathname={pathname} />
           ))}
         </nav>
 
@@ -116,8 +237,8 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setOpen(!open)}
-            className="inline-flex items-center justify-center rounded-xl p-2 text-slate-600 hover:bg-slate-100 min-[1440px]:hidden"
-            aria-label="Menu"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-600 hover:bg-slate-100 lg:hidden"
+            aria-label={open ? "Tutup menu" : "Buka menu"}
             aria-expanded={open}
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -126,79 +247,109 @@ export function Navbar() {
       </div>
 
       {open && (
-        <nav className="border-t border-slate-100 bg-white px-4 py-3 min-[1440px]:hidden">
-          <div className="grid gap-1">
-            {NAV_LINKS.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                className={cx(
-                  "flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold",
-                  pathname === l.href || pathname.startsWith(l.href + "/")
-                    ? "bg-brand-light text-brand-dark"
-                    : "text-slate-700 hover:bg-slate-100"
-                )}
-              >
-                <BookOpen className="h-4 w-4 text-brand" /> {l.label}
-              </Link>
-            ))}
-          </div>
-          <div className="mt-3 grid gap-1 border-t border-slate-100 pt-3">
-            {user ? (
-              <>
-                <Link
-                  href="/dashboard"
-                  onClick={() => setOpen(false)}
-                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
-                >
-                  <LayoutDashboard className="h-4 w-4 text-brand" /> Dashboard
-                </Link>
-                {user.isAdmin && (
-                  <Link
-                    href="/admin"
-                    onClick={() => setOpen(false)}
-                    className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-bold text-amber-700 hover:bg-amber-50"
-                  >
-                    <ShieldCheck className="h-4 w-4" /> Admin
-                  </Link>
-                )}
-                <Link
-                  href="/profile"
-                  onClick={() => setOpen(false)}
-                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
-                >
-                  <User className="h-4 w-4 text-brand" /> Profil ({user.name})
-                </Link>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setOpen(false);
-                    void logout();
-                  }}
-                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold text-red-600 hover:bg-red-50"
-                >
-                  <LogOut className="h-4 w-4" /> Keluar
-                </button>
-              </>
-            ) : (
-              <>
-                <Link
-                  href="/auth/login"
-                  onClick={() => setOpen(false)}
-                  className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
-                >
-                  <User className="h-4 w-4 text-brand" /> Masuk
-                </Link>
-                <Link
-                  href="/auth/register"
-                  onClick={() => setOpen(false)}
-                  className="flex items-center justify-center gap-2 rounded-lg bg-brand px-3 py-2.5 text-sm font-bold text-white hover:bg-brand-dark"
-                >
-                  Daftar Gratis
-                </Link>
-              </>
+        <nav aria-label="Menu mobile" className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-slate-100 bg-white px-4 py-3 lg:hidden">
+          <Link
+            href="/"
+            onClick={() => setOpen(false)}
+            aria-current={pathname === "/" ? "page" : undefined}
+            className={cx(
+              "flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-bold",
+              pathname === "/" ? "bg-brand-light text-brand-dark" : "text-slate-700 hover:bg-slate-100"
             )}
+          >
+            <Home className="h-4 w-4 text-brand" /> Beranda
+          </Link>
+
+          {NAV_GROUPS.map((group) => (
+            <div key={group.label} className="mt-4">
+              <p className="px-3 text-[11px] font-extrabold uppercase tracking-widest text-slate-400">
+                {group.label}
+              </p>
+              <div className="mt-1.5 grid gap-1">
+                {group.items.map((item) => {
+                  const Icon = item.icon;
+                  const active = isActive(pathname, item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setOpen(false)}
+                      aria-current={active ? "page" : undefined}
+                      className={cx(
+                        "flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold",
+                        active ? "bg-brand-light text-brand-dark" : "text-slate-700 hover:bg-slate-100"
+                      )}
+                    >
+                      <Icon className="h-4 w-4 shrink-0 text-brand" />
+                      <span>{item.label}</span>
+                      <span className="ml-auto hidden text-xs font-medium text-slate-400 min-[420px]:block">
+                        {item.desc}
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+
+          <div className="mt-5 border-t border-slate-100 pb-2 pt-4">
+            <p className="px-3 text-[11px] font-extrabold uppercase tracking-widest text-slate-400">Akun</p>
+            <div className="mt-2 grid gap-2">
+              {user ? (
+                <>
+                  <Link
+                    href="/dashboard"
+                    onClick={() => setOpen(false)}
+                    className="flex min-h-11 items-center gap-3 rounded-xl bg-navy-700 px-3 py-2.5 text-sm font-bold text-white hover:bg-navy-600"
+                  >
+                    <LayoutDashboard className="h-4 w-4" /> Dashboard
+                  </Link>
+                  {user.isAdmin && (
+                    <Link
+                      href="/admin"
+                      onClick={() => setOpen(false)}
+                      className="flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-bold text-amber-700 hover:bg-amber-50"
+                    >
+                      <ShieldCheck className="h-4 w-4" /> Admin
+                    </Link>
+                  )}
+                  <Link
+                    href="/profile"
+                    onClick={() => setOpen(false)}
+                    className="flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+                  >
+                    <User className="h-4 w-4 text-brand" /> Profil ({user.name})
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpen(false);
+                      void logout();
+                    }}
+                    className="flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-semibold text-red-600 hover:bg-red-50"
+                  >
+                    <LogOut className="h-4 w-4" /> Keluar
+                  </button>
+                </>
+              ) : (
+                <>
+                  <Link
+                    href="/auth/login"
+                    onClick={() => setOpen(false)}
+                    className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border-2 border-navy-700 px-3 py-3 text-sm font-bold text-navy-700 hover:bg-slate-50"
+                  >
+                    <User className="h-4 w-4" /> Masuk
+                  </Link>
+                  <Link
+                    href="/auth/register"
+                    onClick={() => setOpen(false)}
+                    className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-brand px-3 py-3 text-sm font-bold text-white hover:bg-brand-dark"
+                  >
+                    Daftar Gratis
+                  </Link>
+                </>
+              )}
+            </div>
           </div>
         </nav>
       )}
@@ -220,7 +371,7 @@ export function DemoBanner() {
 export function Footer() {
   return (
     <footer className="mt-16 border-t border-slate-200 bg-navy-700 text-slate-300">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:grid-cols-3 sm:px-6">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <p className="flex items-center gap-2 text-lg font-extrabold text-white">
             <GraduationCap className="h-6 w-6" /> English Mastery
@@ -229,28 +380,26 @@ export function Footer() {
             Platform belajar Bahasa Inggris berbasis CEFR — dari A1 (Beginner) sampai C2 (Proficiency).
             Materi dwibahasa, audio, latihan interaktif, kuis, ujian, dan sertifikat.
           </p>
-        </div>
-        <div>
-          <p className="text-sm font-bold uppercase tracking-wide text-white">Belajar</p>
-          <ul className="mt-3 space-y-2 text-sm">
-            <li><Link href="/jalur" className="hover:text-white">Jalur Sesuai Umur (Anak–Dewasa)</Link></li>
-            <li><Link href="/levels" className="hover:text-white">Semua Level (A1–C2)</Link></li>
-            <li><Link href="/kosakata" className="hover:text-white">Hafalan Kosakata Harian</Link></li>
-            <li><Link href="/kalimat-harian" className="hover:text-white">Kalimat Harian Percakapan</Link></li>
-            <li><Link href="/vocabulary" className="hover:text-white">Latihan Kosakata</Link></li>
-            <li><Link href="/listening" className="hover:text-white">Latihan Listening</Link></li>
-            <li><Link href="/speaking" className="hover:text-white">Latihan Speaking</Link></li>
-            <li><Link href="/certificates" className="hover:text-white">Sertifikat</Link></li>
-          </ul>
-        </div>
-        <div>
-          <p className="text-sm font-bold uppercase tracking-wide text-white">Tentang Sertifikat</p>
-          <p className="mt-3 text-sm leading-relaxed">
+          <p className="mt-4 text-xs leading-relaxed text-slate-400">
             Sertifikat English Mastery adalah sertifikat penyelesaian kursus internal dan{" "}
-            <strong className="text-white">bukan sertifikasi resmi CEFR</strong>. Sertifikat diterbitkan
+            <strong className="text-slate-200">bukan sertifikasi resmi CEFR</strong>. Sertifikat diterbitkan
             setelah seluruh bab dan ujian akhir suatu level lulus (nilai minimal 80%).
           </p>
         </div>
+        {NAV_GROUPS.map((group) => (
+          <nav key={group.label} aria-label={`Footer ${group.label}`}>
+            <p className="text-sm font-bold uppercase tracking-wide text-white">{group.label}</p>
+            <ul className="mt-3 space-y-1 text-sm">
+              {group.items.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="inline-block py-1 hover:text-white">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
       </div>
       <div className="border-t border-navy-600 py-4 text-center text-xs text-slate-400">
         © {new Date().getFullYear()} English Mastery — Learn English A1 to C2. Dibangun dengan Next.js + Supabase.
